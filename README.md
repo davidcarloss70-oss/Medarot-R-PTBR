@@ -22,7 +22,7 @@
 | Faixa 1 (56.643.216 bytes) | SHA-256 |
 |---|---|
 | Original | `0dd01b304221acada29fd263a3777959d9491190e885d1c8ff2f866ac027d732` |
-| Traduzida | `eece2c9ce51064e8630d31a19c32c9d761e5c41e3976768f76eae2cce817d6e5` |
+| Traduzida | `0a72d889929dac8388bde36ca58b3899fb9f1635891cb97b2945549ae3fe0f73` |
 
 O repositório não inclui o jogo: é preciso ter o seu próprio disco.
 
@@ -46,6 +46,8 @@ Medabot, Medalutador, **Medaluta** (a luta), Medawatch, Medaforça, Tinpet. Não
 - Não encontrei falas gravadas: pela análise do áudio, só há música e efeitos.
 
 ## Testado em emulador
+
+**Correção de 25/12/2026:** a primeira versão travava no logo do PlayStation no DuckStation e em aparelhos que usam o BIOS original. Se você baixou antes, aplique o patch novo no disco japonês original. Nesta versão, no DuckStation, foram conferidos a abertura, o menu e o começo de um jogo novo. Os demais itens abaixo foram testados no PCSX ReARMed; salvar e carregar no DuckStation ainda não foi testado.
 
 Abertura, começo da história, menus, itens, loja, Medanet, senha, mapa, salvar e carregar no Memory Card, e lutas inteiras com vitória e derrota.
 

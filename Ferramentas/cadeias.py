@@ -13,6 +13,10 @@ def refs(x,ini=0):
         if op==15: hi[rt]=(im,p)
         elif op==9 and rs in hi and p-hi[rs][1]<200: t[(hi[rs][0]<<16)+(im-65536 if im&0x8000 else im)].append(('c',p+x.B,hi[rs][0]))
     return t
+# Acima de LIB ficam as bibliotecas da Sony: há rotinas copiadas para dentro do BIOS (controle,
+# Memory Card) que ninguém "chama"; sobrescrevê-las trava no console e no DuckStation. Ali só vale
+# função compilada inteira, que monta e desmonta a própria pilha.
+LIB=0x80022000
 def mortas(x,outras):
     """funções do programa principal que ninguém chama: viram espaço para texto"""
     alvo=set();js=[]
@@ -24,7 +28,7 @@ def mortas(x,outras):
             elif op==2: js.append((p+m.B,0x80000000|(w&0x3ffffff)<<2))
             elif op in(1,4,5,6,7): js.append((p+m.B,p+m.B+4+4*s))
             elif op==15: hi[rt]=(im<<16,p)
-            elif rs in hi and p-hi[rs][1]<400 and op in(9,13,35): alvo.add(hi[rs][0]+(im if op==13 else s))
+            elif rs in hi and op in(9,13,35): alvo.add(hi[rs][0]+(im if op==13 else s))
             if 0x80010000<=w<0x80100000: alvo.add(w)
     alvo=sorted(alvo);js.sort(key=lambda j:j[1]);import bisect
     kj=[j[1] for j in js];ant=None;r=[];W=lambda p:struct.unpack_from('<I',x.b,p)[0]
@@ -35,7 +39,8 @@ def mortas(x,outras):
             while s<q and W(s)==0: s+=4
             a,b=s+x.B,q+8+x.B
             i=bisect.bisect_left(alvo,a)
-            if 60<=b-a<8000 and not(i<len(alvo) and alvo[i]<b):
+            pilha=any(W(p)>>16==0x27bd and W(p)&0x8000 and 0x27bd0000|(-W(p)&0xffff) in(W(q-8),W(q-4),W(q+4)) for p in range(s,s+24,4))
+            if 60<=b-a<8000 and (b<=LIB or pilha) and not(i<len(alvo) and alvo[i]<b):
                 k=js[bisect.bisect_left(kj,a):bisect.bisect_left(kj,b)]
                 # só vale se parecer código mesmo (começa montando a pilha ou desvia para dentro de si) e ninguém de fora entra
                 if all(a<=o<b for o,_ in k): r.append((a,b))
