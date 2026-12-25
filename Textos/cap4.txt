@@ -135,7 +135,7 @@
 1649 %! Vá ao concurso e pegue o culpado!!
 1650 Tá, pode deixar!
 1651 %, soube que você vai aparecer numa novela!|Você deve estar nervoso, mas, se der o seu melhor, vai dar tudo certo!
-1652 %, talvez isto também seja coisa da Gangue RubberRobo.
+1652 %, talvez isto também seja coisa da Gangue Robô de Borracha.
 1653 Eu vou ficar com a Karin.
 1654 Se o papai e a mamãe virem estes rabiscos, vai ser um horror...
 1655 Opa, %! Você vai aparecer na novela! Vamos fazer uma edição especial. Conto com você para a entrevista!
@@ -323,7 +323,7 @@
 1837 Agora há pouco vi uma fantasia estranha no terceiro andar... A gente tinha uma roupa daquelas?
 1838 Paaare!
 1839 Isso a gente não pode parar, robô!
-1840 A Gangue RubberRobo também tem contas a pagar, robô!
+1840 A Gangue Robô de Borracha também tem contas a pagar, robô!
 1841 E o que é que eu tenho com isso?!
 1842 Hã?! Quem é, robô?! O %!
 1843 %!
@@ -410,11 +410,11 @@
 1924 Senhor Medal God! Dê-me mais uma chance!
 1925 Não! Desta vez eu acabo com ele, oinc!
 1926 Calados, seus tolos!
-1927 Ouçam bem! Vocês falharam! Na Gangue RubberRobo não há segunda chance! Silver Bat! O Silver Bat está aí?!
+1927 Ouçam bem! Vocês falharam! Na Gangue Robô de Borracha não há segunda chance! Silver Bat! O Silver Bat está aí?!
 1928 ...Uaaah... Alguém chamou o Silver Bat, yes?
 1929 Acorde logo, seu idiota!
 1930 A-aaah! S-senhor Medal God!!|Silver Bat às suas ordens, yes!
-1931 Hum. Silver Bat, preciso da sua força.|O inimigo da Gangue RubberRobo é um menino chamado %.|Quero que acabe com ele, que faça picadinho, purê, farofa! E então? Você consegue?
+1931 Hum. Silver Bat, preciso da sua força.|O inimigo da Gangue Robô de Borracha é um menino chamado %.|Quero que acabe com ele, que faça picadinho, purê, farofa! E então? Você consegue?
 1932 Este Silver Bat já tem um plano, yes!
 1933 Oh! Assim é que se fala!
 1934 Deixe tudo com o Silver Bat, yes!... Hehehe...

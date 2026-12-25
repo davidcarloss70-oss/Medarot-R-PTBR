@@ -130,10 +130,10 @@
 2111 Muito obrigado!
 2112 Você ficou mesmo forte, %! Desse jeito, talvez até ganhe o torneio!|A propósito, %, preciso lhe pedir um favor.
 2113 O que é, professor?
-2114 Quero que descubra se a Gangue RubberRobo não está tentando atrapalhar o torneio.
-2115 Quê?! A Gangue RubberRobo está tramando alguma coisa de novo?
+2114 Quero que descubra se a Gangue Robô de Borracha não está tentando atrapalhar o torneio.
+2115 Quê?! A Gangue Robô de Borracha está tramando alguma coisa de novo?
 2116 Ainda não sei.|Mas, se atacarem o torneio, vai ser um desastre!|Por isso eu queria a sua ajuda, %.
-2117 A Gangue RubberRobo no torneio... Entendi! Eu vou tentar!
+2117 A Gangue Robô de Borracha no torneio... Entendi! Eu vou tentar!
 2118 Obrigado, %!|Mas não precisa exagerar, viu? Eu também vou investigar.|Então, boa sorte no torneio de amanhã!
 2119 Conto com você, %!
 2120 Opa, %! Vai ao torneio de Medabots? Boa sorte!
@@ -193,7 +193,7 @@
 2174 Vamos lutar de forma justa!
 2175 Olá, %!
 2176 Professor! Viu alguma coisa estranha?
-2177 Não. Olhei tudo por aqui e nem sinal da Gangue RubberRobo. Parece que não há nada estranho. Será que foi impressão minha?
+2177 Não. Olhei tudo por aqui e nem sinal da Gangue Robô de Borracha. Parece que não há nada estranho. Será que foi impressão minha?
 2178 Tomara que sim!
 2179 Então vou assistir do meu lugar. Estou torcendo por você, %! Força!!
 2180 Bem-vindo! Este é o posto da loja de conveniência!
@@ -295,18 +295,18 @@
 2276 Então, eu vou trazer o prêmio!
 2277 Hehehehehehehe! Muito prazer, Mister %, yes! Não é à toa que você derrotou os nossos três chefes, yes!
 2278 Q-quem é você?!
-2279 Sou o Silver Bat, o maior chefe da Gangue RubberRobo, yes!|Este estádio está todo nas mãos da Gangue RubberRobo, yes!
-2280 A Gangue RubberRobo! O que vocês estão tramando?!
+2279 Sou o Silver Bat, o maior chefe da Gangue Robô de Borracha, yes!|Este estádio está todo nas mãos da Gangue Robô de Borracha, yes!
+2280 A Gangue Robô de Borracha! O que vocês estão tramando?!
 2281 Hehehehe! Se quiserem sair daqui, deixem todas as medalhas, yes!
 2282 Vocês tomaram o torneio por causa das medalhas!
-2283 Droga! Então era mesmo uma armadilha da Gangue RubberRobo!!
+2283 Droga! Então era mesmo uma armadilha da Gangue Robô de Borracha!!
 2284 Quem se distrai se dá mal, yes! Todas as saídas do estádio têm capangas meus, yes! O senhor Medal God vai ficar feliz, yes!
 2285 Medal God?!
-2286 É o comandante da Gangue RubberRobo! Ele dá muito medo, yes!
+2286 É o comandante da Gangue Robô de Borracha! Ele dá muito medo, yes!
 2287 O chefão do mal!!
 2288 Bem, ainda tenho mais um serviço, yes!|Acabar com o Mister %, fazer picadinho, purê, farofa, yes!!
 2289 O quê?!
-2290 Você só atrapalha a Gangue RubberRobo, yes!|Preciso de Medabots para fazer o Mister % chorar, yes...|Hum... Então vou querer este, aquele e aquele outro, yes!|Raio de Medalha! JÁÁÁ!!
+2290 Você só atrapalha a Gangue Robô de Borracha, yes!|Preciso de Medabots para fazer o Mister % chorar, yes...|Hum... Então vou querer este, aquele e aquele outro, yes!|Raio de Medalha! JÁÁÁ!!
 2291 O que foi, Sumilidon? Aonde você vai?!
 2292 Brass! O que foi?!
 2293 Ei! Volte aqui, Peppercat!
@@ -314,7 +314,7 @@
 2295 Isso é covardia! Devolva os Medabots deles!!
 2296 Se você vencer este time supremo de Medabots, eu até devolvo, yes!
 2297 É verdade, hein?! Certo! Eu vou ganhar, custe o que custar!
-2298 Ah, que desastre! Uma tal Gangue RubberRobo invadiu o torneio e tomou o estádio inteiro!|E ainda desafiou o % para uma medaluta!|Não perca, %! Força, %! Tudo depende de você! Com a esperança de todos... Medalutaaa! LUTEM!!!
+2298 Ah, que desastre! Uma tal Gangue Robô de Borracha invadiu o torneio e tomou o estádio inteiro!|E ainda desafiou o % para uma medaluta!|Não perca, %! Força, %! Tudo depende de você! Com a esperança de todos... Medalutaaa! LUTEM!!!
 2299 E-ele ganhou!! Vitória do %!
 2300 N-não pode ser, yes... Eu tinha reforçado todos os Medabots com as minhas medalhas, yes... E você os derrotou tão fácil...
 2301 Agora devolva os Medabots deles!
@@ -325,10 +325,10 @@
 2306 Venham! Meus Medabotzinhos lindos, lindos!|Acabem com este moleque metido, YEEES!!
 2307 Aaah! Os meus Medabotzinhos lindos!
 2308 Esse Silver Bat não é de nada!
-2309 Grrraaah!|...Grr! Por hoje eu admito a derrota, yes! Mas a Gangue RubberRobo ainda vai fazer você chorar, yes! Então, ciao, Mister %!
+2309 Grrraaah!|...Grr! Por hoje eu admito a derrota, yes! Mas a Gangue Robô de Borracha ainda vai fazer você chorar, yes! Então, ciao, Mister %!
 2310 Senhor Silver Bat! Não deixe a gente aqui, robô!
 2311 E-ele é forte demais, robô!
-2312 O %! Ele derrotou a Gangue RubberRobo!|Incrível! Incrível! O % é um medalutador de verdade!
+2312 O %! Ele derrotou a Gangue Robô de Borracha!|Incrível! Incrível! O % é um medalutador de verdade!
 2313 Ora! Aconteceu alguma coisa...?
 2314 Aqui está o prêmio do campeão! Receba!
 2315 Conseguiu a peça de cabeça:/"Cristal Dragão"!
@@ -373,7 +373,7 @@
 2354 É o professor de ciências da minha escola.
 2355 Não conheço...
 2356 Mas você falou "Jick" dormindo...
-2357 Quê?! Eu não sei de nada disso!|É q-que eu estava sonhando com a Gangue RubberRobo!|Ah! Tenho que ir buscar o meu tio!|A-até mais, %!
+2357 Quê?! Eu não sei de nada disso!|É q-que eu estava sonhando com a Gangue Robô de Borracha!|Ah! Tenho que ir buscar o meu tio!|A-até mais, %!
 2358 Professor Jick...?
 2359 O professor está examinando para a gente!
 2360 Hum, hum... Hummm...

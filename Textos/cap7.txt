@@ -97,17 +97,17 @@
 2850 Era! Com certeza!
 2851 ...Vocês não acham o professor Jick meio suspeito?
 2852 O professor Jick?
-2853 Ele nunca está quando a Gangue RubberRobo aparece... Até no concurso...
+2853 Ele nunca está quando a Gangue Robô de Borracha aparece... Até no concurso...
 2854 Agora que você falou, nas Ruínas da Medalha também...
 2855 É coincidência! O professor não...
-2856 Não me diga que... o professor Jick... é da Gangue RubberRobo...?!?!
+2856 Não me diga que... o professor Jick... é da Gangue Robô de Borracha...?!?!
 2857 Ei, Erika!
 2858 Mas...
 2859 Não, espere... Talvez ela tenha acertado!
 2860 A conversa ficou complicada, não entendi nada...
-2861 Então me explique, %: por que a Gangue RubberRobo aparece em todo lugar aonde a gente vai?
+2861 Então me explique, %: por que a Gangue Robô de Borracha aparece em todo lugar aonde a gente vai?
 2862 Isso é só coincidência...
-2863 Coincidência, nada! Por que a Gangue RubberRobo aparece justo na nossa frente? E ela só começou a aparecer depois que o professor chegou à escola!
+2863 Coincidência, nada! Por que a Gangue Robô de Borracha aparece justo na nossa frente? E ela só começou a aparecer depois que o professor chegou à escola!
 2864 ...Acho que vocês estão imaginando coisas...
 2865 Se for verdade, é um desastre!
 2866 O professor me ajudou quando rabiscaram o meu rosto!
@@ -120,9 +120,9 @@
 2873 Depois a gente tem que tirar isso a limpo!|%! O torneio já vai começar! Boa sorte!
 2874 Quando virmos o professor Jick, vamos perguntar!
 2875 Aí eu faço uma entrevista surpresa!
-2876 Se o professor for da Gangue RubberRobo, vai ser um furo incrível!
+2876 Se o professor for da Gangue Robô de Borracha, vai ser um furo incrível!
 2877 Vou descobrir quem é o professor Jick de verdade!
-2878 O professor não é da Gangue RubberRobo... É mentira, não é?
+2878 O professor não é da Gangue Robô de Borracha... É mentira, não é?
 2879 E aí, mano!
 2880 Hã? Você é...!
 2881 Sou o Rintaro, mano!
@@ -186,15 +186,15 @@
 2939 Viram... o quê?
 2940 O senhor pode enganar todo mundo, mas a gente, não!!
 2941 Isso mesmo! Vimos muito bem nas Ruínas da Medalha! Era o seu rosto!
-2942 O senhor e a Gangue RubberRobo pegaram as medalhas de todo mundo!!
+2942 O senhor e a Gangue Robô de Borracha pegaram as medalhas de todo mundo!!
 2943 Eu não peguei as medalhas de vocês!
 2944 Vai se fazer de bobo?!
-2945 Renda-se, Gangue RubberRobo!!
-2946 G-Gangue RubberRobo...?
-2947 O senhor é da Gangue RubberRobo! É o chefe da Gangue RubberRobo!
-2948 Hã... O chefe da Gangue RubberRobo?... Eu?|Ha... Hahahaha!
+2945 Renda-se, Gangue Robô de Borracha!!
+2946 G-Gangue Robô de Borracha...?
+2947 O senhor é da Gangue Robô de Borracha! É o chefe da Gangue Robô de Borracha!
+2948 Hã... O chefe da Gangue Robô de Borracha?... Eu?|Ha... Hahahaha!
 2949 D-do que está rindo?!
-2950 Não! Eu não sou da Gangue RubberRobo!
+2950 Não! Eu não sou da Gangue Robô de Borracha!
 2951 Então quem é o senhor, afinal?!
 2952 Jick! Há quanto tempo!
 2953 Se não é a Nae! Há quanto tempo!
@@ -213,7 +213,7 @@
 2966 Ha... Hahaha... Ha...
 2967 Então o senhor podia ter contado para a gente!
 2968 Eu queria guardar segredo até o fim do torneio.
-2969 E-eu sabia que o professor Jick não era da Gangue RubberRobo! Eu s-sabia!
+2969 E-eu sabia que o professor Jick não era da Gangue Robô de Borracha! Eu s-sabia!
 2970 Ai, Erika, você é muito cara de pau...
 2971 Eu sempre acreditei no professor!
 2972 Se o senhor é presidente dos Medalutadores, por que trabalha como professor?
@@ -221,18 +221,18 @@
 2974 ......|É uma longa história... Para falar a verdade, o meu irmão mais velho...
 2975 UAHAHAHAHAHA! Hipermedalutador, é?! Não me faça rir! Sem derrotar o medalutador mais forte de todos, ninguém é um verdadeiro medalutador!
 2976 Q-quem é?!
-2977 %! Você estragou todos os nossos planos até hoje, mas isso acaba aqui!|Você vai ser derrotado pelo mais forte dos Hipermedalutadores!!|O medalutador mais forte da Gangue RubberRobo!! O Megamedalutador Henry!!
+2977 %! Você estragou todos os nossos planos até hoje, mas isso acaba aqui!|Você vai ser derrotado pelo mais forte dos Hipermedalutadores!!|O medalutador mais forte da Gangue Robô de Borracha!! O Megamedalutador Henry!!
 2978 Megamedalutador H-Henry...?
-2979 O Henry entrou para a nossa Gangue RubberRobo e renasceu como Megamedalutador!!
+2979 O Henry entrou para a nossa Gangue Robô de Borracha e renasceu como Megamedalutador!!
 2980 O Henry, a lenda? Não pode ser...
-2981 Mostre o que acontece com quem enfrenta a Gangue RubberRobo, Henry!
-2982 ...Eu sou o Henry, da Gangue RubberRobo...... Vou acabar... com quem enfrentar... a Gangue RubberRobo...
+2981 Mostre o que acontece com quem enfrenta a Gangue Robô de Borracha, Henry!
+2982 ...Eu sou o Henry, da Gangue Robô de Borracha...... Vou acabar... com quem enfrentar... a Gangue Robô de Borracha...
 2983 ...Vou acabar... com qualquer um!
 2984 Hahaha! E então, %? Dá medo, não dá?
-2985 ...O Henry, o ídolo de todo mundo, na Gangue RubberRobo?
+2985 ...O Henry, o ídolo de todo mundo, na Gangue Robô de Borracha?
 2986 Ele é forte! E não é pouco!
-2987 Mesmo que seja o Henry de verdade... Ajudar a Gangue RubberRobo não tem perdão!
-2988 Uahahaha! Que menino teimoso! Muito bem!|Megamedalutador Henry! Derrote o %, o inimigo da nossa Gangue RubberRobo!
+2987 Mesmo que seja o Henry de verdade... Ajudar a Gangue Robô de Borracha não tem perdão!
+2988 Uahahaha! Que menino teimoso! Muito bem!|Megamedalutador Henry! Derrote o %, o inimigo da nossa Gangue Robô de Borracha!
 2989 Vou acabar... com o %!
 2990 GANHEEEI!
 2991 Ganhou, %!
@@ -248,9 +248,9 @@
 3001 "Hihi"...? Cadê o Fantasma Renegado?
 3002 Ele está muito ocupado com o trabalho, então eu vim no lugar dele!
 3003 Hum... Que figura estranha!|Ahã! Aquilo era mesmo um robô com os dados do Henry!
-3004 Eu sabia! Foi a Gangue RubberRobo que roubou os dados do Henry!
+3004 Eu sabia! Foi a Gangue Robô de Borracha que roubou os dados do Henry!
 3005 Os dados... do Henry?
-3006 Isso!|Aqui é a sede dos Medalutadores. Temos os dados de todos os medalutadores!|Inclusive os do Henry, que foi o maior de todos!|A Gangue RubberRobo roubou esses dados para usá-los!
+3006 Isso!|Aqui é a sede dos Medalutadores. Temos os dados de todos os medalutadores!|Inclusive os do Henry, que foi o maior de todos!|A Gangue Robô de Borracha roubou esses dados para usá-los!
 3007 Acertou, Jick!! Fomos nós que roubamos os dados!!
 3008 Então não era o Henry de verdade...
 3009 Mas... nem com os dados do Henry deu certo... Tudo bem! Eu mesmo vou acabar com todos vocês de uma vez!!!|...É o que eu queria dizer, mas por hoje eu deixo passar! Podem agradecer!!
@@ -258,10 +258,10 @@
 3011 Sim, já peguei!
 3012 Olá, %!
 3013 Catequina?! O q-que é isso?!
-3014 Desculpe, mas vou levar a Pedra da Medalha!|Quem diria que ela estava escondida nas ruínas?|O senhor Jick aí me contratou para investigar você e a Gangue RubberRobo...|...mas eu resolvi ficar do lado da Gangue RubberRobo!|Em troca dos dados do Henry e da Pedra da Medalha, eles prometeram me fazer o maior dos chefes!
+3014 Desculpe, mas vou levar a Pedra da Medalha!|Quem diria que ela estava escondida nas ruínas?|O senhor Jick aí me contratou para investigar você e a Gangue Robô de Borracha...|...mas eu resolvi ficar do lado da Gangue Robô de Borracha!|Em troca dos dados do Henry e da Pedra da Medalha, eles prometeram me fazer o maior dos chefes!
 3015 Catequina! Como você pôde...!!|Então também foi você que roubou os dados do Henry!
-3016 Desculpe, senhor Jick! Mas eu fiz o meu serviço direitinho!|Deu um trabalhão fazer o % lutar com o pessoal da Gangue RubberRobo!
-3017 Então a Gangue RubberRobo estava em todo lugar aonde a gente ia porque...
+3016 Desculpe, senhor Jick! Mas eu fiz o meu serviço direitinho!|Deu um trabalhão fazer o % lutar com o pessoal da Gangue Robô de Borracha!
+3017 Então a Gangue Robô de Borracha estava em todo lugar aonde a gente ia porque...
 3018 Isso, fui eu que passei a informação!|Até mais, %! Sem ressentimentos!
 3019 Ah! Espere, Catequina!!
 3020 Bem, nós também já vamos!
@@ -324,7 +324,7 @@
 3077 A entrada está fechada.
 3078 Dizem que esta caverna é muito antiga!
 3079 Dizem que lá dentro tem lugares perigosos, com desabamentos.
-3080 Recebemos o aviso de que a Gangue RubberRobo apareceu. O Corpo Select está investigando a caverna.
+3080 Recebemos o aviso de que a Gangue Robô de Borracha apareceu. O Corpo Select está investigando a caverna.
 3081 O meu sonho é ser astronauta!
 3082 Estão preparando o lançamento de uma nave espacial!
 3083 No topo da colina fica o observatório!

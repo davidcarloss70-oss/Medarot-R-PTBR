@@ -160,7 +160,7 @@
 2545 O professor também veio? Ué? Mas ele não disse que tinha um compromisso?
 2546 Vai ver mudou de ideia! Muito bem! Não vou perder para o professor Jick!
 2547 Você não viu o Koji?
-2548 Somos o Esquadrão das Medalhas da Gangue RubberRobo, robô!
+2548 Somos o Esquadrão das Medalhas da Gangue Robô de Borracha, robô!
 2549 Aqui é um breu, robô! Por isso a nossa pele fica branca, robô!
 2550 É divertido cavar medalhas!
 2551 Conseguiu a medalha "Fênix"!
@@ -175,8 +175,8 @@
 2560 O Fantasma...? Você não tem nada a ver com ele!
 2561 Aquele é um impostor, tá-rá! Quem é famoso tem um monte de imitadores, tá-rá!
 2562 Mesmo assim, eu acho que não é você...
-2563 Humpf! Que menino mais chato, tá-rá!|Vou roubar um monte de medalhas e vender caro para a Gangue RubberRobo, tá-rá!
-2564 A Gangue RubberRobo de novo?
+2563 Humpf! Que menino mais chato, tá-rá!|Vou roubar um monte de medalhas e vender caro para a Gangue Robô de Borracha, tá-rá!
+2564 A Gangue Robô de Borracha de novo?
 2565 É só tomar as medalhas que os outros juntaram e pronto, tá-rá! Que plano ma-ra-vi-lho-so, tá-rá! Pfufufufufu!
 2566 Eu não vou deixar! Devolva as medalhas de todo mundo!!
 2567 Não quero, tá-rá! Não devolvo nuuunca, tá-rá!
@@ -305,7 +305,7 @@
 2690 Aquele plano de ir à Galáxia das Medalhas, yes?
 2691 Hum, exatamente!
 2692 Mas o roubo do Atlas Galáctico falhou e não sabemos quase nada sobre a Galáxia das Medalhas, yes. Ainda é cedo para esse plano, yes...
-2693 IDIOTA!!!|Silver Bat! Você sabe muito bem...|O nosso objetivo sempre foi conquistar o espaço!!|Foi esse sonho que criou a Gangue RubberRobo, esta base e a mim! Essa ambição não mudou até hoje!
+2693 IDIOTA!!!|Silver Bat! Você sabe muito bem...|O nosso objetivo sempre foi conquistar o espaço!!|Foi esse sonho que criou a Gangue Robô de Borracha, esta base e a mim! Essa ambição não mudou até hoje!
 2694 Eu nunca tinha ouvido isso, yes...
 2695 ?!... Eu não contei?
 2696 Não... Nem uma vez...
@@ -348,7 +348,7 @@
 2733 Eu ainda volto ao Bikkuri Site!
 2734 Se é a Expo Medabot, já acabou.
 2735 Obrigado por viajar no Jet Bus!
-2736 Por acaso você quer entrar na Gangue RubberRobo, robô?
+2736 Por acaso você quer entrar na Gangue Robô de Borracha, robô?
 2737 O locutor do torneio de Medabots é da Medal TV! Você sabia?
 2738 Daqui para a frente é a Montanha Divertida!
 2739 Mais à frente fica o Centro de Pesquisas.
@@ -362,7 +362,7 @@
 2747 Dizem que quem ganhou desta vez foi um aluno do primário, um tal de %!
 2748 Será que ano que vem eu também entro no torneio?
 2749 Esqueci de ir ver o torneio!
-2750 Dizem que uma tal Gangue RubberRobo invadiu o torneio de Medabots!
+2750 Dizem que uma tal Gangue Robô de Borracha invadiu o torneio de Medabots!
 2751 Os medalutadores que vieram aqui eram fortes de verdade!
 2752 Não dá para entrar no estádio.
 2753 Conseguiu 10 "Pontos de Amigo"!

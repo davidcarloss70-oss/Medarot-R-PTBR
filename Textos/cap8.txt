@@ -10,7 +10,7 @@
 3097 O meu Medabot está com defeito...
 3098 Alguém saiu correndo para lá!
 3099 Dizem que a obra desta região dá em algum lugar!
-3100 Será que eu também entro na Gangue RubberRobo?
+3100 Será que eu também entro na Gangue Robô de Borracha?
 3101 Quem diria que o culpado era o Catequina!
 3102 Que peças será que estão na moda agora?
 3103 Onde está o Catequina...?
@@ -22,7 +22,7 @@
 3109 P-perdemos de novo...
 3110 Aaai! Perdão!
 3111 Onde está o Catequina?
-3112 E-eu conto, tá-rá... Eu conto, mas deixe a gente ir, tá-rá!|Esse Catequina está na base da Gangue RubberRobo...
+3112 E-eu conto, tá-rá... Eu conto, mas deixe a gente ir, tá-rá!|Esse Catequina está na base da Gangue Robô de Borracha...
 3113 Uau!! Tá-rá!!
 3114 P-por quê?! Nós não estamos do mesmo lado?!
 3115 Traidores! Não preciso mais de vocês!!
@@ -43,7 +43,7 @@
 3130 De repente, uma coisa parecida com uma flecha caiu do céu...
 3131 É o T-Terakado...
 3132 Terakado?
-3133 É o satélite que vigia as medalutas ilegais!|Com o poder da Pedra da Medalha, agora ele obedece à Gangue RubberRobo!
+3133 É o satélite que vigia as medalutas ilegais!|Com o poder da Pedra da Medalha, agora ele obedece à Gangue Robô de Borracha!
 3134 Hã? Então por que ele atacou os próprios aliados?
 3135 E-eu não sei...
 3136 Mentira!!
@@ -53,18 +53,18 @@
 3140 Uau!! De novo!
 3141 S-senhor Medal God!! P-por quê...?!
 3142 Pink Duck!! Aguente firme!!
-3143 E-eu já não tenho salvação...|Só entrei na Gangue RubberRobo porque disseram que iam comprar um monte de coisas para mim... E deu nisso...
+3143 E-eu já não tenho salvação...|Só entrei na Gangue Robô de Borracha porque disseram que iam comprar um monte de coisas para mim... E deu nisso...
 3144 Pink Duck!! Diga só uma coisa!!|Onde está o Catequina?!
 3145 Humpf... %, até onde vai a sua bondade?|Até parece que eu vou contar...
 3146 Por favor! A Pedra da Medalha não pode ficar nas mãos do mal!!
-3147 .........|Nunca conheci ninguém como você...|Está bem, eu conto.|Ele está na base da Gangue RubberRobo!
-3148 Na base da Gangue RubberRobo?!
+3147 .........|Nunca conheci ninguém como você...|Está bem, eu conto.|Ele está na base da Gangue Robô de Borracha!
+3148 Na base da Gangue Robô de Borracha?!
 3149 Isso. Ela fica embaixo desta escola. A entrada fica dentro da Bologna...
 3150 Embaixo da escola?! Desde quando...?
-3151 Mas na base tem um monte de gente da Gangue RubberRobo, e os outros chefes também devem estar lá...|Você não vai voltar inteiro... Ploft...
+3151 Mas na base tem um monte de gente da Gangue Robô de Borracha, e os outros chefes também devem estar lá...|Você não vai voltar inteiro... Ploft...
 3152 Pink Duck!!
 3153 Não acredite nela tão fácil, %!
-3154 Isso mesmo! Afinal, ela é da Gangue RubberRobo!
+3154 Isso mesmo! Afinal, ela é da Gangue Robô de Borracha!
 3155 Eu acho que ela está dizendo a verdade.
 3156 Tenho que achar o Catequina o quanto antes! Eu vou até lá!
 3157 Entendi! Então deixe eles com a gente!
@@ -77,7 +77,7 @@
 3164 Não, está tudo bem!|O Fantasma levou a gente para um lugar seguro!|Ele era mesmo gente boa!
 3165 Entendi...|Ué? Não estou vendo o Fantasma...
 3166 Deve ter ido embora.|A propósito, %!... Por que a escola flutuou?
-3167 A base da Gangue RubberRobo... levou a escola em cima... e... flutuou...
+3167 A base da Gangue Robô de Borracha... levou a escola em cima... e... flutuou...
 3168 É sério?!
 3169 Não acredito... E onde está essa base agora?
 3170 Já afundou!
@@ -123,7 +123,7 @@
 3210 E-Erika...
 3211 !!!!!|U-um terremoto?!
 3212 Ah!! A e-escola!!
-3213 A Erika e os outros estão na escola...!! Será que aquilo é a base da Gangue RubberRobo?!|Se isso também for coisa da Pedra da Medalha...!!|Tenho que achar logo o Catequina!!
+3213 A Erika e os outros estão na escola...!! Será que aquilo é a base da Gangue Robô de Borracha?!|Se isso também for coisa da Pedra da Medalha...!!|Tenho que achar logo o Catequina!!
 3214 !!!!!|A b-base...
 3215 Será que a Erika e os outros estão bem?!
 3216 A e-escola... Ai, ai, ai...
@@ -147,7 +147,7 @@
 3234 Ainda estou t-tremendo, senhor!
 3235 %! Já voltou?
 3236 %! O q-que é isso?!
-3237 Parece que é a base da Gangue RubberRobo!|Vou salvar a Erika e os outros!
+3237 Parece que é a base da Gangue Robô de Borracha!|Vou salvar a Erika e os outros!
 3238 O quê?! Você vai até lá?!|Espere aí! Não vou deixar você ir sem mim! O papai vai junto...
 3239 Não se preocupe! Eu sou um Hipermedalutador!
 3240 Quer dizer que... Você ganhou, %?
@@ -162,7 +162,7 @@
 3249 %... E eu que achava que você ainda era uma criança... Não faça nenhuma loucura, viu?!
 3250 %! Você não se machucou?!
 3251 %! O que está acontecendo?!
-3252 Parece que é a base da Gangue RubberRobo!|Vou salvar a Erika e os outros!
+3252 Parece que é a base da Gangue Robô de Borracha!|Vou salvar a Erika e os outros!
 3253 Quê?!! A Erika está lá?!
 3254 %, por favor!! Salve a Erika!!
 3255 %, a Erika está bem?
@@ -208,9 +208,9 @@
 3295 Ei! Está vivo...?|Ufa, parece que só desmaiou!
 3296 Eu sabia que você viria!
 3297 Essa voz...
-3298 Nos encontramos de novo! Eu sou o Medal God, o comandante da Gangue RubberRobo!
+3298 Nos encontramos de novo! Eu sou o Medal God, o comandante da Gangue Robô de Borracha!
 3299 Onde está o Catequina?!!
-3300 O Catequina? Não sei...|Mas que maravilha... É realmente uma maravilha!|Se você e eu unirmos as forças, dominar o mundo não será só um sonho!|E então? Não quer entrar para a Gangue RubberRobo? Será muito bem-vindo!
+3300 O Catequina? Não sei...|Mas que maravilha... É realmente uma maravilha!|Se você e eu unirmos as forças, dominar o mundo não será só um sonho!|E então? Não quer entrar para a Gangue Robô de Borracha? Será muito bem-vindo!
 3301 N-não, obrigado!
 3302 Você vai ganhar uma mesada bem gorda! Nem assim?
 3303 Devolva logo a escola!!
@@ -224,15 +224,15 @@
 3311 Hum! Vou tomar isso como um elogio!
 3312 Se você ajudar a nossa gangue, %,|os seus amigos não vão se machucar...
 3313 Grr.........
-3314 A Gangue RubberRobo é uma maravilha! Dá para aprontar à vontade!!
-3315 N-não!! Eu nunca vou entrar para a Gangue RubberRobo!!
+3314 A Gangue Robô de Borracha é uma maravilha! Dá para aprontar à vontade!!
+3315 N-não!! Eu nunca vou entrar para a Gangue Robô de Borracha!!
 3316 Entendi. Então não liga para o que vai acontecer com os seus amigos!|Bem, quem vai levar o primeiro dardo...?
 3317 M-maldito...
 3318 Uau! O controle do Terakado!|Q-quem é?!
 3319 Conservado em temperatura ambiente, embrulhado em amor!|O medalutador mais picante de todos, o Fantasma Renegado, acaba de chegar!|%, o Terakado não pode atacar agora! Derrote o Medal God já!!
 3320 V-você é...! C-certo!! Vamos lá!!
 3321 Que ousadia!! Vou acabar com você!!
-3322 ISSO AÍ!! Derrotei o chefe da Gangue RubberRobo!!
+3322 ISSO AÍ!! Derrotei o chefe da Gangue Robô de Borracha!!
 3323 Q-q-que força! Nem o reforço da Pedra da Medalha dá conta?!!
 3324 Graaaaaah!!
 3325 Uau!!|O Medal God...!!
@@ -248,7 +248,7 @@
 3335 Pare com isso, por favor! Ir para a Galáxia das Medalhas...!
 3336 Não quero ouvir!
 3337 Em cima desta base está a escola!|Você vai envolver crianças que não têm culpa de nada?!|Irmão! Pense bem!!
-3338 Calado! Eu não sou mais seu irmão!|Eu sou o Medal God, o comandante da Gangue RubberRobo!!
+3338 Calado! Eu não sou mais seu irmão!|Eu sou o Medal God, o comandante da Gangue Robô de Borracha!!
 3339 E-entendi! Pelo visto, não adianta mais falar com você! Então vou ter que impedi-lo à força!!
 3340 Ora! Quer resolver isso numa medaluta?|Muito bem! Eu aceito!!
 3341 Eu não posso perder!!
@@ -263,7 +263,7 @@
 3350 ...Você era um Hipermedalutador...?
 3351 É natural o seu espanto! Bem, já faz muito tempo!|Assim como você, eu venci o Torneio Hiper Medabot! E quem você acha que foi o meu adversário na final?|O meu irmão mais novo, este aí!
 3352 O professor Jick...?
-3353 Isso! E valia o cargo de presidente da empresa dos Medalutadores! O Jick era forte, é verdade! Mas eu venci! Venci o meu irmão!|Só que as pessoas à nossa volta...!|Ficaram do lado do Jick, que perdeu! Ninguém me elogiou... Ninguém! Teve até quem dissesse que era melhor eu ter perdido!|E, para mostrar a eles quem eu sou, trouxe a Gangue RubberRobo de volta!
+3353 Isso! E valia o cargo de presidente da empresa dos Medalutadores! O Jick era forte, é verdade! Mas eu venci! Venci o meu irmão!|Só que as pessoas à nossa volta...!|Ficaram do lado do Jick, que perdeu! Ninguém me elogiou... Ninguém! Teve até quem dissesse que era melhor eu ter perdido!|E, para mostrar a eles quem eu sou, trouxe a Gangue Robô de Borracha de volta!
 3354 Isso foi porque você queria usar os Medabots para o mal!!
 3355 Fazendo isso, ninguém vai aplaudir você!!
 3356 Hum, talvez não...|Catequina!
@@ -348,7 +348,7 @@
 3435 Hã? O que foi?
 3436 Você é o %! Daqui você não passa, robô!
 3437 Uau! Socorro!
-3438 Droga! Gangue RubberRobo maldita!
+3438 Droga! Gangue Robô de Borracha maldita!
 3439 Já disse que não passa e não passa, robô!
 3440 Onde estou...? Uma fábrica?!|Então o caminho dava aqui!
 3441 Esta é a fábrica de doces.

@@ -241,6 +241,8 @@ NOME=f'''
 n1: li t3,0xf0
  beqz a1,n0
  lbu t1,0(a0)
+; no R3000 o byte lido só está disponível uma instrução depois
+ nop
  bne t1,t3,n0
  nop
  lbu v1,1(a0)

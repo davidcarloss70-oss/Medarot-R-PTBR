@@ -11,7 +11,7 @@
 3455 Ufa! Você é mesmo forte!
 3456 O seu ataque ainda tem falhas!
 3457 Entendi. Então fica para outra vez!
-3458 Olá, %!|Graças a você, a Gangue RubberRobo sumiu! Muito obrigado mesmo!
+3458 Olá, %!|Graças a você, a Gangue Robô de Borracha sumiu! Muito obrigado mesmo!
 3459 A entrada está fechada...
 3460 Com licençaaa!
 3461 Oi, %! A Erika saiu, não está em casa.
@@ -20,7 +20,7 @@
 3464 O %!! Ele venceu o Torneio Hiper Medabot!!
 3465 Que sono...
 3466 Onde será que fazem os Medabots?
-3467 A Gangue RubberRobo existia mesmo!
+3467 A Gangue Robô de Borracha existia mesmo!
 3468 Eu decidi brincar com os Medabots só 30 minutos por dia!
 3469 E aí? Tem feito medalutas?
 3470 Hoje esqueci de trazer o meu Medawatch...
@@ -29,7 +29,7 @@
 3473 Você é mesmo forte, %!
 3474 A sua defesa ainda tem falhas!
 3475 Entendi. Então fica para outra vez!
-3476 Olá, %!|Graças a você, a Gangue RubberRobo sumiu e a escola não foi destruída! Muito obrigado mesmo!
+3476 Olá, %!|Graças a você, a Gangue Robô de Borracha sumiu e a escola não foi destruída! Muito obrigado mesmo!
 3477 %! A Erika disse que ia a Daikichi!
 3478 Este lugar é bom para passear com a tartaruga!
 3479 Tomara que aqueles esquisitos de malha não apareçam mais!
@@ -90,11 +90,11 @@
 3534 Já juntei 10 medalhas! Que sorte!|Ué? São todas Medalhas Fósseis?! Puxa...
 3535 Dizem que ainda há medalhas com poderes ocultos!
 3536 Estas são as Ruínas da Medalha! Fique à vontade!
-3537 Somos o Esquadrão das Medalhas da Gangue RubberRobo, robô!|Mas até quando a gente vai ficar aqui, robô?
+3537 Somos o Esquadrão das Medalhas da Gangue Robô de Borracha, robô!|Mas até quando a gente vai ficar aqui, robô?
 3538 Aqui é um breu, robô! Por isso a nossa pele fica branca, robô!
 3539 Aqui era a fábrica de doces.
 3540 Não dá para entrar na empresa.
-3541 Será que eu também entro na Gangue RubberRobo? Hã? Ela já acabou?!
+3541 Será que eu também entro na Gangue Robô de Borracha? Hã? Ela já acabou?!
 3542 Este é o prédio da sede dos Medalutadores!
 3543 Olá, Hipermedalutador %!
 3544 Olá, Hipermedalutador %!

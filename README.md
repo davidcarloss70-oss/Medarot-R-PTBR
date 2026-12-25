@@ -22,7 +22,7 @@
 | Faixa 1 (56.643.216 bytes) | SHA-256 |
 |---|---|
 | Original | `0dd01b304221acada29fd263a3777959d9491190e885d1c8ff2f866ac027d732` |
-| Traduzida | `0a72d889929dac8388bde36ca58b3899fb9f1635891cb97b2945549ae3fe0f73` |
+| Traduzida | `3cf3dbd4ee5b0c884c8eb38a2eb27420163c863cd182907e3ca7ef3ab6cce36f` |
 
 O repositório não inclui o jogo: é preciso ter o seu próprio disco.
 
@@ -47,7 +47,9 @@ Medabot, Medalutador, **Medaluta** (a luta), Medawatch, Medaforça, Tinpet. Não
 
 ## Testado em emulador
 
-**Correção de 25/12/2026:** a primeira versão travava no logo do PlayStation no DuckStation e em aparelhos que usam o BIOS original. Se você baixou antes, aplique o patch novo no disco japonês original. Nesta versão, no DuckStation, foram conferidos a abertura, o menu e o começo de um jogo novo. Os demais itens abaixo foram testados no PCSX ReARMed; salvar e carregar no DuckStation ainda não foi testado.
+**Correção de 25/12/2026:** a primeira versão travava no logo do PlayStation no DuckStation e em aparelhos que usam o BIOS original. Se você baixou antes, aplique o patch novo no disco japonês original. Nesta versão, no DuckStation, foram conferidos a abertura, o menu e o começo de um jogo novo. Os demais itens abaixo foram testados no PCSX ReARMed; salvar e carregar no DuckStation também funcionaram.
+
+**Segunda correção do mesmo dia:** na batalha, a primeira linha do menu saía embaralhada e nomes com mais de 8 letras sumiam no DuckStation. A gangue RubberRobo passou a se chamar Gangue Robô de Borracha.
 
 Abertura, começo da história, menus, itens, loja, Medanet, senha, mapa, salvar e carregar no Memory Card, e lutas inteiras com vitória e derrota.
 

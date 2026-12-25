@@ -20,10 +20,10 @@
 370 Nossa! Se eu não correr, chego atrasado!|Tchau, já vou!!
 371 Agora vai ficar bem mais fácil fazer compras!
 372 Já vou preparar a comida!
-373 Mãe! Hoje eu dei uma surra numa tal de Gangue RubberRobo!
-374 A Gangue RubberRobo?! %! Isso é verdade?!
+373 Mãe! Hoje eu dei uma surra numa tal de Gangue Robô de Borracha!
+374 A Gangue Robô de Borracha?! %! Isso é verdade?!
 375 É, sim.
-376 O Corpo Select do papai também está atrás dessa Gangue RubberRobo, mas ainda nem sabe quem eles são. É melhor você não se meter com eles!!
+376 O Corpo Select do papai também está atrás dessa Gangue Robô de Borracha, mas ainda nem sabe quem eles são. É melhor você não se meter com eles!!
 377 Tá bom, vou tomar cuidado.
 378 Por hoje chega... Vou dormir.|Amanhã eu vou a Kodawari, a cidade de que a vovó da Kameya falou... Como será que é lá?
 379 Não volte muito tarde.
@@ -187,8 +187,8 @@
 537 Uns esquisitos estão vendendo peças de Medabot ali!
 538 Os esquisitos que vendiam peças de Medabot foram embora...
 539 Será que a vovó da Kameya, em Daikichi, está bem? Se estiver, ela vende peças para mim...
-540 Aqueles que vendem peças ali parecem a Gangue RubberRobo...|Hã? Não conhece a Gangue RubberRobo? É um pessoal que vivia aprontando antigamente.
-541 Aqueles que vendiam peças eram mesmo a Gangue RubberRobo.
+540 Aqueles que vendem peças ali parecem a Gangue Robô de Borracha...|Hã? Não conhece a Gangue Robô de Borracha? É um pessoal que vivia aprontando antigamente.
+541 Aqueles que vendiam peças eram mesmo a Gangue Robô de Borracha.
 542 Queria curtir uma medaluta com as peças novas... Mas são caras demais para mim!
 543 Uma menina entrou naquela moita agora há pouco.|Ela levava uma coisa parecida com uma câmera...
 544 A menina que entrou na moita é sua amiga?
@@ -203,8 +203,8 @@
 553 Façam fila, façam fila, robô!
 554 Que estranho... Me disseram que ele foi visto por aqui... Aonde será que foi?
 555 Ah, você de novo? Se vir os piratas, me avise!
-556 Xi... Dá para comprar as peças novas sem ser num lugar destes...|Hã? O garoto também veio comprar peças? Esquece! Esquece! É tudo trapaça! Quem vende as peças ali é a Gangue RubberRobo!
-557 A Gangue RubberRobo?!
+556 Xi... Dá para comprar as peças novas sem ser num lugar destes...|Hã? O garoto também veio comprar peças? Esquece! Esquece! É tudo trapaça! Quem vende as peças ali é a Gangue Robô de Borracha!
+557 A Gangue Robô de Borracha?!
 558 Antigamente eles só aprontavam com os Medabots... Pelo jeito, voltaram à ativa.
 559 Então os tais piratas também...
 560 Isso mesmo!|Eles aparecem em todo canto, juntam medalhas e peças|e vendem a preço de ouro!!|Agora mesmo foram limpar o estoque da Kameya, em Daikichi.|Mas não vão achar a loja tão fácil assim.|Já sei! Vou te dar uma coisa especial!
@@ -213,7 +213,7 @@
 563 Pode, faz parte do serviço...
 564 Hã?
 565 Nada, nada, é coisa minha...|Meu nome é Catequina. Muito prazer!
-566 A Gangue RubberRobo foi para a Kameya, em Daikichi.
+566 A Gangue Robô de Borracha foi para a Kameya, em Daikichi.
 567 O que está fazendo aí, parado? O Fantasma Renegado vai perceber a gente!
 568 Uau!! Erika!!
 569 Então era aqui que você estava!!
@@ -221,7 +221,7 @@
 571 Sobre isso... Parece que eles foram para Daikichi...
 572 Quê?! Sério?!
 573 Por que não falou logo?!!|Então eu vou na frente para Daikichi! Venha também, %!
-574 Ei!! Erikaaa! Eles são uma tal de Gangue RubberRobo...|Já foi. Ai, ai...
+574 Ei!! Erikaaa! Eles são uma tal de Gangue Robô de Borracha...|Já foi. Ai, ai...
 575 O que uma criança quer num lugar destes?!
 576 Dizem que, juntando os 4 "Papéis", acontece uma coisa boa!
 577 É um presente do Kawamura-á!|Vamos, pegue!
@@ -259,7 +259,7 @@
 609 Você conseguiu, %! Agora dá para atrair o Fantasma!!
 610 Paradinhos aíííí! Essas peças são minhas!
 611 E-este é o Fantasma Renegado...?!|Era assim que ele era?
-612 Eu nãããão sou o Fantasma Renegado! Eu sou o Red Makkou! Um cara legal que ama o mar e os Medabots!|Pela ambição da Gangue RubberRobo, vou comprar todas as peças novas!|Compro tudo agora e vendo depois a preço de ouro! E eu ganho três de cada: uma para guardar, uma para admirar e uma para trocar!|Por isso, ninguém vai me atrapalhar! Entendeu? Então passe logo as peças para cá!
+612 Eu nãããão sou o Fantasma Renegado! Eu sou o Red Makkou! Um cara legal que ama o mar e os Medabots!|Pela ambição da Gangue Robô de Borracha, vou comprar todas as peças novas!|Compro tudo agora e vendo depois a preço de ouro! E eu ganho três de cada: uma para guardar, uma para admirar e uma para trocar!|Por isso, ninguém vai me atrapalhar! Entendeu? Então passe logo as peças para cá!
 613 Nada disso! Estas peças são de todo mundo!|Nenhum maníaco vai ficar com tudo!
 614 O quêêêê?! Eu não sou maníaco! Eu sou colecionadooor!
 615 É a mesma coisa!
@@ -282,9 +282,9 @@
 632 Que bom, que bom! Então vou avisar o meu amigo. Kodawari fica daqui bem para a esquerda.|Vá amanhã, depois da escola.
 633 Muito obrigado, vovó!
 634 De nada. Voltem sempre!
-635 Então eles se chamam Gangue RubberRobo! Consegui umas fotos incríveis!
+635 Então eles se chamam Gangue Robô de Borracha! Consegui umas fotos incríveis!
 636 Hã? Você tirou fotos?
-637 É claro! Continue derrotando a Gangue RubberRobo, viu?!
+637 É claro! Continue derrotando a Gangue Robô de Borracha, viu?!
 638 Não me diga que eu vou ter que correr atrás deles para sempre?
 639 Ora, e não aceito um não!|Foi graças a mim que você virou um medalutador tão forte!
 640 Ah, não! Eu não quero isso!

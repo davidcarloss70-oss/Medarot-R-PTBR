@@ -5,8 +5,8 @@
 719 Que nada, vai dar tudo certo! O % já é um homenzinho!
 720 Isso mesmo! Não precisa se preocupar!|Bom, já vou!!
 721 E não se esqueça de estudar direitinho!
-722 Pai! Hoje eu derrotei a Gangue RubberRobo de novo!
-723 O quê?!! A Gangue RubberRobo outra vez?!
+722 Pai! Hoje eu derrotei a Gangue Robô de Borracha de novo!
+723 O quê?!! A Gangue Robô de Borracha outra vez?!
 724 Foi! Eles só usam os Medabots para aprontar!
 725 Entendi. O Corpo Select está investigando, mas é difícil descobrir quem eles são. Estamos num beco sem saída!
 726 Tomara que sejam presos logo!
@@ -41,16 +41,16 @@
 755 Atchim!
 756 O que você quer com o sexto ano?
 757 Esta é a sala do quinto ano.
-758 O medalutador % expulsa a Gangue RubberRobo!!...
+758 O medalutador % expulsa a Gangue Robô de Borracha!!...
 759 %, já juntou muitas medalhas?
 760 Onde será que fazem os Medabots?
-761 O meu irmão me contou que, antigamente, existia uma organização do mal chamada Gangue RubberRobo!
+761 O meu irmão me contou que, antigamente, existia uma organização do mal chamada Gangue Robô de Borracha!
 762 Vamos medalutar qualquer dia!
 763 Não consegui comprar as peças novas...
 764 Ei, ei, não tem muita gente estranha ultimamente?
 765 Como será que se fica forte com Medabots?
 766 E então, já foi à fábrica de doces?
-767 Dizem que a Gangue RubberRobo apareceu no Parque Central!
+767 Dizem que a Gangue Robô de Borracha apareceu no Parque Central!
 768 Esta cidade também ficou perigosa!
 769 O professor já vem! Vá para o seu lugar!
 770 Bom dia, turma! Vamos aprender e nos divertir hoje também!
@@ -186,9 +186,9 @@
 900 Eu estava voltando com os materiais que o senhor pediu...|...quando uns sujeitos muito doidos me atacaram... E deu nisso... Me perdoe, mestre...
 901 Mas que coisa! E quem foi que fez isso com você?
 902 Uns esquisitos com um aquário na cabeça...|Só ficavam gritando "robô, robô"...
-903 É a G-Gangue RubberRobo!
-904 Que Gangue RubberRobo é essa?
-905 A Gangue RubberRobo só usa os Medabots para aprontar!
+903 É a G-Gangue Robô de Borracha!
+904 Que Gangue Robô de Borracha é essa?
+905 A Gangue Robô de Borracha só usa os Medabots para aprontar!
 906 O quêêê?! Usam os Medabots para o mal?! Isso eu não perdoo!
 907 Mestre, pior que isso... Assim não vamos aprontar os Medabots da Expo Medabot até amanhã!
 908 E isso importa agora?!|...Quer dizer... importa, sim. Sem este serviço, a gente morre de fome!
@@ -211,15 +211,15 @@
 925 %, olhando para você, eu me lembro de quando era moço!
 926 %! Contamos com você!
 927 %! Muito obrigado por tudo!
-928 A G-Gangue RubberRobo!
+928 A G-Gangue Robô de Borracha!
 929 O que é, robô?
 930 Devolvam os materiais de Medabots!
 931 Isso não dá, robô! Quem nos atrapalha leva castigo, robô! O seu adversário é o Capanga 55, robô!!
 932 Ele é f-forte, robôôô!!
 933 Eu já disse que não e é não!
 934 Continua com isso, velho? Sem os materiais, você não trabalha!
-935 Se melhorar os Medabots da chefa e fizer os Medabots da Gangue RubberRobo, a gente divide os materiais!
-936 Aqui vai ser a fábrica de Medabots da Gangue RubberRobo, robô!
+935 Se melhorar os Medabots da chefa e fizer os Medabots da Gangue Robô de Borracha, a gente divide os materiais!
+936 Aqui vai ser a fábrica de Medabots da Gangue Robô de Borracha, robô!
 937 Ajudar bandido? Prefiro fechar a oficina!!
 938 I-isso não pode, robô! Nós damos muito valor ao seu talento, robô!
 939 Velho! Diga logo que sim! Consertar sucata de Medabot não leva a nada!
@@ -229,8 +229,8 @@
 943 Ah! É o %!!
 944 Ah! É quem derrotou o senhor Red Makkou, robô!
 945 Isso não é bom, robô! O plano falhou, robô! Vamos fugir, robôôô!
-946 Ei, pessoal da Gangue RubberRobo?! Esperem por mim! Ah, chefa, vou indo!
-947 E-ei! Spike! Sloan!! Pessoal da Gangue RubberRobo...|Droga! Todo mundo fugiu!
+946 Ei, pessoal da Gangue Robô de Borracha?! Esperem por mim! Ah, chefa, vou indo!
+947 E-ei! Spike! Sloan!! Pessoal da Gangue Robô de Borracha...|Droga! Todo mundo fugiu!
 948 Mas que coisa! Que coisa! Com medo do %...|Ei! %!! Agora você me deixou furiosa de verdade! Vai ver do que eu sou capaz!
 949 Droga! Você me paga!
 950 E não voltem mais!
@@ -255,7 +255,7 @@
 969 Erika! Onde você estava...?
 970 E-eu me perdi!!
 971 Eu já visitei a oficina.
-972 Quêêê?! É mesmo?! Não me diga que a Gangue RubberRobo apareceu!
+972 Quêêê?! É mesmo?! Não me diga que a Gangue Robô de Borracha apareceu!
 973 E você derrotou eles de novo, %?
 974 É... Mais ou menos... No fim, quem lutou comigo foram os Screws.
 975 Aaah, não!|Como eu fui perder um furo desses?!!

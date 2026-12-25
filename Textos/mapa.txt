@@ -444,7 +444,7 @@
 800dfbd8 Oinc! Isso não é nada bonito, oinc!
 800dfbfc Vai me desobedecer, é?
 800dfc1c Vou enlouquecer o Medabot de vocês, zansu!
-800dfc48 A ambição da Gangue RubberRobo não pode acabar aqui!
+800dfc48 A ambição da Gangue Robô de Borracha não pode acabar aqui!
 800dfc8c Bora fazer uma medaluta!!
 800dfcac Está querendo briga comigo, do clube de Medabots?!
 800dfce4 O meu Medabot é bem duro, viu, chefia?
@@ -534,7 +534,7 @@
 800e0e74 O caminho da justiça é duro, senhor!
 800e0e9c Snif… Perdi, mas foi uma luta feliz
 800e0ecc Aah… O meu espaço… O meu sonho…
-800e0f00 Glória à Gangue RubberRobo!
+800e0f00 Glória à Gangue Robô de Borracha!
 800e0f24 Você me paga! Esse Medabot ainda vai ser meu!
 800e0f64 Oiiinc!! Que lindo, oinc!!
 800e0f90 Aaai, não! Eu perdi?!

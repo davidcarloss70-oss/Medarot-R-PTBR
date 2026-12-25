@@ -111,6 +111,8 @@ def main(saida):
     E.junta(); print('espaço livre no programa:',E.resta())
     cadeias.tabelas(x,E); cadeias.troca(x,'sistema',E,None,ini=0x800)
     cadeias.listas(O,x,E); motor.fmap(O['FMAP'],S); textos_menu(O,x,E); cadeias.medaforca(O['MAKE'],x,E); motor.numeros(O['FMAP'],0); motor.numeros(O['TITLE'],0x8009479c-0x80097320)
+    # linha de 18 espaços japoneses usada para limpar a caixa: no motor novo o byte 0x40 é um "h"
+    q=0x8008c8d4-motor.BO; assert O['TEST'].b[q:q+36]==b'\x81\x40'*18; O['TEST'].b[q:q+36]=b'\x0c\x12'+bytes(34)
     O['TEST'].troca(0x800a02e4,'li v0,0x47','li v0,0x42')  # nome do braço esquerdo começa 5 pontos antes
     # nome do arquivo no Memory Card: Shift-JIS de largura dupla, 32 letras
     ct='ＭＥＤＡＢＯＴ　Ｒ　－　ＤＡＤＯＳ　ＳＡＬＶＯＳ'.ljust(32,'　').encode('cp932'); assert len(ct)==64

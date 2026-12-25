@@ -69,7 +69,7 @@
 8008bd40 Golpe normal
 8008bd50 Medalha parente da "Enigma"/Não combina com peça nenhuma
 8008bd74 Medalha feita por Chisan Hoketa/Não combina com peça nenhuma
-8008bd9c Medalha feita pela RubberRobo/Não combina com peça nenhuma
+8008bd9c Medalha do Robô de Borracha/Não combina com peça nenhuma
 8008bdc0 Medalha do Corpo Select/Não combina com peça nenhuma
 8008bde4 Medalha estranha sem marca/Não combina com peça nenhuma
 8008be08 Medalha bem equilibrada/Não combina com peça nenhuma

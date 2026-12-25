@@ -88,7 +88,7 @@
 1124 Pode entrar!
 1125 %! Já de volta?
 1126 Hum... Catequina?
-1127 Soube que você derrotou o Green Pork, da Gangue RubberRobo!
+1127 Soube que você derrotou o Green Pork, da Gangue Robô de Borracha!
 1128 Hã? Como é que você sabe?
 1129 Eu sei de tudo!
 1130 A-ah, é...?
@@ -176,8 +176,8 @@
 1212 O mestre está nos bastidores.
 1213 Ora, se não é o %! Muito prazer em vê-lo!|Vim com o mestre entregar uma mercadoria.|Hã? O mestre? Está nos bastidores!|Ah, já sei! Se for falar com ele, leve isto! Ele vai ficar feliz! Vá logo!
 1214 Conseguiu o "Crachá da Equipe"!
-1215 Que desgraça, %!|Tem uma gente trocando as peças dos Medabots sem permissão! E ainda por cima grudam tudo com cola!|Só pode ser coisa da tal Gangue RubberRobo!
-1216 %! Era mesmo a Gangue RubberRobo!
+1215 Que desgraça, %!|Tem uma gente trocando as peças dos Medabots sem permissão! E ainda por cima grudam tudo com cola!|Só pode ser coisa da tal Gangue Robô de Borracha!
+1216 %! Era mesmo a Gangue Robô de Borracha!
 1217 Daqui para a frente é a cabine do condutor.
 1218 Aqui são os bastidores.
 1219 Ei, não pode! Daqui para a frente, só entra quem tem o Crachá da Equipe.|Você tem o Crachá da Equipe? Se tiver, mostre.
@@ -200,9 +200,9 @@
 1236 Não quero, oinc!! Toma!!
 1237 Uau! Kantaroth! Kantaroth!!
 1238 Oinc! Oinc, oinc, oinc! Por um bom tempo esse Medabot não se mexe, oinc!! E agora eu fujo, oinc!!
-1239 A Gangue RubberRobo de novo?!
+1239 A Gangue Robô de Borracha de novo?!
 1240 Vamos atrás dele, rápido!
-1241 Apareceu a Gangue RubberRobo!
+1241 Apareceu a Gangue Robô de Borracha!
 1242 %! Você tem que salvar o senhor Cutter!
 1243 Vou ver o Circle Cutter! O meu coração está disparado!
 1244 Que horror! Vou fugir!
@@ -247,7 +247,7 @@
 1283 %! Já vai começar!
 1284 %! Faça alguma coisa, rápido!
 1285 Vou entrevistar o senhor Cutter até cansar!
-1286 Apareceu a Gangue RubberRobo!|%! Salve logo o senhor Cutter!
+1286 Apareceu a Gangue Robô de Borracha!|%! Salve logo o senhor Cutter!
 1287 Vamos ouvir o senhor Cutter! Que emoção!
 1288 Kantarooth! Não desgruda, mano!
 1289 Ufa! O meu Medabot voltou ao normal, mano! Cadê aquele cara, mano?
@@ -277,7 +277,7 @@
 1313 Tch! Seja quem for, não vou perdoar!|Ninguém mexe com o nosso Clube de Medabots!
 1314 Aonde o Rintaro se meteu, visse...? Ai, ai...
 1315 O meu Dondogu virou um dogu esquisito, visse?!
-1316 Então o culpado era a tal Gangue RubberRobo, visse? Quem será essa gente, visse?
+1316 Então o culpado era a tal Gangue Robô de Borracha, visse? Quem será essa gente, visse?
 1317 Sim! Uma medaluta, não é? Então, boa sorte!
 1318 Parabéns! O seu prêmio é uma medalha!
 1319 Conseguiu a medalha "Kappa"!
@@ -299,7 +299,7 @@
 1335 Ele virou um ursinho tão feio, urso...
 1336 Buá! Não quero mais me perder, urso!
 1337 %! Esta peça é incrível! A defesa é altíssima!|Contra esta peça, talvez até você perca, %!
-1338 %!|A Gangue RubberRobo mexeu nos Medabots agora há pouco!
+1338 %!|A Gangue Robô de Borracha mexeu nos Medabots agora há pouco!
 1339 Parabéns! O seu prêmio são peças de Medabot!
 1340 Conseguiu a peça de cabeça:/"Raio Kappa"!
 1341 Conseguiu a peça de braço direito:/"Bomba Pepino"!
@@ -324,7 +324,7 @@
 1360 Opa, %!|Desculpe!|Parece que eles pegaram o senhor Cutter!
 1361 Xi!! É ele de novo!!
 1362 O que é que vocês querem, afinal?!!
-1363 Oinc! Oinc! Oinc! A Expo Medabot agora é da Gangue RubberRobo, oinc! E todos os Medabots do Bikkuri Site vão ser nossos! Oinc, oinc, oinc!|O senhor Cutter vai para a Base RoboRobo criar comigo os Medabots RoboRobo, oinc!
+1363 Oinc! Oinc! Oinc! A Expo Medabot agora é da Gangue Robô de Borracha, oinc! E todos os Medabots do Bikkuri Site vão ser nossos! Oinc, oinc, oinc!|O senhor Cutter vai para a Base RoboRobo criar comigo os Medabots RoboRobo, oinc!
 1364 E este aí, quem é, oinc?
 1365 É um tal de %, um chato que vive nos atrapalhando, robô!
 1366 Foi você, %, que derrotou o Red Makkou, oinc?|Perder para uma criança... O Red Makkou não é de nada, oinc!
