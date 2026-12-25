@@ -1,0 +1,351 @@
+0 Au, au... Au!
+1 Salty... Bom dia.
+2 Caim! Caim!
+3 Que foi, Salty?! Para, isso faz cócegas!
+4 Au, au, au... Au!
+5 Puxa, por que você está tão animado assim?
+6 Hã? Ah! Será que é...?!
+7 Que demais! É um Medabot!!
+8 Uau, que legal!!|É o tipo Kabuto que eu sempre quis!!|E ainda veio com um Tinpet!!
+9 Você ganhou o "Tinpet Masculino"!
+10 Você ganhou a peça de cabeça "Míssil"!
+11 Você ganhou a peça de braço direito "Revólver"!
+12 Você ganhou a peça de braço esquerdo "Submetralhadora"!
+13 Você ganhou a peça de pernas "Ochitsuka"!
+14 Muito bem! Vou montar agora mesmo!
+15 Pronto, terminei!!
+16 Snif, snif, snif...
+17 Não, Salty! Não pode!|Bom, primeiro tenho que registrar meu nome no Medawatch...
+18 Agora falta dar um nome ao Medabot.|Que nome eu escolho...?
+19 Prontinho!|Vai, $!! Pega o Salty!!
+20 Au, au, au!
+21 .........Ué?
+22 Caim?
+23 Deixa eu ver...
+24 ...Já sei! Falta colocar a medalha!
+25 Só que eu não tenho nenhuma medalha...|Que droga...
+26 Ah, tudo bem! Vou juntar dinheiro e comprar a medalha!|Por enquanto, vou guardar o Medabot.
+27 Então já vou indo, Salty!
+28 Au, au!!
+29 Au, au, au!
+30 Bom dia! Obrigado pelo Medabot!
+31 Bom dia, %!|Afinal, hoje é o seu aniversário!|Mas a mamãe fica preocupada...|Se você só pensar em Medabots, vai acabar igual àquele tal de Henry...|...e vai parar de estudar, não vai?
+32 O Henry é um Medalutador incrível!|E eu vou estudar direitinho!
+33 Bom, se for assim, tudo bem...|Ah, e aqui está a sua mesada deste mês.
+34 Oba! Hoje é meu dia de sorte!!|Obrigado!
+35 Você ganhou 3000 ienes!!
+36 Agradeça ao seu pai também!
+37 Tá bom!!
+38 Obrigado pelo Medabot!
+39 Bom dia, %!|Gostou do Medabot? Fazia tempo que você queria um, né?|Sua mãe foi contra, mas um menino precisa ficar forte!! Cuide bem dele!
+40 Pode deixar! Eu sei!
+41 %, a aula já vai começar! Anda logo!
+42 E antes de ir para a escola, passe na casa da Erika para buscá-la!
+43 Tá! Tchau, já vou indo!!
+44 Você vai se atrasar para a escola!|Passe logo na casa ao lado para buscar a Erika.
+45 Bem-vindo! Está com fome?/ Estou! Morrendo de fome!/ Vou brincar mais um pouco!*
+46 A comida já vai ficar pronta!
+47 %! E como vai o seu Medabot?
+48 Muito bem! Hoje eu derrotei um Medalutador malvado!
+49 É mesmo?! Mal posso esperar para ver até onde você vai chegar, %!
+50 Hoje chega... Vou dormir...|Mas quem diria, eu sendo chamado de Medalutador!|Medalutador... Medalutador %...|O que será que a Erika vai escrever naquela matéria...?
+51 Volte cedo para casa, viu?
+52 %, você não vai para a escola?
+53 Oi, %! Bem-vindo de volta.
+54 Tenho que ir buscar a Erika!!
+55 Ei! Nada de aprontar por aí com o Medabot, hein!
+56 A aula já não vai começar?
+57 Dá para comprar peças a qualquer hora na loja de conveniência.
+58 Também dá para lutar na loja de conveniência.
+59 Cuidado! Se um Medabot ficar sem peças, ele não pode mais lutar.
+60 Na medaluta, quem pode mais come churrasco! Quer dizer, chora menos! Só os Medalutadores fortes são os maiorais!
+61 Sabe o que é bom nos Medabots? É que crianças e adultos lutam de igual para igual!
+62 A aula já não vai começar? Você vai se atrasar!
+63 Tomara que esta loja abra logo...
+64 A Medal TV fica logo adiante, mas a passagem está fechada para obras!
+65 E a escola, garoto?
+66 Criança não deve ir sozinha para Medarópolis tão tarde!
+67 As medalhas têm um poder incrível chamado Medaforça.
+68 No ranking dos Medalutadores tem muita gente forte. Você precisa se esforçar para subir!
+69 Logo vai ficar pronta uma fábrica de doces aqui. Mas até lá não dá para entrar!
+70 Aqui é o posto do Corpo Select, senhor! Se houver qualquer incidente, avise-me imediatamente!
+71 Bem que podia acontecer alguma coisa... Mas a paz é o mais importante, sim, senhor!
+72 Ah, é mesmo! Tenho que ir buscar a Erika!!
+73 Bom dia!!
+74 Ora, bom dia, %!|Sabe, a Erika tinha reunião do clube e saiu bem cedinho para a escola.
+75 Ah, é?
+76 Acho que você a encontra no clube do jornal... Desculpe, viu, %?
+77 Entendi. Vou passar no clube do jornal.
+78 Com licença!!
+79 %, a Erika já foi para a escola faz tempo. Será que ela não está no clube do jornal?
+80 Entendi. Desculpe incomodar.
+81 Ora, %! Bem-vindo de volta!|A Erika ainda está na escola. Precisa de alguma coisa?
+82 Não, nada. Desculpe incomodar.
+83 Os Screws estão tirando fotos no pátio e a gente não pode brincar!
+84 Que dia bonito hoje!
+85 Vi o jornal da escola! Será que eu também consigo fazer o que você fez, %?
+86 A aula ainda não começou!
+87 Droga! Vou me atrasar!
+88 Os Screws não se cansam disso, hein...
+89 Hoje vamos ter aula de Medabots. Mal posso esperar!
+90 Você conhece um tal de Henry? Dizem que ele era absurdamente forte com Medabots!
+91 Cheguei cedo para uma medaluta, mas com os Screws aí...
+92 O meu Medabot é muito forte, viu?
+93 Estou juntando amigos para formar um time de Medabots. Quer entrar também?
+94 Será que os Screws vão sair no jornal da escola de novo?
+95 Ultimamente tem tanta lição de casa que nem dá para brincar com o Medabot.
+96 Eu também queria sair no jornal da escola!
+97 Hmm... Falta uma matéria emocionante aqui!
+98 Falando nisso, agora há pouco alguém passou correndo para o ginásio!
+99 Será que desse jeito a gente termina dentro do prazo?
+100 Acho que quem entrou no ginásio agora há pouco foram os Screws...
+101 Hã? Estão fazendo alguma coisa no pátio...
+102 Upa! Que tal os movimentos do meu Medabot? Fotografa direito, hein!
+103 Com esta, já são três semanas seguidas na capa do jornal, chefa!
+104 ...Chefa... estrela... Incrível...
+105 Bom dia, presidente!
+106 E aí, %!
+107 O que vocês estão fazendo?
+108 Ah, isto?|Estou tirando a foto da capa do jornal de hoje, mas esses três não param de me encher para aparecer!
+109 Entendi... Que trabalheira...
+110 Ah, é! A Erika foi comprar filme na loja de conveniência e até agora não voltou!|Desculpe pedir, %, mas você pode ir buscá-la?
+111 Claro, pode deixar.
+112 Então conto com você.
+113 Ei, o que vocês estão cochichando? Tira logo a foto!
+114 Tá, tá! Essa pose ficou ótima!
+115 %! Vá buscar a Erika na loja de conveniência! O filme já acabou!
+116 Ei! Dá para não atrapalhar?
+117 Está atrapalhando! Sai da frente!
+118 ...Atrapalha...
+119 Deixa eu ver... Cadê a Erika...?
+120 Senhor cliente! Esta é uma loja séria!|Não podemos comprar um Medabot de origem desconhecida!
+121 O que está dizendo, robô?! Este Medabot é incrível, robô! É uma raridade, robô!|Não saio daqui até você comprar, robô!
+122 Que situação! Assim nenhum cliente vai entrar!
+123 Decida logo, robô! Se não comprar, este Medabot vai se zangar, robô!
+124 Vamos, vamos, vamos!
+125 E-e-espera aí!
+126 Resolveu comprar, robô? Hã? Ainda não? Então que tal uma medaluta, robô?
+127 A-ai, ai, ai!!|E-eu estou trabalhando, então fica para a próxima!!
+128 Tsc! Quem mais...?
+129 É a minha chance, enquanto ele se distrai...
+130 Hehe...|Ei, garotinho! Vamos medalutar, robô?
+131 Quem... eu?
+132 Isso! Somos todos amigos, robô! E você tem cara de fracote, robô!
+133 É que... sabe...|Eu nunca lutei numa medaluta, e além disso não tenho nenhuma medalha...
+134 Robô?! Ainda existe criança que nunca medalutou, robô?! Hahaha! Que atrasado, robô!
+135 D-droga! Se eu tivesse uma medalha...
+136 Vamos colorir a mesa de jantar!|E todos juntos impedir a beliscada!
+137 Hã?! Q-quem é você...?!
+138 Conservado em temperatura ambiente e recheado de amor!|O elegante Medalutador, o Fantasma Renegado, acaba de chegar!
+139 Tome, use isto!
+140 Você ganhou a medalha "Kabuto"!
+141 Muito bem! Agora chame o seu Medabot!!
+142 S-sim!
+143 Lá vai! Transferir Medabot!!|Venha, $!!
+144 Agora coloque a medalha no Medabot!!
+145 S-sim!
+146 Você colocou a medalha no Medabot!!
+147 Hehehe... Contra um novato vai ser moleza, robô! Está pronto, robô?
+148 Então... Medaluta, começar!!
+149 Não acredito! Perdi para um novato, robô!!
+150 Muito bem, garoto! Você lutou de um jeito admirável!!
+151 Ah, que nada...
+152 Foi mesmo a sua primeira medaluta?
+153 Foi.
+154 Ah, ainda bem que eu trouxe a câmera!
+155 Ah, Erika! Desde quando você está aí?
+156 Desde o começo!
+157 Então você podia ter ajudado...
+158 Do que está falando?! Você venceu fácil sozinho, %!|Aliás, %, foi a sua primeira medaluta, não foi?
+159 F-foi, mas...
+160 Já tenho a manchete do jornal da escola!!|"% derrota o misterioso vendedor da loja de conveniência!" Que tal?
+161 Hã? Você vai pôr isso no jornal da escola?
+162 É claro! Um furo desses não aparece todo dia!
+163 Ah, não, foi só sorte...|Que vergonha sair no jornal da escola por causa disso...
+164 Ué? %, quem é esse homem com essa roupa esquisita?
+165 E-eu sou o Fantasma Renegado! O defensor da justiça que protege a paz!
+166 %, você conhece esse sujeito? Acho melhor tomar cuidado.
+167 .........
+168 Ah, não! Preciso voltar logo e colocar esta foto no jornal!
+169 Ah, é!|Ganhei isto de brinde quando comprei o filme. Pode ficar, %!
+170 Você ganhou o "Porta-Cartões"!
+171 E-ei! Erika!|Ah, preciso devolver a medalha!
+172 Aqui está. Muito obrigado!
+173 Pode ficar com essa medalha! É um agradecimento por derrotar o vilão!
+174 Uau, é sério?! Muito obrigado!!
+175 Cuide bem dessa medalha!
+176 S-sim!
+177 Aquele garoto... Será que ele...?|Melhor avisar aquela pessoa...
+178 Bem-vindo!! Temos peças de todo tipo!!
+179 Se você se esforçar, vai ficar cada vez mais forte!!
+180 Bem-vindo!
+181 Opa, não tenho tempo para fazer compras! Preciso ir para a escola!
+182 Muito obrigado!
+183 Aqui é a sala dos professores. Eles estão em reunião agora.
+184 Não pode usar Medabots para brigar!
+185 Ouvi dizer que o Corpo Select nem é tão forte assim!
+186 Vi o jornal da escola! Mandou bem!
+187 A aula acabou! Vou logo para casa!
+188 A sala da quarta série fica no segundo andar. Esqueceu onde é a sua sala?
+189 O meu Medabot perdeu uma medaluta...
+190 Olha! O meu Medawatch não é uma graça?
+191 Meu sonho é ser uma Medalutadora como a Kirara.
+192 Ei, me ensina a medalutar um dia desses? Por favor!
+193 Onde será que está o Henry, que há muito tempo derrotou a Gangue RubberRobo...?
+194 Especial: Os Screws!!
+195 Medalutador %! Uma estreia de arrasar!!...
+196 Estão em reunião. Não dá para entrar...
+197 Está trancado...
+198 Aqui é a sala da quarta série.
+199 Na sexta série tem uma pessoa forte e assustadora na medaluta!
+200 A aula ainda não começou.
+201 Hoje também vou medalutar no caminho de casa!
+202 Alguém podia dar um jeito nos Screws. Eles vivem aprontando!
+203 Acabei de limpar e já está tudo sujo de novo! Aposto que foram os Screws!
+204 É verdade que você derrotou os Screws?!
+205 Hoje chega o novo professor de ciências! Mal posso esperar...
+206 Hehe... Vou pedir para o professor de ciências me ensinar sobre Medabots.
+207 O novo professor de ciências entende muito de Medabots, né?
+208 Bom dia!
+209 Boa tarde!
+210 Até logo!
+211 O que você quer aqui na sala da sexta série?
+212 Aqui é a sala da quinta série.
+213 Bom dia, %!
+214 O professor já vai chegar. Todo mundo sentado!
+215 Logo de manhã eu medalutei com a minha irmã e... Olha só! Ganhei esta peça!
+216 Ufa! Hoje eu estudei bastante!
+217 Sabe, estou pensando em entrar no clube do jornal. O que você acha?
+218 Sem um Medabot não dá para medalutar mesmo...
+219 A aula acabou, então vou para casa medalutar!
+220 Amanhã é a tão esperada aula de Medabots! Mal posso esperar!!
+221 Hoje estou com uma dor de barriga... Ai, ai, ai...
+222 Minha barriga ainda está doendo... Ai, ai, ai...
+223 Minha barriga já melhorou!
+224 A Erika já foi para o clube.
+225 Já encontrou a Erika?
+226 O seu lugar é atrás do meu. Senta logo!
+227 %! Me mostra o seu Medabot!
+228 Ah, você comprou mesmo um Medabot! Agora você é um dos nossos, né?
+229 A Erika saiu voando assim que o sinal tocou!
+230 Seu Medabot é legal, mas é meio antigo, né? Eu queria um novo...
+231 Eu decidi que só brinco com o Medabot 30 minutos por dia.
+232 Sei lá, estou meio sem ânimo...
+233 Hoje eu esqueci o Medawatch em casa...
+234 Será que o professor Jick também medaluta? Vou perguntar qualquer dia.
+235 Ei, você coleciona cartas de Medabots?
+236 Tomara que a aula comece logo...
+237 O novo professor não é demais?
+238 Seria bom se ensinassem sobre Medabots na aula de ciências, né?
+239 Quem apronta com Medabots acaba preso pelo Corpo Select!
+240 Se você só medalutar, não vai conseguir estudar.
+241 Falando nisso, não é amanhã que sai o novo modelo de Medabot?
+242 Bom dia, turma!|O professor de vocês, o senhor Otokoyama, foi para as montanhas treinar Medabots.|Por algum tempo, eu vou cuidar desta turma no lugar dele. Sou o professor Jick. É um prazer conhecer vocês!
+243 %! A foto ficou perfeita!
+244 Para o jornal da escola? Mas eu fico com vergonha...
+245 Que é isso! Você está enorme no jornal! E a manchete também ficou ótima! Agora você é famoso, %!|E pode ser o meu primeiro passo para virar jornalista!
+246 A-acha mesmo? Até que estou curioso...
+247 Ei! %! Erika!|Ainda estamos em aula! Façam silêncio!
+248 Tá bom...
+249 Depois da aula...
+250 O que significa isto?! A chefa não aparece em lugar nenhum!
+251 Ah, não!|Acordei cedo para sair no jornal da escola à toa!!
+252 Fomos enganados...! ...E este aqui, quem é?
+253 Vamos ver...|"Hoje de manhã, na loja de conveniência, % da turma 3 da quarta série derrotou com maestria um misterioso homem de malha numa medaluta!|E foi a primeira medaluta de %! Se isto não é um milagre, o que é?!"
+254 Que milagre o quê! Estão comparando a gente com essa bobagem?!|Humpf! Vamos já mostrar uma coisa para quem escreveu isso!
+255 Isso! Eles vão pagar por essa!
+256 ...Os Screws bravos dão medo...
+257 %...
+258 Depois passa no clube do jornal! Quero entrevistar você!
+259 O clube do jornal fica do lado direito do prédio, se não me engano...
+260 Li o jornal da escola! Derrotou um adulto! Mandou bem, %!
+261 Já é tarde, vá para casa.
+262 %, que tal entrar em algum clube?
+263 Fico feliz quando usam os Medabots para fazer o bem.
+264 %, precisa de alguma coisa?
+265 %, soube que você ajudou na loja de conveniência.|Já sei! Vou lhe dar isto!
+266 Você ganhou a medalha "Cobra"!
+267 Uau! Muito obrigado, professor!
+268 A Erika pediu para eu passar no clube do jornal...
+269 Preciso achar logo a Erika! Em que lugar da escola ela está?
+270 Cof! Cof!!
+271 O-o que aconteceu?!
+272 Os Screws apareceram do nada e jogaram tinta na gente porque não saíram no jornal!
+273 Que maldade!!|Você está bem?
+274 Eu estou bem!|Mas agora eles foram atrás da Erika!! Temos que ajudá-la logo!!
+275 O quê?! É sério?!|Presidente, fique aqui! Eu vou lá ajudar!!
+276 %! Soube que você derrotou um malvado na loja de conveniência!
+277 Os Screws devem estar perseguindo a Erika agora!
+278 %! Soube que você derrotou os Screws!
+279 Graças a você, vou conseguir escrever uma matéria incrível!
+280 Presidente! Esta tinta é à base de óleo, não sai!!
+281 Graças a você, parece que vamos terminar no prazo!
+282 Ai, não! Eu esfrego, esfrego e não sai!
+283 Ah, %! Estou escrevendo a matéria sobre o que aconteceu, então pode ir na frente.
+284 Ah, %! Estou escrevendo a matéria sobre o que aconteceu, então pode ir para casa na frente.
+285 Ah! Aquilo ali é...
+286 Como ousa tirar a minha foto da capa?!|Vai ter que me explicar direitinho o motivo!!
+287 P-porque achei que a foto e a matéria do % eram melhores!!|Se fizerem alguma coisa, vai sair no jornal!
+288 Pode publicar! Se for para eu sair no jornal, ótimo!|Ontem eu fiquei três horas no banho só para sair bonita na foto!|E agora, como você vai compensar isso?!
+289 E-esperem aí!!
+290 Ah, %!!
+291 Estou salva!
+292 Ei, ei! Quem é você? Não conhece os Screws, não?!
+293 Estão achando que a gente é brincadeira! Você quer se meter com a gente, é?
+294 N-não, não é bem isso...
+295 Ah! ...Este é o do jornal...
+296 Então o tal do % é você!
+297 Se a gente ganhar dele, a capa do jornal é nossa!
+298 Vamos, %! Acaba com esses três!!
+299 E-e-espera aí! Não me empurra, Erika!|E-eu só...
+300 O que você está resmungando?! Você derrotou aquele vilão na loja!|Você consegue, %!
+301 Ai!!
+302 Não sei qual é a sua, mas você está um milhão de anos atrasado para nos enfrentar!!
+303 Sloan! Dá uma lição bem dada nele!
+304 ...Tá... Vou fazer ele chorar muito...
+305 ...Perdi...
+306 Que papelão!|Beleza! Agora é a minha vez! Vou ficar com essas suas peças vagabundas!
+307 Chefa, eu perdi!!
+308 Que vergonha!!|Não tem jeito! Agora quem vai enfrentar você sou eu!|Eu sou a Samantha, famosa em toda esta área! Prepare-se!!
+309 Ai, ai, ai, ai!
+310 C-chefa!!
+311 Q-que raiva!! Como eu fui perder?!|Da próxima vez eu vou ganhar, ouviu?!!
+312 E-espera a gente, chefa!!
+313 Ufa! Consegui, acabou!
+314 %! Quando você quer, você consegue!!
+315 Puxa, isso não se faz...
+316 Ué, você ganhou, não ganhou?|Já tenho a manchete do jornal de amanhã!|"Medalutador %! Agora ele derrota os Screws!"|Assim, %, você vai estar na capa do jornal duas vezes seguidas!
+317 Quê?! Vai pôr no jornal de novo?|Mas e se eles quiserem se vingar?
+318 Que nada! Você é mais forte na medaluta, %! Já é um Medalutador de verdade!
+319 M-Medalutador...|Eu, um Medalutador... Até que soa bem...
+320 Aguarde o jornal de amanhã! Vou correndo escrever! Já vou indo! Obrigada por me salvar!
+321 Ufa... Por um momento achei que eu ia me dar mal...
+322 Eu... peguei no sono...|Vou lavar o rosto.
+323 Peguei no sono de novo...|Preciso lavar o rosto...
+324 Ei! Você aí! Tem um Medalutador chamado % nesta escola, não tem?
+325 Hã? S-sim, tem...
+326 Meu nome é Koji! Sou da quarta série da Academia Hanazono, na cidade vizinha.|Ouvi falar de um Medalutador chamado % e vim aqui para uma medaluta!
+327 Quê?!
+328 Vamos, pode chamar aqui esse Medalutador, o %?
+329 Então... Esse tal de % sou eu...
+330 Koji!!
+331 Ah! Karin! Eu falei para você não vir atrás de mim!
+332 Fiquei preocupada que você estivesse desafiando desconhecidos de novo.
+333 Eu quero lutar contra Medalutadores fortes!|Como esse %, que derrotou os Screws!
+334 Se continuar com essas coisas, você ainda vai passar vergonha.|E, se demorar muito, o papai vai ficar bravo.
+335 Nem você pedindo, Karin! Eu vou medalutar!
+336 Koji... snif...
+337 Hmm... Está bem, está bem, Karin.|A luta fica para outro dia! Então não chore mais, tá?
+338 ...Snif... ...Tá.
+339 Ei! Você aí! Diga ao tal do % que eu, Koji, vou derrotá-lo sem falta! Conto com você!
+340 ...Er...|O que foi isso? Aqueles dois...|Mas que a menina era bonitinha, era...
+341 Em breve, inauguração!!//               Bologna
+342 A sala já está fechada...
+343 No momento, em manutenção...
+344 Eu sou o capitão do Corpo Select! Eu protejo a paz desta cidade!
+345 Ultimamente está tudo tão em paz que eu nem tenho o que fazer...
+346 Depois de "Bater", você pode "Esquivar", mas não pode "Defender".
+347 Se atacar com uma peça "Fúria"...|...você não pode "Esquivar" nem "Defender"!
+348 "Atirar" tem poder baixo...|...mas você pode "Esquivar" e "Defender"!
+349 Depois de "Mirar", você não pode "Esquivar", mas pode "Defender".
+350 Fim!

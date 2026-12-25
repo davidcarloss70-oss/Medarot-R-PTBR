@@ -1,0 +1,111 @@
+3445 Muito bem, de hoje em diante vou medalutar até cansar!
+3446 Vou me esforçar e subir no ranking dos Medalutadores!
+3447 %, você está estudando direitinho?
+3448 E então, %? Tem feito medalutas?
+3449 Dizem que a Expo Medabot abriu de novo!
+3450 Será que hoje vou medalutar no Bikkuri Site?
+3451 Aqui é o posto do Corpo Select, senhor! Se houver qualquer incidente, avise-me imediatamente!
+3452 Olá, %!|Soube que você é o número 1 do ranking! Parabéns!|Que tal uma medaluta comigo?|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3453 Tá! Vamos lá!
+3454 Então, vamos!
+3455 Ufa! Você é mesmo forte!
+3456 O seu ataque ainda tem falhas!
+3457 Entendi. Então fica para outra vez!
+3458 Olá, %!|Graças a você, a Gangue RubberRobo sumiu! Muito obrigado mesmo!
+3459 A entrada está fechada...
+3460 Com licençaaa!
+3461 Oi, %! A Erika saiu, não está em casa.
+3462 Conhece o Henry? Dizem que ele era absurdamente forte com Medabots!
+3463 Tenho tanta lição de casa que nem dá para brincar com os Medabots!
+3464 O %!! Ele venceu o Torneio Hiper Medabot!!
+3465 Que sono...
+3466 Onde será que fazem os Medabots?
+3467 A Gangue RubberRobo existia mesmo!
+3468 Eu decidi brincar com os Medabots só 30 minutos por dia!
+3469 E aí? Tem feito medalutas?
+3470 Hoje esqueci de trazer o meu Medawatch...
+3471 Olá, %! Soube que você é o número 1 do ranking! Parabéns! Que tal lutar com o seu professor?|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3472 Então, vamos, %!
+3473 Você é mesmo forte, %!
+3474 A sua defesa ainda tem falhas!
+3475 Entendi. Então fica para outra vez!
+3476 Olá, %!|Graças a você, a Gangue RubberRobo sumiu e a escola não foi destruída! Muito obrigado mesmo!
+3477 %! A Erika disse que ia a Daikichi!
+3478 Este lugar é bom para passear com a tartaruga!
+3479 Tomara que aqueles esquisitos de malha não apareçam mais!
+3480 Da próxima vez vou trazer a namorada!|Quer dizer, se eu tivesse uma...
+3481 Para chegar à Kameya, se não me engano, é só virar na tabacaria e depois virar de novo na caixa de correio.
+3482 Daikichi mudou bastante mesmo...|Aqui tinha um restaurante...
+3483 Aqui se guarda uma medalha enorme!|É uma réplica, mas...
+3484 Levei bronca do sacerdote. Ele disse que não posso mais medalutar...|Mas eu quero medalutar!
+3485 Vim mandar fazer uma roupa para uma festa!
+3486 Eu adoro sapatos!
+3487 Opa! %! Tudo bem?
+3488 Quem deixou coisas na Ilha Konkuri?
+3489 Está tendo Expo Medabot no Bikkuri Site de novo!
+3490 Amanhã eu volto à Expo Medabot!
+3491 A Expo Medabot fez tanto sucesso que vai continuar por mais um tempo!
+3492 Desta vez não temos prêmios!
+3493 Dizem que desta vez não tem os prêmios da outra Expo!
+3494 Com esta peça dá para usar "Gravidade"?
+3495 Com este "Mirar", o Medabot da minha sogra já era... Hehehe...
+3496 Com este "Anular", o ataque da minha nora já era... Hohoho...
+3497 Que... Que Medabot mais lindo!
+3498 Eu gosto daquele design!
+3499 A minha isca de estimação sumiu!!
+3500 Bom, vou para casa!
+3501 Dizem que vão refazer o concurso da novela que foi cancelado!
+3502 Eu quero ser a heroína da próxima novela. Como será que se faz?
+3503 Agora há pouco encontrei de novo o Okataka, o humorista, na rua!
+3504 %!|É verdade que você é o número 1 do ranking, mano? Que inveja, mano! Quer medalutar comigo, mano?|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3505 Tá, vamos lá!
+3506 Isso! Vai, Kantarooth!
+3507 Você é demais, mano! Mas da próxima vez não perco, mano!
+3508 Consegui, mano! Ganhei do %, mano! Que pena, mano!
+3509 Que pena, mano!
+3510 %! Hoje eu vim subir no ranking dos Medalutadores, mano! Quero medalutar com você de novo, mano!
+3511 %! Eu soube! Você virou o número 1 do ranking antes de mim! Quero muito desafiar você!|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3512 Certo! Eu aceito!
+3513 Quero ver do que você é capaz!
+3514 Você é demais, %! Mas da próxima vez eu vou ganhar!
+3515 Isso! Parece que você ainda precisa treinar mais!
+3516 O quê?! Hum... Fazer o quê...
+3517 Olá, %! Hoje eu tenho um encontro com a Karin!|E você e a Erika, vão bem?
+3518 Oi, %! Hoje eu e o Koji saímos para passear! Quero sair com todo mundo de novo!
+3519 Posso desafiar o número 1 do ranking, %?|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3520 Certo! Pode vir!
+3521 Muito bem! Eu não vou perder!
+3522 Você é demais, %! Mas da próxima vez eu não perco!
+3523 Ganheeei! Você ainda precisa treinar mais!
+3524 Aaah! Então fica para outra vez!
+3525 %, como vai o ranking dos Medalutadores?
+3526 Opa! Olha só! Você veio, meu! Que alegria! Fique à vontade!
+3527 Dizem que quem ganhou este ano foi um aluno do primário, um tal de %!
+3528 Estamos criando um material novo para diminuir o peso das peças!
+3529 Não saio do Centro de Pesquisas, só pesquisando!
+3530 Oh, %! Sem isto fica difícil andar por aí, não é?
+3531 Uau! Muito obrigado, doutor!
+3532 Bem-vindo às Ruínas da Medalha!
+3533 Biscoito de medalha... Deve ser gostoso!
+3534 Já juntei 10 medalhas! Que sorte!|Ué? São todas Medalhas Fósseis?! Puxa...
+3535 Dizem que ainda há medalhas com poderes ocultos!
+3536 Estas são as Ruínas da Medalha! Fique à vontade!
+3537 Somos o Esquadrão das Medalhas da Gangue RubberRobo, robô!|Mas até quando a gente vai ficar aqui, robô?
+3538 Aqui é um breu, robô! Por isso a nossa pele fica branca, robô!
+3539 Aqui era a fábrica de doces.
+3540 Não dá para entrar na empresa.
+3541 Será que eu também entro na Gangue RubberRobo? Hã? Ela já acabou?!
+3542 Este é o prédio da sede dos Medalutadores!
+3543 Olá, Hipermedalutador %!
+3544 Olá, Hipermedalutador %!
+3545 Ora, se não é o %! Soube que você é o número 1 do ranking! Eu não aceito isso!|Se tem coragem, vença os Screws!!|O que vai fazer?/ Aceitar!/ Fica para outra vez*
+3546 Vocês não aprendem mesmo!
+3547 A gente não tem mais nada para fazer!
+3548 QUE RAIVA!! Nós não vamos desistir!
+3549 Isso!! Ganhamos do %!!
+3550 Conseguiu, chefa! Finalmente, finalmente a gente ganhou!!
+3551 ...Conseguimos...... O treino...... foi duro...
+3552 Ficou com medo?!! Isso não vai ficar assim!!
+3553 Oi, %! Estamos fazendo um treino secreto para derrotar você! Prepare-se!
+3554 Vou tomar essas suas peças fracotes!
+3555 A sua roupa... Vou encher de lama...

@@ -1,0 +1,16 @@
+ROM/
+ROM-ingles/
+Edicoes/
+Trabalho/
+*.bin
+*.cue
+*.chd
+*.iso
+*.state
+*.wav
+__pycache__/
+# rascunhos
+Ferramentas/chd.py
+Ferramentas/teste.py
+Ferramentas/run.sh
+Ferramentas/dz.py

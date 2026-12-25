@@ -1,0 +1,334 @@
+2754 Hoje é o Torneio Hiper Medabot!
+2755 Bom dia, %!
+2756 Hoje é o Torneio Hiper Medabot, não é, %?
+2757 É! Nunca pensei que eu fosse participar de um torneio desses!
+2758 Dê tudo de si, hein?!
+2759 Pode deixar!
+2760 Não se preocupe! Você vai ganhar, com certeza, %!
+2761 Já sei, %!|Esta é a medalha que o papai usa no Corpo Select. Vou dar para você!
+2762 Conseguiu a medalha "Justiça"!
+2763 Uau! Obrigado!
+2764 Dê o seu melhor!
+2765 Boa sorte, %!
+2766 Eu também queria ir ao Torneio Hiper Medabot!
+2767 O Torneio Hiper Medabot é em Nimousaku!
+2768 Dizem que desta vez o Torneio Hiper Medabot vai ser na cidade inteira!
+2769 Este Medawatch foi um presente!
+2770 Finalmente chegou o Torneio Hiper Medabot! Que empolgação!
+2771 Hã? Por acaso você vai participar do Torneio Hiper Medabot?
+2772 Dizem que o Torneio Hiper Medabot vai ser num palco especial em Nimousaku!
+2773 ......... Não faço medalutas, senhor!
+2774 Bom diaaa! A Erika está?
+2775 Bom dia, %! Finalmente chegou o Torneio Hiper Medabot!
+2776 É! Nem eu acredito!
+2777 E então, %, você sabe onde é o torneio?
+2778 Ah! Não sei!
+2779 Ai, %! O torneio é na sede dos Medalutadores! Não me diga que ainda nem fez a inscrição!
+2780 Inscrição?
+2781 Eu sabia...|Quem vai participar do torneio tem que se inscrever antes! Eu vou na frente e faço a sua inscrição.|E não se atrase, viu, %?!|Para chegar à sede dos Medalutadores, é só sair pelo leste de Medarópolis!
+2782 Ora, ora, a Erika está toda animada!|%, boa sorte no torneio!
+2783 Obrigado, vou dar o meu melhor!
+2784 Oi, %! Boa sorte no torneio!
+2785 Boa sorte no Torneio Hiper Medabot!
+2786 Hum... Como é bonita a moça que trabalha aqui...
+2787 Ficou prático ter uma loja aqui perto!
+2788 Essa não! Eu combinei de vir com a Erika!
+2789 Nimousaku fica a leste daqui.
+2790 Esta cidade está sempre animada! Afinal, é Medarópolis!
+2791 Mas hoje parece até uma festa!
+2792 O Torneio Hiper Medabot é em Nimousaku, a cidade vizinha.
+2793 Hoje é o Torneio Hiper Medabot!
+2794 Perdi o meu Medabot...
+2795 Quem você acha que vai ganhar o Torneio Hiper Medabot de hoje?
+2796 Quem ganhou o último Torneio Hiper Medabot foi um menino chamado Rintaro!
+2797 Também tenho que ir ver o Torneio Hiper Medabot!
+2798 Aqui fica a sede dos Medalutadores!
+2799 O torneio é dentro daquele prédio enorme do lado leste!
+2800 Os Hipermedalutadores do país inteiro não param de chegar a esta cidade!
+2801 Finalmente vai começar o Torneio Hiper Medabot!
+2802 Quem organiza o torneio é o herdeiro do Grupo Medalutadores!
+2803 Ultimamente não tenho visto o jovem presidente dos Medalutadores...
+2804 Os participantes do torneio entram pela porta da direita.
+2805 Opa!
+2806 Que desgraça! Parece que alguém roubou dados dos computadores da empresa! Não viu ninguém sair daqui?
+2807 Não, ninguém suspeito...
+2808 Entendi, então ainda está aqui dentro...
+2809 Ei! Espere!
+2810 Está falando comigo?
+2811 Ah, Catequina! Ei, este senhor é nosso convidado!
+2812 Hum...??? Desculpe...
+2813 Não foi nada. Até mais!
+2814 Catequina!
+2815 Opa, se não é o %! Boa sorte no torneio, se puder! Hihihi...
+2816 Vou avisar o jovem presidente!
+2817 Que tipo de peça será que está na moda hoje?
+2818 Fiquei um tempo sem olhar e já tem tantas peças diferentes!
+2819 Quem é o medalutador misterioso da final?
+2820 O medalutador número 15, o mascarado, não é meio suspeito?
+2821 Será que ninguém me vende um ingresso da área S?
+2822 Ei! O quinto medalutador não é lindo?
+2823 O meu coração já está disparado!
+2824 Muito bem! Estou com toda a garra! Pode vir quando quiser!
+2825 Você passou? Então lute por mim também!
+2826 É a primeira vez que eu participo!
+2827 Droga! O meu Medabot não me obedece!
+2828 Nhac, nhac, nhac... Saco vazio não medaluta em pé!
+2829 Você é mesmo demais!
+2830 Quem vai ganhar o torneio sou eu!
+2831 O meu Medawatch quebrou! Que estranho!
+2832 Ninguém vence o meu Medabot!
+2833 O meu Medabot, perder?!
+2834 Faz 10 anos que me chamam de gênio dos Medabots! Desta vez eu vou ganhar...
+2835 Ai... 10 anos de esforço por água abaixo...
+2836 O b-banheiro! Cadê o banheiro?! Estou uma pilha de nervos...
+2837 Estava uma pilha de nervos e não fiz nada direito!
+2838 Um, dois, um, dois... Não se pode esquecer o aquecimento!
+2839 Ainda preciso treinar mais!
+2840 Pessoal!
+2841 %! Já fiz a sua inscrição!
+2842 Obrigado, Erika!
+2843 %, boa sorte!
+2844 Boa sorte! Mais forte do que eu, só pode ser você!
+2845 %, vi o professor Jick agora há pouco!
+2846 O professor Jick?
+2847 É! Ele entrou no prédio dos Medalutadores!
+2848 Mas é estranho... Pedi ao segurança para falar com o professor Jick, e ele disse que aqui não trabalha ninguém assim.
+2849 Era mesmo o professor Jick, não era?
+2850 Era! Com certeza!
+2851 ...Vocês não acham o professor Jick meio suspeito?
+2852 O professor Jick?
+2853 Ele nunca está quando a Gangue RubberRobo aparece... Até no concurso...
+2854 Agora que você falou, nas Ruínas da Medalha também...
+2855 É coincidência! O professor não...
+2856 Não me diga que... o professor Jick... é da Gangue RubberRobo...?!?!
+2857 Ei, Erika!
+2858 Mas...
+2859 Não, espere... Talvez ela tenha acertado!
+2860 A conversa ficou complicada, não entendi nada...
+2861 Então me explique, %: por que a Gangue RubberRobo aparece em todo lugar aonde a gente vai?
+2862 Isso é só coincidência...
+2863 Coincidência, nada! Por que a Gangue RubberRobo aparece justo na nossa frente? E ela só começou a aparecer depois que o professor chegou à escola!
+2864 ...Acho que vocês estão imaginando coisas...
+2865 Se for verdade, é um desastre!
+2866 O professor me ajudou quando rabiscaram o meu rosto!
+2867 Ele fingiu ajudar e, por trás...
+2868 Pode ser! Pode ser! Nas Ruínas da Medalha, o professor Jick e o falso Fantasma...!
+2869 E a prova é que ele sempre some! É um furo! Uma notícia exclusiva!
+2870 %, diga alguma coisa!
+2871 Eu acredito no professor Jick...
+2872 Você é muito ingênuo!
+2873 Depois a gente tem que tirar isso a limpo!|%! O torneio já vai começar! Boa sorte!
+2874 Quando virmos o professor Jick, vamos perguntar!
+2875 Aí eu faço uma entrevista surpresa!
+2876 Se o professor for da Gangue RubberRobo, vai ser um furo incrível!
+2877 Vou descobrir quem é o professor Jick de verdade!
+2878 O professor não é da Gangue RubberRobo... É mentira, não é?
+2879 E aí, mano!
+2880 Hã? Você é...!
+2881 Sou o Rintaro, mano!
+2882 Isso, isso! Lá do Bikkuri Site!
+2883 Você também vai ao Torneio Hiper Medabot, mano?
+2884 Vou! E você, também?!
+2885 Vou! É que eu sou o campeão do último torneio, mano!
+2886 QUÊ?! SÉRIO?!
+2887 É sério, mano!
+2888 Quem diria que você era o campeão!
+2889 Não vejo a hora de medalutar com você, mano!
+2890 Trinta milhões de fãs de Medabots em todo o país! Obrigado por esperar!|Este ano, mais uma vez, chegou o dia de escolher o Hipermedalutador, o maior de todos os medalutadores!|O duelo dos sonhos dos medalutadores! O juiz das medalutas é uma lenda: Mr. Uruchi!|E a nossa convidada especial é a Nae, neta do Dr. Medabot!|A Nae vai entregar ao campeão um Medabot que ainda nem foi lançado!!|Então... Medalutaaa! LUTEM!!
+2891 Boa sorte na primeira rodada!
+2892 Será que demora? Quero que as lutas comecem logo!
+2893 Espere aqui até o torneio começar.
+2894 Pode viiir!
+2895 Droga! Fui derrotado!
+2896 Você conseguiu, %!|Boa sorte na segunda rodada também!
+2897 Ei, você! Se quiser desistir, a hora é agora! Tenho pena do seu Medabot!!
+2898 Grr... Perdi! Desculpe por ter sido metido! O próximo é forte! Boa sorte!
+2899 Que força, que força!! O % está na semifinal!|A próxima luta é entre o Hipermedalutador Rintaro e o %! Que medaluta será que vamos ver?|O Rintaro é um medalutador fortíssimo! Não vejo a hora!
+2900 Você conseguiu, %!|Boa sorte na terceira rodada também!
+2901 O meu Kantaroth é o mais forte, mano!
+2902 Vitória do %!
+2903 Aaaah! Medalutei com um cara forte, mano! Mas da próxima vez não perco, mano! Vou voltar e treinar, mano!!
+2904 Ooh! O vencedor é... o %! Ele derrotou o Hipermedalutador Rintaro e está na final!!
+2905 Você conseguiu, %!|Boa sorte na final também!
+2906 A final é entre o % e o medalutador misterioso!
+2907 Professor Jick!
+2908 Olááá, %!
+2909 Por acaso... O medalutador misterioso é...?
+2910 Isso, sou eu!
+2911 Ah?! É o professor Jick! O medalutador misterioso era o professor!
+2912 Eu sabia!...|Será que...?!?! Ele vai acabar com o %...?
+2913 Koji!
+2914 Certo! Vamos lá!
+2915 Por que... o senhor está aqui, professor?
+2916 ...Se me vencer, eu conto a verdade, %!
+2917 Vencer o senhor...?|Quem é o senhor, afinal?
+2918 Vamos, %! Não precisa pegar leve...|O professor que você conhece não está aqui. Quem está aqui é um medalutador! O Hipermedalutador Jick!
+2919 Hiper?|O senhor é um Hipermedalutador?!
+2920 Sou, sim! Por isso, não vou deixar você ganhar tão fácil! Agora lute comigo, medalutador %!!
+2921 ...Entendi! Se eu ganhar, o senhor me conta a verdade, não é? Certo!|Então eu também vou lutar como o medalutador %!
+2922 Os dois estão de acordo com esta medaluta...?|Parece que são conhecidos...|Mas esta medaluta decide quem é o Hipermedalutador!|É uma luta séria, sem piedade!! Ganhe quem ganhar, sem ressentimentos! Os dois estão prontos? Então... ROBATALHAAA! LUTEEEM!!
+2923 ...Perdi!... Uma derrota completa!
+2924 Professor?!
+2925 Quem diria que eu ia perder assim... Bem que eu vi o seu talento, medalutador! Você ficou mesmo forte, %!
+2926 O vencedor do Torneio Hiper Medabot deste ano é o %!|Ele recebe a "Hipermedalha", a prova de que é um Hipermedalutador...|...e o prêmio: um Medabot e uma medalha!!
+2927 Conseguiu a "Hipermedalha"!
+2928 Conseguiu a peça de cabeça:/"Corpo Querubim"!
+2929 Conseguiu a peça de braço direito:/"Mão Querubim"!
+2930 Conseguiu a peça de braço esquerdo:/"Braço Querubim"!
+2931 Conseguiu a peça de pernas:/"Perna Querubim"!
+2932 Conseguiu a medalha "Anjo"!
+2933 Cuidado, %!!
+2934 O que foi? Vieram todos juntos...
+2935 O senhor não engana mais a gente! Seu traidor!!
+2936 Hã?! Traidor?
+2937 Erika... Eu ainda acho isso estranho...
+2938 A gente viu!
+2939 Viram... o quê?
+2940 O senhor pode enganar todo mundo, mas a gente, não!!
+2941 Isso mesmo! Vimos muito bem nas Ruínas da Medalha! Era o seu rosto!
+2942 O senhor e a Gangue RubberRobo pegaram as medalhas de todo mundo!!
+2943 Eu não peguei as medalhas de vocês!
+2944 Vai se fazer de bobo?!
+2945 Renda-se, Gangue RubberRobo!!
+2946 G-Gangue RubberRobo...?
+2947 O senhor é da Gangue RubberRobo! É o chefe da Gangue RubberRobo!
+2948 Hã... O chefe da Gangue RubberRobo?... Eu?|Ha... Hahahaha!
+2949 D-do que está rindo?!
+2950 Não! Eu não sou da Gangue RubberRobo!
+2951 Então quem é o senhor, afinal?!
+2952 Jick! Há quanto tempo!
+2953 Se não é a Nae! Há quanto tempo!
+2954 Hihihi! Nunca imaginei que você fosse aparecer aqui como medalutador, Jick! Ora! Aconteceu alguma coisa?
+2955 Por que o professor conhece a neta do doutor?
+2956 O Jick foi aluno do meu avô.|Hoje ele é o presidente da empresa dos Medalutadores!
+2957 QUÊÊÊÊÊÊ?!! SÉRIO?!
+2958 P-professor! É verdade?
+2959 É, sim. Desculpem não ter contado a vocês...
+2960 E-então este torneio...
+2961 Isso, fui eu que organizei.
+2962 E-então me diga: o que o senhor fazia nas Ruínas da Medalha?
+2963 Fui buscar a Pedra da Medalha, que acharam lá!
+2964 Pedra da Medalha?
+2965 Isso. A Pedra da Medalha é uma medalha gigantesca.|Parece que ela tem uma energia incrível!|Entrei neste torneio para achar um medalutador que me ajudasse a protegê-la.
+2966 Ha... Hahaha... Ha...
+2967 Então o senhor podia ter contado para a gente!
+2968 Eu queria guardar segredo até o fim do torneio.
+2969 E-eu sabia que o professor Jick não era da Gangue RubberRobo! Eu s-sabia!
+2970 Ai, Erika, você é muito cara de pau...
+2971 Eu sempre acreditei no professor!
+2972 Se o senhor é presidente dos Medalutadores, por que trabalha como professor?
+2973 O salário nem é bom...
+2974 ......|É uma longa história... Para falar a verdade, o meu irmão mais velho...
+2975 UAHAHAHAHAHA! Hipermedalutador, é?! Não me faça rir! Sem derrotar o medalutador mais forte de todos, ninguém é um verdadeiro medalutador!
+2976 Q-quem é?!
+2977 %! Você estragou todos os nossos planos até hoje, mas isso acaba aqui!|Você vai ser derrotado pelo mais forte dos Hipermedalutadores!!|O medalutador mais forte da Gangue RubberRobo!! O Megamedalutador Henry!!
+2978 Megamedalutador H-Henry...?
+2979 O Henry entrou para a nossa Gangue RubberRobo e renasceu como Megamedalutador!!
+2980 O Henry, a lenda? Não pode ser...
+2981 Mostre o que acontece com quem enfrenta a Gangue RubberRobo, Henry!
+2982 ...Eu sou o Henry, da Gangue RubberRobo...... Vou acabar... com quem enfrentar... a Gangue RubberRobo...
+2983 ...Vou acabar... com qualquer um!
+2984 Hahaha! E então, %? Dá medo, não dá?
+2985 ...O Henry, o ídolo de todo mundo, na Gangue RubberRobo?
+2986 Ele é forte! E não é pouco!
+2987 Mesmo que seja o Henry de verdade... Ajudar a Gangue RubberRobo não tem perdão!
+2988 Uahahaha! Que menino teimoso! Muito bem!|Megamedalutador Henry! Derrote o %, o inimigo da nossa Gangue RubberRobo!
+2989 Vou acabar... com o %!
+2990 GANHEEEI!
+2991 Ganhou, %!
+2992 GRRRAAAAAAAAH!!
+2993 Henry?!
+2994 Esse Henry é falso!
+2995 Hã?!!
+2996 Uau! O Henry...?!
+2997 Não se deixe enganar! Aquilo era um robô!
+2998 Um robô...?! E você, quem é?!!
+2999 Hum!
+3000 Que floresçam as flores do arroz! Que caiam as flores do mal!|Descida dos céus, a bela medalutadora Lady Fantasma acaba de chegar! Hihi!
+3001 "Hihi"...? Cadê o Fantasma Renegado?
+3002 Ele está muito ocupado com o trabalho, então eu vim no lugar dele!
+3003 Hum... Que figura estranha!|Ahã! Aquilo era mesmo um robô com os dados do Henry!
+3004 Eu sabia! Foi a Gangue RubberRobo que roubou os dados do Henry!
+3005 Os dados... do Henry?
+3006 Isso!|Aqui é a sede dos Medalutadores. Temos os dados de todos os medalutadores!|Inclusive os do Henry, que foi o maior de todos!|A Gangue RubberRobo roubou esses dados para usá-los!
+3007 Acertou, Jick!! Fomos nós que roubamos os dados!!
+3008 Então não era o Henry de verdade...
+3009 Mas... nem com os dados do Henry deu certo... Tudo bem! Eu mesmo vou acabar com todos vocês de uma vez!!!|...É o que eu queria dizer, mas por hoje eu deixo passar! Podem agradecer!!
+3010 Chega de brincadeira!|E então, Catequina? E aquilo?
+3011 Sim, já peguei!
+3012 Olá, %!
+3013 Catequina?! O q-que é isso?!
+3014 Desculpe, mas vou levar a Pedra da Medalha!|Quem diria que ela estava escondida nas ruínas?|O senhor Jick aí me contratou para investigar você e a Gangue RubberRobo...|...mas eu resolvi ficar do lado da Gangue RubberRobo!|Em troca dos dados do Henry e da Pedra da Medalha, eles prometeram me fazer o maior dos chefes!
+3015 Catequina! Como você pôde...!!|Então também foi você que roubou os dados do Henry!
+3016 Desculpe, senhor Jick! Mas eu fiz o meu serviço direitinho!|Deu um trabalhão fazer o % lutar com o pessoal da Gangue RubberRobo!
+3017 Então a Gangue RubberRobo estava em todo lugar aonde a gente ia porque...
+3018 Isso, fui eu que passei a informação!|Até mais, %! Sem ressentimentos!
+3019 Ah! Espere, Catequina!!
+3020 Bem, nós também já vamos!
+3021 Esperem! Não vão fugir! Vai, $!!
+3022 Silver Bat!
+3023 Sim, senhor! Raio de MEDAAALHA!!
+3024 Uau!!
+3025 Uahahaha... Por um bom tempo, os Medabots de vocês não vão servir para nada! Vamos, Silver Bat!
+3026 Sim, senhor, yes!|Vocês aí, ganhem tempo para nós, yes!
+3027 Droga! Os Medabots...
+3028 %, o seu Medabot está bem!
+3029 Hã? É v-verdade!! O q-que...?!|Aquele Medabot ficou na frente do meu e parou o raio! Que Medabot é aquele...?
+3030 Antes disso, vá atrás deles, rápido! Se não recuperarmos a Pedra da Medalha, vai ser um desastre!!
+3031 Deixe tudo aqui com a Lady Fantasma e comigo! Vão vocês!
+3032 Certo! Vou pegar esse tal de Catequina!
+3033 Eu também vou!
+3034 %, vamos logo!
+3035 Tá! Pode deixar!!
+3036 Dizem que o Fantasma Renegado apareceu na Ilha Konkuri, em Shiranami!
+3037 Para chegar à Kameya, se não me engano, é só virar na tabacaria e depois virar de novo na caixa de correio.
+3038 Garoto! Hoje também está medalutando com tudo?|Já sei! Vou dar isto para você!
+3039 Vem gente do país inteiro comprar os produtos de Kodawari!
+3040 Hoje estamos fechados.
+3041 O porto não é gostoso? O cheiro do mar, o som das ondas...
+3042 Volte sempre!
+3043 Dizem que até os designers de Medabots vieram à Expo Medabot!
+3044 É a primeira vez que vejo o Fire Kamome! Que lindo!
+3045 Hoje eu vim pescar!
+3046 Bom, vou para casa!
+3047 Hoje eu vim pescar!|...Mas não peguei nada, então fique com isto!
+3048 Não peguei nada...
+3049 Hã? O que eu estou fazendo aqui?|Vim tirar fotos exclusivas das estrelas!
+3050 Que artista será que eu chamo desta vez?
+3051 Conseguiu a medalha "Diabo"!
+3052 O torneio do outro dia foi incrível!
+3053 Para ir à colina Hoshimiru, tem que subir a ladeira.
+3054 Vim mostrar a medalha que achei nas Ruínas da Medalha!
+3055 Quer trocar de medalha comigo?
+3056 Dizem que, juntando os 4 "Papéis", acontece uma coisa boa!
+3057 É um presente do Kawamura-á!|Vamos, pegue!
+3058 Conseguiu o "Papel 4"!
+3059 A energia dos Medabots é quase eterna!
+3060 Vou te dar uma medalha!
+3061 Conseguiu a medalha "Rainha"!
+3062 Cuide bem da medalha!
+3063 Eu queria esta medalha...
+3064 Então esta foi a primeira medalha descoberta...
+3065 Encaixando esta medalha, fica assim?
+3066 Estamos criando um material novo para diminuir o peso das peças!
+3067 Nesta estante ficam as medalhas achadas nas ruínas até hoje.
+3068 Que estranho... Estou fazendo do jeito que o doutor mandou...
+3069 Aqui é perigoso, não chegue perto!
+3070 Que tal este Medabot? Fui eu que fiz!
+3071 Faz tempo que eu não saio do Centro de Pesquisas.
+3072 A gente não faz medalutas por brincadeira!!!!
+3073 Medalutar é o meu trabalho! Que trabalho divertido!!
+3074 Oh, %! A medalha que você trouxe outro dia já pode ser usada!|Aqui está!
+3075 Conseguiu a medalha "Alien"!
+3076 Ora! Parece que esta medalha você já tem!
+3077 A entrada está fechada.
+3078 Dizem que esta caverna é muito antiga!
+3079 Dizem que lá dentro tem lugares perigosos, com desabamentos.
+3080 Recebemos o aviso de que a Gangue RubberRobo apareceu. O Corpo Select está investigando a caverna.
+3081 O meu sonho é ser astronauta!
+3082 Estão preparando o lançamento de uma nave espacial!
+3083 No topo da colina fica o observatório!
+3084 Ei! Pode tirar uma foto minha?
+3085 Aprenda sobre os mistérios do espaço!
+3086 Autógrafo? Não dá, robô! Agora estou ocupado, robô!
+3087 Tem uma pedra no caminho! Não dá para passar!

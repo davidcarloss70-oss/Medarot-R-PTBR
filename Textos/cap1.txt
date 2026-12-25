@@ -1,0 +1,364 @@
+351 Au, au! Au, au!
+352 Bom dia... Salty.
+353 Au, au!
+354 Muito bem, hoje também vou medalutar com tudo!
+355 Bom dia, %!|A loja de conveniência perto da escola abre hoje!
+356 Ah, é? Acho que vou passar lá qualquer hora.
+357 %, parece que hoje sai um Medabot novo!
+358 Sério?!
+359 Sim, deu no jornal. Dizem que é o primeiro Medabot do tipo gorila.
+360 Um Medabot gorila... Será que é forte?
+361 Vamos à próxima notícia.
+362 Ontem, em Medarópolis, apareceu uma pessoa que se diz o Fantasma Renegado. Ela deu medalhas a quem passeava no parque e depois sumiu. Segundo as testemunhas...
+363 ...O Fantasma Renegado!
+364 Dizem que ele dá medalhas de graça a quem passa na rua.|%, você já ouviu falar dele?
+365 Ah, é... Um pouquinho.
+366 Tome cuidado! Aposto que é algum maluco...
+367 O Fantasma Renegado... Será que é mesmo um esquisitão?
+368 O homem que se diz o Fantasma Renegado usa uma fantasia estranha. O Corpo Select corre para descobrir quem ele é.
+369 %, está na hora! Vá com cuidado!
+370 Nossa! Se eu não correr, chego atrasado!|Tchau, já vou!!
+371 Agora vai ficar bem mais fácil fazer compras!
+372 Já vou preparar a comida!
+373 Mãe! Hoje eu dei uma surra numa tal de Gangue RubberRobo!
+374 A Gangue RubberRobo?! %! Isso é verdade?!
+375 É, sim.
+376 O Corpo Select do papai também está atrás dessa Gangue RubberRobo, mas ainda nem sabe quem eles são. É melhor você não se meter com eles!!
+377 Tá bom, vou tomar cuidado.
+378 Por hoje chega... Vou dormir.|Amanhã eu vou a Kodawari, a cidade de que a vovó da Kameya falou... Como será que é lá?
+379 Não volte muito tarde.
+380 Eu queria ver esse tal de Fantasma.
+381 Oi, %! E então? Tem feito medalutas?
+382 Tinha Medabots correndo por todo lado. De quem será que eram?
+383 Ouvi um barulho no terreno baldio atrás da escola!
+384 Não adianta! Nenhum lugar tem as peças novas!
+385 Da outra vez eu não consegui comprar as peças novas. Desta vez não escapam!
+386 Agora mesmo um pirata passou na minha frente!!
+387 Parece que esta loja de conveniência abre hoje.
+388 Agora há pouco passou um pessoal com uma roupa estranha. Tinha gente assim nesta cidade?
+389 Será que vou a Medarópolis comprar peças? Ou será que não?
+390 Vou a Medarópolis comprar as peças novas!
+391 Hoje saem as peças do Medabot novo! Tenho que correr para comprar!
+392 Tinha uma gente que parecia pirata correndo por aí...
+393 Da fábrica de doces vem um cheirinho bom demais!
+394 Hoje iam me deixar entrar na fábrica, mas adiaram para amanhã!
+395 O capitão e os outros foram atrás do Fantasma Renegado, senhor!
+396 Para falar a verdade, senhor, estou achando a cidade agitada desde cedo!
+397 Hum... Queria ficar amigo da moça que trabalha aqui...
+398 Esta loja não parece meio suspeita?
+399 Ficou prático ter uma loja aqui perto.
+400 Bom dia, %!|Se procura a Erika, ela foi cedinho para a escola. Deve estar no clube do jornal.
+401 Ah, tá. Obrigado!
+402 Oi, %! Já voltou?|A Erika ainda não chegou em casa.
+403 Ah, tá. Com licença, então.
+404 Oi, %! Já voltou?|A Erika chegou e se trancou no quarto.
+405 Hoje saem as peças novas. E você, vai fazer o quê?
+406 A aula acabou! Tenho que correr até a loja!
+407 Não vale a pena entrar em fila para comprar Medabot!|É bem mais fácil ganhar as peças nas medalutas!
+408 Foi só tocar o sinal e os Screws saíram correndo.
+409 Viu o jornal de hoje?|O Fantasma finge que dá medalhas e, quando a gente se distrai, leva a gente embora! Só pode ser!
+410 Eu não quero dar de cara com o Fantasma Renegado,|então vou esperar mais um pouco antes de ir para casa.
+411 Um medalutador não pode ser só forte.|Medalutador de verdade é quem junta todas as peças! Você já tem quantas?
+412 Medaluta é legal, mas estudar também é importante!
+413 A minha irmã matou aula para comprar as peças novas!
+414 Eu vi! Ali na esquina da loja... Um pirata!
+415 O que faz um jornal ser legal é o talento do repórter!
+416 Todo dia é um sufoco achar uma boa notícia.
+417 Será que a aula demora para acabar? Quero ir comprar as peças novas...
+418 Será que o Fantasma Renegado é mesmo do mal?
+419 Dizem que a roupa do Fantasma Renegado é bem esquisita.
+420 As peças novas não vendem na loja de conveniência?
+421 Será que as peças novas são fortes? Como será?
+422 Como serão as peças novas?
+423 Dizem que a loja nova é superchique!
+424 Tem um boato de que o Fantasma Renegado muda de roupa toda vez.
+425 Edição especial! O Fantasma Renegado aparece!!|O medalutador % expulsa os Screws!!...
+426 Ei, conhece o Fantasma Renegado? Ele aparece do nada e dá medalhas! Será que é verdade?
+427 Acho que não vou mais! Não quero encontrar o Fantasma Renegado!
+428 Ninguém consegue tirar peças de mim!!
+429 Se você medalutar com gente forte demais, vai perder as suas peças.
+430 %! Saiu no jornal da escola que você venceu os Screws!
+431 Tem um boato de que as medalhas do Fantasma Renegado vêm de um tesouro escondido!
+432 Leu o jornal da escola de hoje? Diz que o Fantasma Renegado apareceu!
+433 Não precisa ter pressa! Não é como se fosse acabar.
+434 Que cansaço...
+435 O que você quer na sala do sexto ano?
+436 A aula já vai começar!
+437 %! Vá logo para o seu lugar.
+438 Bom dia, %!
+439 Dizem que as peças novas são de um Medabot gorila!
+440 Meu livro, meu livro... Onde foi que eu pus?
+441 Eu vou à loja que abriu hoje. Você também vai, %?
+442 Perdeu a hora hoje?
+443 Não quero Medabot gorila! Quero é ver o Fantasma Renegado!
+444 Que raro! Você chegando a esta hora, %.
+445 Medabot não é só peça! E não estou dizendo isso por inveja, só porque não posso comprar!
+446 Ainda não sarei do resfriado... Cof!
+447 A mamãe disse que aluno do primário não pode ir a Medarópolis.
+448 Depois da aula você vai comprar o Medabot novo?
+449 Parece que todo mundo vai comprar... Será que eu vou também?
+450 Agora não dá para fazer medaluta.
+451 Eu queria ver como é esse Fantasma...
+452 Será que a aula demora para acabar...?
+453 Em Medarópolis tem um lugar chamado Parque Central.
+454 Só dá para ter uma medalha de cada tipo.
+455 %! Se não for para o lugar, o professor Jick vai brigar!
+456 E se... o Fantasma for um monstro de medalhas...? GRAAAAU!
+457 O que está fazendo aí, parado? Vá logo para o seu lugar!
+458 Bom dia, %!
+459 Vá para casa com cuidado.
+460 Bom dia, turma!|Vamos aprender e nos divertir hoje também! Vamos começar a aula...
+461 Bom dia, %! Viu o jornal da escola?|Desculpa não pôr você na manchete, %...|É que esse Fantasma Renegado me deixou curiosa!|Eu juro que vou descobrir quem ele é!!
+462 Mas a gente viu o Fantasma ontem, na loja!
+463 Ué, viu mesmo...?
+464 E a gente está na aula. Se ficar conversando, vai levar bronca de novo!
+465 Erika! %! Silêncio, por favor!
+466 Viu só? Sobrou até para mim...
+467 Pronto, a aula de hoje termina aqui. Ah! Tenho um aviso para vocês! Escutem bem: ultimamente há muitos casos com Medabots.|Turma, tomem muito cuidado no caminho da escola!|E, se acontecer alguma coisa, avisem a escola, certo?
+468 %! Você vai comprar o Medabot novo hoje?
+469 Hum... Ainda não decidi.|É que faz pouco tempo que ganhei o meu Medabot...
+470 Isso mesmo! Peça nova a gente compra quando quiser! Bem mais importante é o Fantasma Renegado!!
+471 O que foi, assim do nada?
+472 Hihi... É que eu quero... esse Fantasma...
+473 Não me diga que vai tirar uma foto dele?!
+474 Acertou! E eu queria que você fosse comigo, %!
+475 Mas nem dá para saber se a gente vai encontrar o Fantasma Renegado.
+476 Isso eu sei! Mas estou com um pressentimento de que ele aparece hoje! E é claro que você vai me ajudar, não vai, %?
+477 Hã?! Eu também tenho que procurar?
+478 Mas é claro! Vai dizer não para uma amiga de infância tão fofa?! Então eu vou na frente! E você tem que ir, viu, %?!
+479 Puxa, que mandona...
+480 Ih, e agora?! A Erika nem disse aonde ia...|...... Bom, vou até a cidade.
+481 Se o Fantasma Renegado aparecer, avise o Corpo Select!
+482 Não vá brigar com os amigos por causa de Medabots.
+483 Os Screws vieram dizer que levaram os Medabots deles! Tome cuidado também, %!
+484 Ah... Quero ir comprar as peças novas, mas a correção das provas não acaba!
+485 Vá para casa com cuidado.
+486 Os Screws disseram que foi uma gente vestida de pirata.
+487 De manhã tinha um Medabot estranho rondando por aqui.
+488 Só estudar não dá, só Medabot também não. Tem que haver equilíbrio!
+489 Será que foi mesmo coisa do Fantasma Renegado...? Que medo...
+490 Bom dia, %. Pode ir para a sala que eu já vou.
+491 Oi, %. Aconteceu alguma coisa?
+492 Levaram os Medabots dos Screws, não foi?|Mas eu acho que o culpado não é o Fantasma Renegado.
+493 Bom dia, %! A Erika já foi para a sala!
+494 %! A Erika disse que ia ao Parque Central, em Medarópolis!
+495 Dizem que nos fundos deste ginásio tem uma base secreta dos Screws...
+496 Hã?
+497 Ai! Olha por onde anda!
+498 Ai! Não pare assim de repente!
+499 ...Ai...
+500 Droga, quem foi...?!|Ah! É você, %!
+501 Espera aí! Foram vocês que bateram em mim!
+502 Por que essa pressa toda?!
+503 Que pressa, o quê! E-ele apareceu!
+504 Quem?
+505 O F-Fantasma Renegado!!
+506 Quê?! Onde?!
+507 ...No terreno baldio atrás da escola...
+508 A gente estava brincando com o Medabot gorila novinho quando, de repente... Apareceu uma gente que parecia pirata e... l-levou os nossos Medabots!
+509 E isso seria o Fantasma Renegado?
+510 ...Seria...
+511 Maluco fantasiado só pode ser o Fantasma Renegado!
+512 Chefa... Vamos logo falar com o professor...
+513 I-isso mesmo! Por hoje a gente te perdoa!
+514 O terreno baldio atrás da escola...|Ué? Mas o Fantasma Renegado não dava medalhas...?
+515 Ué? Aquele ali é...
+516 Ei, você!
+517 Hã? Ah, você é o garoto de ontem!|Acabei de ver uma coisa incrível! Piratas! Tinha piratas bem no meio da cidade!
+518 Ouvi dizer que o Fantasma Renegado apareceu por aqui. Será que era isso...?
+519 Não sei! Eu só vi uma gente vestida de pirata.
+520 E para onde esses piratas foram?
+521 Hum... Acho que para Medarópolis.|Ei! Por que eu tenho que contar isso para você?!|Parece mais divertido do que comprar peças novas! Eu vou atrás deles! Até mais!
+522 Ah! Espera!|...Acho que também vou a Medarópolis. A Erika pode estar lá.
+523 Só entram pessoas autorizadas!
+524 Tenho que achar a Erika!
+525 Dizem que estão vendendo as peças novas por aqui.
+526 Uns esquisitos estavam vendendo peças de Medabot no Parque Central... Que coisa suspeita!
+527 Vim até esta cidade atrás das peças novas e aqui também não tem! Que droga!
+528 Pirata? Imagina se tem uma coisa dessas aqui!
+529 Em Daikichi tem uma loja de brinquedos antiga, a Kameya.|Antes ela também vendia peças de Medabot...
+530 Eu brincava muito de esconde-esconde perto da Kameya.|Aquele lugar é difícil de achar!
+531 Agora mesmo eu vi um pirata! Um pirata no meio da cidade! Dá para acreditar?
+532 Fui comprar as peças novas, mas são caras demais! Fala sério!
+533 Será que a vovó da Kameya está bem? Fico preocupada, ela já tem tanta idade...
+534 Ultimamente há uns esquisitos que só falam "robô, robô". Que chateação!
+535 Se nem esta loja tem, só me resta ir a Daikichi...
+536 Vim comprar as peças novas, mas parece que não tem. Será que vou até Daikichi?
+537 Uns esquisitos estão vendendo peças de Medabot ali!
+538 Os esquisitos que vendiam peças de Medabot foram embora...
+539 Será que a vovó da Kameya, em Daikichi, está bem? Se estiver, ela vende peças para mim...
+540 Aqueles que vendem peças ali parecem a Gangue RubberRobo...|Hã? Não conhece a Gangue RubberRobo? É um pessoal que vivia aprontando antigamente.
+541 Aqueles que vendiam peças eram mesmo a Gangue RubberRobo.
+542 Queria curtir uma medaluta com as peças novas... Mas são caras demais para mim!
+543 Uma menina entrou naquela moita agora há pouco.|Ela levava uma coisa parecida com uma câmera...
+544 A menina que entrou na moita é sua amiga?
+545 Aquele pessoal é muito suspeito, robô! Ué? Peguei a mania!
+546 Não consigo mais falar direito, robô! Alguém me ajude, robô!
+547 Ei, ei, nada de furar a fila!
+548 Vou pegar as peças novas! Então não me atrapalhe!
+549 Pode ser caro... Mas, se der para comprar as peças novas, tudo bem...
+550 Eu quero tanto, tanto as peças novas!
+551 Por que será que só vendem aqui? Bom, conseguindo comprar, tudo bem.
+552 Bem-vindo, robô!
+553 Façam fila, façam fila, robô!
+554 Que estranho... Me disseram que ele foi visto por aqui... Aonde será que foi?
+555 Ah, você de novo? Se vir os piratas, me avise!
+556 Xi... Dá para comprar as peças novas sem ser num lugar destes...|Hã? O garoto também veio comprar peças? Esquece! Esquece! É tudo trapaça! Quem vende as peças ali é a Gangue RubberRobo!
+557 A Gangue RubberRobo?!
+558 Antigamente eles só aprontavam com os Medabots... Pelo jeito, voltaram à ativa.
+559 Então os tais piratas também...
+560 Isso mesmo!|Eles aparecem em todo canto, juntam medalhas e peças|e vendem a preço de ouro!!|Agora mesmo foram limpar o estoque da Kameya, em Daikichi.|Mas não vão achar a loja tão fácil assim.|Já sei! Vou te dar uma coisa especial!
+561 Conseguiu o "Mapa da Cidade"!
+562 Hã? Posso ficar com ele?
+563 Pode, faz parte do serviço...
+564 Hã?
+565 Nada, nada, é coisa minha...|Meu nome é Catequina. Muito prazer!
+566 A Gangue RubberRobo foi para a Kameya, em Daikichi.
+567 O que está fazendo aí, parado? O Fantasma Renegado vai perceber a gente!
+568 Uau!! Erika!!
+569 Então era aqui que você estava!!
+570 O Fantasma vai aparecer aqui, eu sei! É intuição de jornalista! Vou ficar escondida até ele aparecer.
+571 Sobre isso... Parece que eles foram para Daikichi...
+572 Quê?! Sério?!
+573 Por que não falou logo?!!|Então eu vou na frente para Daikichi! Venha também, %!
+574 Ei!! Erikaaa! Eles são uma tal de Gangue RubberRobo...|Já foi. Ai, ai...
+575 O que uma criança quer num lugar destes?!
+576 Dizem que, juntando os 4 "Papéis", acontece uma coisa boa!
+577 É um presente do Kawamura-á!|Vamos, pegue!
+578 Conseguiu o "Papel 1"!
+579 Se não me engano, para chegar à Kameya é só virar na tabacaria e depois virar de novo na caixa de correio.
+580 Daikichi mudou bastante mesmo...|Aqui ficava a tabacaria...
+581 Como comprar peças na Kameya? É só mostrar o Amuleto.
+582 Vim a Daikichi comprar peças, mas as ruas são um labirinto!
+583 A vovó da Kameya? Então use um item.|Assim ela vai entender você.
+584 A vovó da Kameya não ouve direito. Se você não mostrar bem o que quer, ela não entende.
+585 É só mostrar para a vovó o que você quer. Aí dá certo!
+586 Que lugar é este? Ai, não entendo nada!
+587 Está na moda pôr o Amuleto do Templo da Medalha na bolsa! Não é uma graça?
+588 Kameya, Kameya... Ué? Não era por aqui?
+589 O Templo da Medalha vende um amuleto abençoado em forma de medalha!
+590 Achem logo a Kameya, robô! O senhor Red Makkou vai brigar, robô!
+591 Com licença, robô! Você conhece uma loja chamada Kameya por aqui, robô?
+592 Por que temos que vir comprar tudo até aqui, robô? Que cansaço, robô!
+593 Vou me esforçar pelo senhor Red Makkou, robô!|Quem é ele? É um chefe muito, muito importante da nossa gangue, robô!
+594 Ele mandou comprar todas as peças novas, robô... Que vida dura, robô!
+595 Ah, %! Você demorou!!
+596 Erika! O que está fazendo aqui?!
+597 O Fantasma está atrás das peças novas, não é?!|Me disseram que quem vende é esta loja!|Com as peças, a gente atrai o Fantasma para cá!!|Só que a vovó daqui não ouve direito e não me vende as peças!
+598 Preciso dar um jeito de comprar as peças novas da vovó!
+599 Bem-vindo!
+600 A senhora tem as peças novas de Medabot?
+601 É mesmo, hoje o dia está bonito.
+602 Não é o dia! São as peças novas!
+603 Ah, desculpe. É videogame, não é? As crianças de hoje adoram isso.
+604 Não é videogame! O que eu quero são peças de Medabot!
+605 Deixe-me ver...|O Super Electric Fantasy 13 eu não tenho. Desculpe.
+606 Não adianta! A vovó não ouve direito!
+607 Ora! Esse não é o amuleto do templo?|Então o menino também gosta de Medabots! Que bom, que bom! Quer ver as peças novas que chegaram hoje?
+608 Eba!
+609 Você conseguiu, %! Agora dá para atrair o Fantasma!!
+610 Paradinhos aíííí! Essas peças são minhas!
+611 E-este é o Fantasma Renegado...?!|Era assim que ele era?
+612 Eu nãããão sou o Fantasma Renegado! Eu sou o Red Makkou! Um cara legal que ama o mar e os Medabots!|Pela ambição da Gangue RubberRobo, vou comprar todas as peças novas!|Compro tudo agora e vendo depois a preço de ouro! E eu ganho três de cada: uma para guardar, uma para admirar e uma para trocar!|Por isso, ninguém vai me atrapalhar! Entendeu? Então passe logo as peças para cá!
+613 Nada disso! Estas peças são de todo mundo!|Nenhum maníaco vai ficar com tudo!
+614 O quêêêê?! Eu não sou maníaco! Eu sou colecionadooor!
+615 É a mesma coisa!
+616 Me chamar de maníaco?! Não perdoo! Prepare-seeee!
+617 Droga! Eu, perder?! O seu nome é %, né? Não vou esquecer! Um dia, o seu Medabot também vai para a minha coleção!! Rapazes! Retiradaaaa!
+618 O seu Medabot é forte, menino!|Este Medabot é um presente meu. Cuide bem dele, viu? E vou te dar uma medalha também.
+619 Hã? Posso mesmo?! Muito obrigado!
+620 Não se esqueça de colocar a medalha nele depois.
+621 Conseguiu a peça de cabeça:/"Gorila Road"!
+622 Conseguiu a peça de braço direito:/"Go Funk"!
+623 Conseguiu a peça de braço esquerdo:/"Go Dunk"!
+624 Conseguiu a peça de pernas:/"Gorila Loader"!
+625 Conseguiu a medalha "Macaco"!
+626 Ora! Parece que esta medalha você já tem!
+627 Eu estou sempre aqui. Se quiser alguma coisa, venha quando quiser.|A propósito, você já foi a Kodawari?
+628 Kodawari... A cidade?
+629 Indo para a esquerda de Daikichi, você chega a Kodawari, onde se fabrica de tudo. Lá, um velho amigo meu tem uma fábrica de Medabots. Que tal ir conhecer?
+630 Sim! É claro que a gente quer ir! Não é, %?
+631 É... É, sim.
+632 Que bom, que bom! Então vou avisar o meu amigo. Kodawari fica daqui bem para a esquerda.|Vá amanhã, depois da escola.
+633 Muito obrigado, vovó!
+634 De nada. Voltem sempre!
+635 Então eles se chamam Gangue RubberRobo! Consegui umas fotos incríveis!
+636 Hã? Você tirou fotos?
+637 É claro! Continue derrotando a Gangue RubberRobo, viu?!
+638 Não me diga que eu vou ter que correr atrás deles para sempre?
+639 Ora, e não aceito um não!|Foi graças a mim que você virou um medalutador tão forte!
+640 Ah, não! Eu não quero isso!
+641 O quê?! Você vai me abandonar, %?!
+642 Não é isso! É que daqui para a frente vai ter muito perigo...
+643 Por acaso está preocupado comigo?|Não se preocupe comigo! Pense em como ficar mais forte nas medalutas!!
+644 Humpf... Tá bom, tá bom.
+645 Ora, ora... Até que você é gentil, %.
+646 E então, já escolheu o que vai levar?
+647 Vovóóó! Eu quero peças de Medabooot!!
+648 Hum, desculpe. Eu não ouço direito.
+649 Não adianta mesmo... Será que não tem outro jeito?
+650 Olá! Este é o Templo da Medalha. Ele traz todo tipo de bênção.
+651 Este é um templo muito antigo, que guarda uma medalha enorme.
+652 Fique à vontade para fazer as suas preces.
+653 Olá! Que tal um amuleto do Templo da Medalha?
+654 O amuleto do Templo da Medalha faz sucesso entre os medalutadores!
+655 Ah, você é medalutador! Vamos medalutar!
+656 Aah! A arma secreta do templo! Só o sacerdote sabe usar isso direito...
+657 Você ainda precisa treinar mais!
+658 Eu também ainda preciso treinar mais!
+659 Use os Medabots para o bem.
+660 Quer comprar peças na Kameya?
+661 Hã? Como o senhor sabe?!
+662 As crianças que gostam de Medabots têm sempre um rosto cheio de vida!|Mas a vovó da Kameya não quis vender para você, não é?
+663 N-não... O que eu devo fazer?
+664 Eu dou este amuleto a quem quer comprar peças.|Pedi à vovó da Kameya que não venda|a quem não tiver o amuleto.|É que hoje há gente que apronta com os Medabots...|Por isso,|se você me vencer numa medaluta, eu o reconheço e lhe dou o amuleto!|Então, vamos começar!
+665 Magnífico!|Só força não faz um verdadeiro medalutador. Mas, lutando com você,|vi que não há maldade no seu coração!|Como prometi, este amuleto é seu!
+666 Conseguiu o "Amuleto"!
+667 Muito obrigado, senhor sacerdote!!
+668 Vença-me e ganhe o amuleto!
+669 Você ainda precisa treinar mais.
+670 Ué?
+671 Puf, puf, puf... Aonde será que foram os piratas...?|Ué? Você de novo?
+672 É... Os piratas já foram embora.
+673 O QUÊ?! Puxa... E eu que procurei pela cidade inteira...|E você, o que está fazendo aqui?
+674 Eu vim procurar uma amiga|e dei de cara com os piratas na Kameya...
+675 Sério? E o que aconteceu?
+676 Fiz uma medaluta com um esquisito chamado Red Makkou. Ganhei e ele foi embora.
+677 O-o quê?! Você derrotou os piratas?!!|Ei!! Quem é você, afinal?! D-diga o seu nome!
+678 Meu nome é %...
+679 %? %...|Aaah!! Você é o %?? Você me enganou!!
+680 Foi você que se confundiu sozinho!
+681 C-como eu fui...
+682 Eu bem que estava preocupada com isso.
+683 Karin!|Que vergonha eu passei...
+684 Mil desculpas. O Koji é um pouquinho afobado.
+685 T-tudo bem, eu não ligo.
+686 %, espera!|Você sai andando e nem me espera...
+687 Ora, e quem é ela?
+688 Ah, é a minha amiga de infância...
+689 Eu sou a Erikaaa! O meu sonho é ser jornalista profissional!
+690 Então vou nos apresentar direito.|Eu me chamo Karin. E este afobadinho é o Koji.
+691 Eu não sou afobadinho...
+692 Então, % e Erika, nós já vamos.
+693 %, não se esqueça!|Um dia eu vou te dar o troco!
+694 T-troco...?
+695 Ai, Koji!
+696 Então, passem bem!
+697 O Koji e a Karin...
+698 Fizemos amigos novos!|%, amanhã a gente vai a Kodawari, a cidade de que a vovó falou, hein?|Eu tenho que fazer o jornal, então vou na frente!
+699 Também vou para casa.|Ah, é mesmo! Tenho que pôr a medalha no meu segundo Medabot!
+700 Olá, %! Como vai o seu Medabot?
+701 A sua posição no ranking é {A}!|Você está no topo de todos os medalutadores!!
+702 A sua posição no ranking é {A}.|Quer lutar com a posição {B}?/ Sim/ Não*
+703 Parabéns! Agora a sua posição no ranking é {B}!
+704 Conseguiu 50 "Pontos de Amigo"!
+705 Conseguiu 1 "Ponto de Amigo"!
+706 Que pena! A sua posição no ranking continua {A}.
+707 Volte sempre!
+708 Daqui para a frente não tem nada, robô!
+709 Não é permitido entrar na fábrica.
+710 Uahahaha! Meu jovem! Se me vencer, eu lhe dou uma medalha!
+711 Magnífico! Como prometi, esta medalha é sua!
+712 Conseguiu a medalha "Morcego"!
+713 Até a próxima!
+714 Meu jovem! Você ainda não tem força suficiente! Até a próxima!

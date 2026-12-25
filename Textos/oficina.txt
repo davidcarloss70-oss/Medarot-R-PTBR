@@ -1,0 +1,186 @@
+#MAKE
+8008b824 Medaforça 3
+8008b82c Medaforça 2
+8008b834 Medaforça 1
+8008b89c O terreno não faz diferença
+8008b8b0 Forte: Cidade e Interior
+8008b8c4 Forte: Planície e Floresta
+8008b8d8 Forte: Rochedo e Vale
+8008b8e8 Bom em qualquer terreno
+8008b8f8 Forte: Ermo e Deserto
+8008b908 Vira peça "especial"
+8008b91c Vira peça de "defesa"
+8008b930 Vira peça de "ataque"
+8008b944 Vira peça de "sabotagem"
+8008b958 Vira outra peça
+8008b968 Golpeia o alvo escolhido
+8008b97c Devolve só ataques fortes
+8008b990 Devolve os ataques do rival
+8008b9a4 Usa o "Ataque Combinado"
+8008b9b8 Prepara o "Combinado"
+8008b9cc Reduz a Medaforça
+8008b9d8 Aumenta a Medaforça
+8008b9e4 Perde a peça: dano enorme
+8008b9f8 Destrói o rival indefeso
+8008ba08 Não deixa defender
+8008ba18 Não deixa esquivar
+8008ba24 Reduz os usos da cabeça
+8008ba38 Não consegue escolher o alvo
+8008ba4c A peça não pode ser usada
+8008ba5c Derruba e faz esquecer a ordem
+8008ba70 Rouba o tempo de preparação
+8008ba80 Preparação mais curta
+8008ba90 Zera o tempo de preparação
+8008baa0 Reduz o tempo de preparação
+8008bab0 Todos os ataques erram mais
+8008bac4 Fica fácil esquivar
+8008bad8 O rival esquiva menos
+8008baec Aliados acertam mais
+8008bb00 Acerta fácil os submarinos
+8008bb14 Acerta fácil os voadores
+8008bb28 Revive o aliado caído
+8008bb3c Restaura a peça parada
+8008bb50 Recupera dano na preparação
+8008bb64 Recupera a peça danificada
+8008bb78 Bloqueia ataques fracos
+8008bb88 Bloqueia ataques aos aliados
+8008bb9c Protege os aliados
+8008bbb0 Bloqueia "Quebra" e "Prensa"
+8008bbc4 Bloqueia "Míssil" e "Napalm"
+8008bbd8 Bloqueia "Laser" e "Feixe"
+8008bbec Impede usar a "Medaforça"
+8008bc00 Cura "Derreter" e "Fogo"
+8008bc14 Cura "Prender" e "Onda"
+8008bc28 Cura "Trovão" e "Congelar"
+8008bc3c Cura "Bug" e "Vírus"
+8008bc50 Cura todos os efeitos ruins
+8008bc64 Destrói "armadilhas"
+8008bc74 Causa dano até na preparação
+8008bc88 Deixa a preparação longa
+8008bc98 Faz o rival parar
+8008bcac Reduz a chance de sucesso
+8008bcc0 Bloqueia 1 ataque qualquer
+8008bcd4 Dano em quem usa "tiros"
+8008bce8 Dano em quem usa "golpes"
+8008bcfc Dobra o sucesso
+8008bd0c Acerta ao acaso e atravessa
+8008bd20 Dobra o poder
+8008bd30 Tiro normal
+8008bd40 Golpe normal
+8008bd50 Medalha parente da "Enigma"/Não combina com peça nenhuma
+8008bd74 Medalha feita por Chisan Hoketa/Não combina com peça nenhuma
+8008bd9c Medalha feita pela RubberRobo/Não combina com peça nenhuma
+8008bdc0 Medalha do Corpo Select/Não combina com peça nenhuma
+8008bde4 Medalha estranha sem marca/Não combina com peça nenhuma
+8008be08 Medalha bem equilibrada/Não combina com peça nenhuma
+8008be2c Boa com peças que mudam,/como "Mudança"
+8008be48 Boa com peças que devolvem,/como "Contragolpe" e "Reflexo"
+8008be6c Boa com ataques em equipe,/como "Preparar Combinado"
+8008be94 Boa com peças de Medaforça,/como "Aumentar Medaforça"
+8008beb8 Boa com peças de destruição:/"Destruir" e "Sacrifício"
+8008bedc Boa com peças que travam,/como "Travar" e "Confusão"
+8008bf04 Boa com peças de tempo,/como "Carga" e "Derrubar"
+8008bf2c Boa com peças de esquiva:/"Camuflagem" e "Anular Rastreio"
+8008bf50 Boa com peças de acerto:/"Rastreio" e afins
+8008bf74 Boa contra submarinos:/"Ataque Antissubmarino"
+8008bf94 Boa contra voadores:/"Ataque Antiaéreo"
+8008bfb4 Boa com peças que revivem:/"Restaurar" e "Reviver"
+8008bfd4 Boa com peças de cura:/"Recuperar" e "Cura Contínua"
+8008bff8 Boa com peças de proteção,/como "Escudo" e "Barreira"
+8008c01c Boa com peças que anulam/tiros, como o "Laser"
+8008c03c Boa com peças que livram de/"armadilhas" e "efeitos"
+8008c060 Boa com dano contínuo:/"Fogo" e "Derreter"
+8008c080 Boa com peças de lentidão:/"Onda" e "Prender"
+8008c0a0 Boa com peças que param:/"Trovão" e "Congelar"
+8008c0c0 Boa com peças de falha:/"Bug" e "Vírus"
+8008c0e0 Boa com peças de bloqueio:/"Armadilha" e "Bloqueio"
+8008c104 Boa com peças certeiras:/"Quebra" e "Prensa"
+8008c124 Boa com peças que atravessam:/"Míssil" e "Napalm"
+8008c144 Boa com peças poderosas:/"Laser" e "Feixe"
+8008c164 Boa com peças de tiro:/"Rifle" e "Metralha"
+8008c188 Boa com peças de golpe:/"Espada" e "Martelo"
+8008c1a8 Largado
+8008c1b0 Imitador
+8008c1b8 Galante
+8008c1c0 Do contra
+8008c1c8 Frio
+8008c1cc Esquentado
+8008c1d4 Submarino
+8008c1e0 Tanque
+8008c1ec Rodas
+8008c1f8 Bípede
+8008c204 Multipernas
+8008c210 Flutuante
+8008c21c Voador
+8008c228 Mudança (Especial)
+8008c234 Mudança (Defesa)
+8008c240 Mudança (Ataque)
+8008c24c Mudança (Sabotagem)
+8008c258 Mudança
+8008c260 Reflexo
+8008c26c Contragolpe
+8008c278 Infiltração
+8008c284 Ataque Combinado
+8008c294 Preparar Combinado
+8008c2a4 Reduzir Medaforça
+8008c2b0 Aumentar Medaforça
+8008c2bc Sacrifício
+8008c2cc Destruir
+8008c2d8 Impedir Defesa
+8008c2e4 Impedir Esquiva
+8008c2f0 Reduzir Usos
+8008c2fc Confusão
+8008c304 Travar Peça
+8008c30c Derrubar
+8008c314 Absorver Carga
+8008c324 Carga Contínua
+8008c330 Carga Instantânea
+8008c33c Carga Auxiliar
+8008c348 Anular Rastreio
+8008c354 Camuflagem
+8008c35c Anular Camuflagem
+8008c368 Rastreio
+8008c370 Antissubmarino
+8008c37c Antiaéreo
+8008c388 Reviver
+8008c38c Restaurar
+8008c394 Cura Contínua
+8008c3a0 Recuperar
+8008c3a8 Anular Dano
+8008c3b4 Barreira
+8008c3b8 Escudo
+8008c3c0 Anular Gravidade
+8008c3cc Anular Explosão
+8008c3d4 Anular Óptico
+8008c3e0 Controlar Medaforça
+8008c3f0 Livrar de Contínuo
+8008c3fc Livrar de Prisão
+8008c408 Livrar de Parada
+8008c414 Livrar de Falha
+8008c420 Livrar de Efeitos
+8008c42c Desarmar
+8008c438 Derreter
+8008c444 Fogo
+8008c450 Prender
+8008c45c Onda
+8008c468 Congelar
+8008c474 Trovão
+8008c480 Vírus
+8008c48c Bug
+8008c494 Bloqueio Único
+8008c4a0 Armadilha de Tiro
+8008c4ac Armadilha de Golpe
+8008c4b8 Prensa
+8008c4c4 Quebra
+8008c4d0 Napalm
+8008c4dc Míssil
+8008c4e8 Feixe
+8008c4f4 Laser
+8008c500 Metralha
+8008c50c Rifle
+8008c518 Martelo
+8008c524 Espada
+8008c638 Cabeça
+8008c644 Braço direito
+8008c650 Braço esquerdo
+8008c65c Pernas

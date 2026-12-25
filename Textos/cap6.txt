@@ -1,0 +1,368 @@
+2386 Será que é aqui o Centro de Pesquisas de que o professor Jick falou?
+2387 Aqui nós fazemos pesquisas sobre as medalhas.
+2388 No alto da colina Hoshimiru há um observatório!
+2389 O Centro de Pesquisas também estuda os Medabots!
+2390 A colina Hoshimiru fica no oeste da cidade.
+2391 Nas Ruínas da Medalha ainda há montes de medalhas enterradas!
+2392 Se quiser saber a história dos Medabots, vá ao museu.
+2393 Para ir à colina Hoshimiru, tem que subir a trilha da montanha.
+2394 Para entrar nas Ruínas da Medalha, precisa de ingresso!
+2395 Dizem que o observatório é, na verdade, uma base secreta dos Medalutadores!
+2396 Estou escrevendo uma redação sobre os Medabots.
+2397 O observatório foi construído pela empresa dos Medalutadores!
+2398 O Centro de Pesquisas é o maior prédio daqui.
+2399 O telescópio do observatório é enorme!
+2400 Dá para ficar com as medalhas que a gente acha nas Ruínas da Medalha!
+2401 A minha neta trabalha no observatório!
+2402 Quero trocar as medalhas que achei nas Ruínas da Medalha!
+2403 Nesta cidade, talvez você ache Medabots que não existem em outro lugar!
+2404 Hum, hum... "Como fazer um Medabot"...
+2405 O Medabot ficou pronto no ano 2000...
+2406 Silêncio na biblioteca!
+2407 Este livro é muito interessante!
+2408 Diz que a energia dos Medabots é quase eterna!
+2409 Bem-vindo à biblioteca!
+2410 Bem-vindo ao museu!
+2411 As medalhas não estão à venda!
+2412 Quando será que descobriram isto...?
+2413 Dizem que só existe um Medabot destes no mundo inteiro!
+2414 Eu queria esta medalha...
+2415 Então esta foi a primeira medalha descoberta...
+2416 Bem-vindo ao Centro de Pesquisas de Medabots! Aqui desenvolvemos e testamos os Medabots. O que o traz aqui?
+2417 É que uns amigos meus vieram consertar as medalhas...
+2418 Por acaso você conhece aquelas crianças que chegaram agora há pouco?
+2419 Sim! São meus amigos!
+2420 Entendi! Eu sou a Nae, pesquisadora deste centro. Entre, por favor!|Os seus amigos estão no laboratório do terceiro andar. O vovô... quer dizer, o doutor deve estar consertando as medalhas.
+2421 O doutor está no terceiro andar.
+2422 Umas crianças vieram consertar as medalhas!
+2423 Encaixando esta medalha, fica assim?
+2424 Estamos testando quanta gravidade um Medabot aguenta!
+2425 Parece que esta medalha é da Antiguidade!
+2426 Estou ocupada! Fale comigo depois do trabalho!
+2427 O meu sonho é criar um Medabot bem original!
+2428 O Dr. Medabot está no terceiro andar.
+2429 Estou pintando o Medabot!
+2430 O doutor está consertando as medalhas.
+2431 Estamos criando um material novo para deixar as peças mais leves!
+2432 Por que não funciona direito?!
+2433 É bom passar cera no Medabot para ele não enferrujar!
+2434 Aqui ficam as medalhas achadas nas ruínas até hoje.
+2435 Este Medabot vai ser o presente de aniversário da minha filha!
+2436 Que estranho... Eu fiz como o doutor mandou...
+2437 Vamos pôr peças femininas num Tinpet Masculino...
+2438 Aqui é perigoso, não chegue perto!
+2439 Os Medabots funcionam até no espaço!
+2440 Que tal este Medabot? Fui eu que montei!
+2441 Ninguém sabe de onde vieram as medalhas.
+2442 Uau!!
+2443 Agora não tenho tempo para você!
+2444 Vamos às ruínas pegar medalhas!
+2445 Com medalhas novas, a gente luta de novo...
+2446 Aqueles eram os Screws?!|Já consertaram os Medabots deles?
+2447 Hum, hum... Se eu puser este símbolo aqui, o que será que acontece?
+2448 E então? Achou muitas medalhas?
+2449 Quem é você? É proibido entrar aqui!
+2450 Uma experiência deu errado e o meu rosto ficou todo preto!
+2451 Ah, eu queria uma folga!
+2452 Faz tempo que eu não me divirto. Que vontade!
+2453 Faz tempo que eu durmo no Centro de Pesquisas.
+2454 Se eu não estivesse tão ocupado, iria passear nas Ruínas da Medalha...
+2455 A gente não faz medalutas por diversão!!!!|É tudo para juntar dados para a pesquisa! Não é mentira!!!!
+2456 Ingresso?|Se você me vencer numa medaluta, eu lhe dou o ingresso!
+2457 Aqui está o ingresso!
+2458 Conseguiu o "Ingresso das Ruínas"!
+2459 Que pena!
+2460 Medalutar é o meu trabalho! Que trabalho divertido!!
+2461 Ingresso?|Se você me vencer numa medaluta, eu lhe dou o ingresso!
+2462 %! Você também veio?
+2463 E aí?
+2464 O doutor consertou as medalhas e agora vai testar nos Medabots!
+2465 Como ele consertou?
+2466 É difícil demais para mim!
+2467 Psiu! Silêncio, vocês dois!|Estão atrapalhando o doutor!
+2468 Aí está! Prontinho!
+2469 Já consertou?
+2470 Voltaram ao normal!
+2471 Incrível! Vou tirar uma foto!
+2472 Está perfeito!
+2473 Eles se mexem direitinho!
+2474 Incrível! Como o senhor consertou?
+2475 Hã? Você também veio consertar a sua medalha?
+2476 Não, eu...
+2477 A do % está boa!
+2478 %?... Ora, ora!|Você é o % que ganhou o torneio de Medabots?
+2479 Sou!|Me falaram do senhor, doutor! Disseram que é uma pessoa incrível!!
+2480 Hum, hum! Fico feliz de ouvir tantos elogios!
+2481 Ah, essa não! Esqueci do dinheiro do conserto!
+2482 Hahaha... Não se preocupe! Não precisa pagar!
+2483 Hã? Sério mesmo?
+2484 Afinal, vocês são alunos do Jick!|Na verdade, até este Centro de Pesquisas foi o Jick que...
+2485 N-não, não é nada! Bem, não precisa pagar!
+2486 Ufa! Que alívio!
+2487 Ahã!... B-bom! Em troca, eu queria pedir uma coisa.|Podem ir às Ruínas da Medalha e trazer algumas medalhas? É para as minhas experiências...|Vocês ainda aproveitam para conhecer as ruínas. Que tal?
+2488 Só isso?
+2489 É moleza!
+2490 %, ajude também!
+2491 Tá!
+2492 Então, conto com vocês! Para entrar na escavação, precisa de ingresso.|Os meus pesquisadores têm. Peça para eles.
+2493 Então nós vamos na frente!
+2494 Eu trouxe a medalha!
+2495 Você entregou a "Medalha Fóssil"!
+2496 Deixe-me ver... Ora, ora!... É magnífica! Muito bem! Como prêmio, vou lhe mostrar uma coisa boa no observatório!
+2497 Sério?|Eba! Muito obrigado!
+2498 Bem, eu ainda tenho um serviço a terminar. Vá na frente! O observatório fica a oeste da cidade.
+2499 Olhando para você, eu me lembro do Henry quando era aluno do primário...
+2500 Vá na frente! O observatório fica a oeste da cidade.
+2501 Oh, %! Você veio!|Isto é um agradecimento por agora há pouco!
+2502 Conseguiu a peça de cabeça:/"Mira Cabeça"!
+2503 Conseguiu a peça de braço direito:/"Mira Mão"!
+2504 Conseguiu a peça de braço esquerdo:/"Mira Braço"!
+2505 Conseguiu a peça de pernas:/"Mira Perna"!
+2506 Conseguiu o "Periscópio"!
+2507 Monte um Medabot com estas peças e use o item "Periscópio". Aí você vai poder andar até sobre a água!
+2508 Sério?! Muito obrigado!
+2509 Boa sorte no Torneio Hiper Medabot!
+2510 Obrigado!
+2511 Acho que este pingente combina com ela!
+2512 Bolinho de medalha... Deve ser gostoso!
+2513 Só tem uma entrada?
+2514 Dizem que esta caverna é muito antiga!
+2515 Muito bem! Vou levar um monte de medalhas!
+2516 Que emoção!
+2517 Quantas medalhas será que tem enterradas aqui?
+2518 E se eu entrar e nunca mais conseguir sair?
+2519 Dizem que na caverna tem lugares perigosos, com desabamentos.
+2520 Pronto, estamos todos aqui! Vamos ver quem acha mais medalhas!!
+2521 Vou dar o meu melhor!
+2522 Eu não vou perder!
+2523 Bem-vindo à escavação de medalhas!|Você tem o ingresso! Pode entrar!
+2524 Bem-vindo à escavação de medalhas!|Sem ingresso não dá para entrar!
+2525 Que lugar assustador...
+2526 A-apareceu!! Um fantasmaaa!!
+2527 Vou procurar em outro lugar!
+2528 Um esquisito levou a minha medalha!
+2529 Aqui não sai medalha nenhuma!
+2530 Cuidado! Tem um ladrão de medalhas aqui!
+2531 Dizem que nem todas as medalhas que a gente acha dá para usar!
+2532 Acho que tem alguém me olhando...
+2533 Acho que tem alguém pegando as minhas medalhas...|Ah! C-cadê a minha medalha?!!
+2534 Já juntei 10 medalhas! Que sorte!
+2535 Levaram as 10 medalhas que eu juntei!
+2536 Dizem que ainda há medalhas com poderes ocultos!
+2537 Foi aqui que acharam a primeira medalha.|Ela está no museu com o nome de "Primeira Medalha".
+2538 Depois da "Primeira Medalha", acharam muitas outras.
+2539 Aqui acharam uma medalha que não estava adormecida.|Graças a ela, descobriram que as medalhas têm uma energia incrível!
+2540 Diziam que aqui aparecia um fantasma.|As pessoas ouviam vozes numa caverna vazia...|Mas, investigando, descobriram uma coisa surpreendente.|Eram as medalhas mandando mensagens para os trabalhadores:|"Tirem a gente daqui logo!"|Mas quem ouve isso num lugar vazio só pode achar que é um fantasma, não é?
+2541 O Medabot é um robô que usa a medalha como energia.
+2542 Ninguém sabe quantas medalhas há enterradas aqui, nem quando vão acabar.|É como o petróleo no século 20!
+2543 Koji! Quantas medalhas você já juntou?
+2544 Ainda não achei nenhuma. Falando nisso, eu vi o professor Jick!
+2545 O professor também veio? Ué? Mas ele não disse que tinha um compromisso?
+2546 Vai ver mudou de ideia! Muito bem! Não vou perder para o professor Jick!
+2547 Você não viu o Koji?
+2548 Somos o Esquadrão das Medalhas da Gangue RubberRobo, robô!
+2549 Aqui é um breu, robô! Por isso a nossa pele fica branca, robô!
+2550 É divertido cavar medalhas!
+2551 Conseguiu a medalha "Fênix"!
+2552 Conseguiu a medalha "Unicórnio"!
+2553 Conseguiu a medalha "Fantasma"!
+2554 Conseguiu a "Medalha Fóssil"!
+2555 Pfufufufufu! Você achou uma medalha! Mui-to o-bri-ga-do, tá-rá!
+2556 Q-quem é você?
+2557 Eu?|Eu sou o Fantasma Renegado, tá-rá!
+2558 O Fantasma?!?! O Fantasma Renegado!!
+2559 O meu trabalho é roubar as medalhas de todo mundo, tá-rá!
+2560 O Fantasma...? Você não tem nada a ver com ele!
+2561 Aquele é um impostor, tá-rá! Quem é famoso tem um monte de imitadores, tá-rá!
+2562 Mesmo assim, eu acho que não é você...
+2563 Humpf! Que menino mais chato, tá-rá!|Vou roubar um monte de medalhas e vender caro para a Gangue RubberRobo, tá-rá!
+2564 A Gangue RubberRobo de novo?
+2565 É só tomar as medalhas que os outros juntaram e pronto, tá-rá! Que plano ma-ra-vi-lho-so, tá-rá! Pfufufufufu!
+2566 Eu não vou deixar! Devolva as medalhas de todo mundo!!
+2567 Não quero, tá-rá! Não devolvo nuuunca, tá-rá!
+2568 Droga!! Então lute comigo!!
+2569 Ué? Vai me enfrentar, tá-rá?|Ah, é?!! Então vai ser agora!! Seu pirralhooo!!
+2570 Aaah! O meu Medabot! Q-que raiva!! Tá-rá! Você me paga, desgraçado!!... Tá-rá!
+2571 Ah?! Espere! Devolva as medalhas que você roubou!!
+2572 Desculpem a demora!
+2573 Você demorou muito!
+2574 %! Não encontrou o professor?
+2575 Não! Vi um cara que se diz o Fantasma, mas o professor Jick eu não encontrei.
+2576 Você encontrou o Fantasma?!?!
+2577 Sério?!! Ele era bonito?
+2578 Você o viu mesmo?
+2579 Hum... Bonito não era, não. É um cara do mal que rouba as medalhas dos outros!
+2580 Ah, não era bonito? Puxa, que decepção...
+2581 Mas o que será que o professor está fazendo? Será que procura medalhas?
+2582 %! Leve a medalha para o doutor! Eu vou esperar o professor Jick aqui.
+2583 Eu também quero ver mais algumas coisas...
+2584 Se a Karin vai esperar, eu também vou!
+2585 Então está decidido! Conto com você, %!
+2586 Você recebeu a "Medalha Fóssil"!
+2587 O trabalho duro sempre sobra para mim... Ai, ai...
+2588 Eu fico com a Karin!
+2589 Então foi aqui que nasceram os Medabots...
+2590 Vou esperar o professor Jick aqui!
+2591 Se tem medalhas enterradas, vai ver tem outras coisas também!
+2592 Eu trabalho pela chefa!!
+2593 ...Fui cavar medalhas...... e sujei a roupa...
+2594 Esta é a cidade apaixonada pelo espaço!
+2595 As medalhas foram feitas por extraterrestres!
+2596 Vou te dar um Tinpet!
+2597 Cuide bem do Tinpet!
+2598 O espaço... Um dia quero ir para lá!
+2599 Há um plano para lançar uma nave espacial!
+2600 Quando o assunto é espaço, nenhum lugar ganha desta cidade!
+2601 No topo da colina fica o observatório!
+2602 Quanta coisa sobre o espaço tem aqui!
+2603 Ei! Pode tirar uma foto minha?
+2604 Este meteorito caiu aqui há uns 500 mil anos!
+2605 O espaço é tão grande...
+2606 Que telescópio enorme!
+2607 O que será que a gente faz se vierem extraterrestres?
+2608 Este lugar é tão misterioso!
+2609 O que será que veem com este telescópio?
+2610 Bem-vindo ao observatório!
+2611 Aqui observamos os mistérios do espaço.
+2612 Há muita coisa exposta no salão. Dê uma olhada!
+2613 Aqui também há uma exposição sobre a misteriosa Galáxia das Medalhas, recém-descoberta!
+2614 O Atlas Galáctico!! O fruto de tantos anos do nosso esforço...!
+2615 Nossa! Achei que ia ser um desastre! Obrigado!
+2616 Aprenda bastante sobre os mistérios do espaço!
+2617 Roubaram o Atlas Galáctico!! Alguém traga ele de volta!!
+2618 Foi você que o trouxe de volta?! Muito, muito obrigado!
+2619 Vou ficar aqui sem pressa.
+2620 Finalmente chegou, hein?
+2621 Doutor, este lugar é muito interessante! É a primeira vez que venho a um observatório!
+2622 Quando o assunto é espaço, este é o melhor lugar do mundo!|Há muitos anos estudamos o espaço neste observatório, olhando com calma cada estrela e anotando tudo.|E finalmente ficou pronto! É isto aqui: o Atlas Galáctico!
+2623 Atlas Galáctico?
+2624 Uaaau! Apareceu o espaço! O que é isso?!
+2625 É o mais novo mapa do espaço: o Atlas Galáctico!
+2626 Que lindo! Onde será que está a Terra?
+2627 O Atlas Galáctico é um mapa tridimensional de todo o espaço conhecido até hoje.|Veja, nós estamos aqui, na Via Láctea!
+2628 E aquela é a Galáxia das Medalhas, descoberta há pouco tempo!|Fica a 50 bilhões de anos-luz do Sistema Solar!
+2629 50 bilhões de anos-luz?
+2630 A luz enviada da Terra leva 50 bilhões de anos para chegar à Galáxia das Medalhas!
+2631 Demora tanto assim?
+2632 A Galáxia das Medalhas é diferente da nossa: ela tem a forma de um hexágono!|É impossível que uma forma dessas surja sozinha...|Por isso, eu acredito que lá existe a supercivilização que criou as medalhas!
+2633 A Galáxia das Medalhas... Uma supercivilização...|Se acharem uma prova de que as medalhas foram feitas no espaço, será a descoberta do século!
+2634 Doutor, por que as medalhas vieram para a Terra?
+2635 Isso eu não sei. Mas o meu sonho é desvendar o mistério das medalhas!!
+2636 Hã?...
+2637 O quê?!...
+2638 Ah!! O Atlas Galáctico está flutuando! Isso também é um poder dele?
+2639 N-não pode ser... O Atlas Galáctico não tem esse poder!
+2640 Pfufufufufu! O Atlas Galáctico agora é meu, tá-rá!
+2641 Quem é?!
+2642 Pfufufufu! Sou eu, tá-rá! Eu-zi-nho!
+2643 Essa risada estranha... É o falso Fantasma Renegado?!
+2644 Falso, não, tá-rá! Eu sou o verdadeiro, tá-rá! Pfufufufufu!|Desta vez vou levar o Atlas Galáctico, tá-rá!
+2645 %! O Atlas Galáctico|é um aparelho muito importante, usado até em naves espaciais!!|Traga o Atlas Galáctico de volta!|Se ficarmos sem ele... nunca vamos descobrir o segredo dos Medabots!!
+2646 Essa não! Tenho que ir atrás dele, rápido!
+2647 Devolva o Atlas Galáctico!
+2648 Ué? Já me alcançou, tá-rá?
+2649 Onde está o Atlas Galáctico?!
+2650 Não conto, tá-rá! Vou levar o Atlas Galáctico para a base e ganhar um montão de doces do senhor Medal God! Não devolvo nunca, tá-rá!
+2651 Não vou deixar o Atlas Galáctico nas mãos do Medal God!! Seu falso Fantasma!
+2652 Ei! O que foi que você disse?!|Eu sou o Fantasma Renegado, tá-rá! Menino malcriado leva castigo, tá-rá! Desta vez, eu tro-quei as medalhas dos meus Medabots, tá-rá!|Não vai ser como antes! Seu desgraçado!!
+2653 Uau! A-assim, de repente?!
+2654 Aaah! A minha medalha! Por quê? Por quê? Por que ela é tão fraca, tá-rá??? Aaah! Eu pus a medalha errada, tá-rááá?!
+2655 Ai, que vergonha! Você perdeu e eu fiquei sem tempo de me maquiar! Falta garra em você, sabe?
+2656 Oh, Número 2... quer dizer, Lady Fantasma! Este aí está me maltratando, tá-rá!
+2657 Ora! Que menino mau! Eu não perdoo, sabe?
+2658 Quem é você?!! V-você também é impostor!
+2659 Que menino barulhento! Mas é uma gracinha!|Vem cá, garoto! Vem que eu vou te dar carinho!
+2660 S-sai pra lá!
+2661 Não precisa ter tanto medo! Vem cá!
+2662 Um homem todo m-maquiado... Que nojo!
+2663 O que foi que você disse?!
+2664 Hã?? Que nojo...
+2665 Não brinca comigo! Falando mal do gosto dos outros!!|Eu aqui, toda educada, e você se achando!! Vou acabar com você! Depois não adianta chorar!
+2666 Aaah! A minha maquiagem borrou!
+2667 Droga! Foi por tão pouco!|Os Caçadores de Medalhas 1 e 2 perderam para um pirralho destes...... Tá-rá...
+2668 Que raiva! Então, só nos resta...
+2669 Ué?? S-sumiram!
+2670 %! O Atlas Galáctico voltou!!
+2671 É mesmo?! Que bom!
+2672 Hum! Que bom!
+2673 Ele não quebrou, não é?
+2674 Hum!... Parece que está tudo em ordem!
+2675 Que alívio...
+2676 Mas como você é forte!
+2677 Que nada! Bom, é que eu sou medalutador!... Brincadeirinha!
+2678 Uahahaha! É assim que se fala!|Já sei! Antes de ir para casa, passe no Centro de Pesquisas! Vou lhe dar uma coisa boa!
+2679 Hã? É sério? Eba! Não vejo a hora!
+2680 Traga o Atlas Galáctico de volta! Conto com você, %!
+2681 Depois passe no Centro de Pesquisas!
+2682 %, você já parece mais crescido!
+2683 Já vou preparar a comida!
+2684 %! Soube que você ganhou o torneio!!
+2685 Ganhei! Amanhã eu vou ao Torneio Hiper Medabot!!
+2686 É mesmo?! Quem diria que você tinha ficado tão forte, %!
+2687 Por hoje chega... Vou dormir... Mas quem diria que eu ia ganhar o torneio...|Agora é o Torneio Hiper Medabot. Devem vir medalutadores muito fortes! E se eu perder feio logo na primeira rodada...?|Que nervoso... Não consigo dormir nem um pouco...
+2688 Vuuuush... Vuuuush...
+2689 Até os Caçadores de Medalhas perderam...|%... Quem é ele, afinal...?|Mas não temos mais tempo a perder só com ele.|Vamos começar o nosso plano final!
+2690 Aquele plano de ir à Galáxia das Medalhas, yes?
+2691 Hum, exatamente!
+2692 Mas o roubo do Atlas Galáctico falhou e não sabemos quase nada sobre a Galáxia das Medalhas, yes. Ainda é cedo para esse plano, yes...
+2693 IDIOTA!!!|Silver Bat! Você sabe muito bem...|O nosso objetivo sempre foi conquistar o espaço!!|Foi esse sonho que criou a Gangue RubberRobo, esta base e a mim! Essa ambição não mudou até hoje!
+2694 Eu nunca tinha ouvido isso, yes...
+2695 ?!... Eu não contei?
+2696 Não... Nem uma vez...
+2697 ............ Bom, então é isso!
+2698 Ahn...
+2699 Se conseguirmos ir à Galáxia das Medalhas...|...dominar o mundo... Não: dominar o espaço talvez não seja só um sonho!
+2700 Mas não podemos deixar o % à solta, yes...
+2701 Eu sei! Já tenho um plano para isso.|Mufufufufu! Escute bem, %! Prepare-seeee! Ahahahaha!|Ah! Esqueci de dizer uma coisa. Você e os outros três chefes foram rebaixados!
+2702 O quêêê?!
+2703 E o salário também foi cortado!
+2704 Aaaai!
+2705 Ah, e o seu caixão de medalhas está confiscado até o fim do plano!
+2706 Nãããão!|E-espere um pouco, yes! Eu, eu, eu não consigo dormir sem as medalhas, yes! Senhor Medal GOOOOD!
+2707 Será que o papai também vira medalutador?
+2708 Oi, %! A Erika ainda não chegou em casa. Desculpe!
+2709 Perdi a minha medalha querida em algum lugar...
+2710 Da próxima vez eu vou ser campeão de Medabots, custe o que custar!
+2711 Puxa! Queria ir às Ruínas da Medalha, mas perdi o caminho!
+2712 As Ruínas da Medalha... Lá também tem muita gente esquisita...
+2713 Você já é um belo medalutador!
+2714 De onde será que vieram as medalhas?
+2715 Por que o Centro de Pesquisas de Medabots fica tão longe?
+2716 Hoje estamos de folga, senhor! O Medabot do soldado não se mexe!
+2717 Hum... A moça que trabalha aqui voltou! Eba!
+2718 Com uma loja aqui perto, não falta mais nada!
+2719 O Parque Central é o oásis da cidade!
+2720 Comprei mais uma peça nova! Hihi!
+2721 Por aqui não dá nem para passear com o cachorro!
+2722 Para chegar à Kameya, se não me engano, é só virar na tabacaria|e depois virar de novo na caixa de correio...
+2723 Que lugar é este? Ai, não entendo nada destas ruas!
+2724 Ei! Quem deixou isto no meu local de trabalho?!
+2725 Aqui, artesãos à moda antiga fazem de tudo!
+2726 Por aqui tem muitos mestres,|mas do mestre da Oficina Natsume eu nem chego perto! Dá muito, muito medo!
+2727 Por aqui tem uns medalutadores encrenqueiros! Ninguém segura essa gente!
+2728 Esta é a cidade dos homens do mar!
+2729 Aquela ilhota depois do quebra-mar se chama Ilha Konkuri!
+2730 Tudo bem?
+2731 Dizem que até os designers de Medabots vieram à Expo Medabot!
+2732 É a primeira vez que vejo o Fire Kamome! Que lindo!
+2733 Eu ainda volto ao Bikkuri Site!
+2734 Se é a Expo Medabot, já acabou.
+2735 Obrigado por viajar no Jet Bus!
+2736 Por acaso você quer entrar na Gangue RubberRobo, robô?
+2737 O locutor do torneio de Medabots é da Medal TV! Você sabia?
+2738 Daqui para a frente é a Montanha Divertida!
+2739 Mais à frente fica o Centro de Pesquisas.
+2740 É legal andar de barco! Dá para ver paisagens que não se veem da terra!
+2741 Tenho que recuperar logo o Atlas Galáctico!
+2742 Conseguiu a medalha "Ninja"!
+2743 Até a próxima!
+2744 Meu jovem! Você ainda não tem força suficiente! Até a próxima!
+2745 Dê uma volta com calma, de verdade!
+2746 O torneio de ontem foi incrível!
+2747 Dizem que quem ganhou desta vez foi um aluno do primário, um tal de %!
+2748 Será que ano que vem eu também entro no torneio?
+2749 Esqueci de ir ver o torneio!
+2750 Dizem que uma tal Gangue RubberRobo invadiu o torneio de Medabots!
+2751 Os medalutadores que vieram aqui eram fortes de verdade!
+2752 Não dá para entrar no estádio.
+2753 Conseguiu 10 "Pontos de Amigo"!

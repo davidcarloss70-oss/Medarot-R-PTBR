@@ -1,0 +1,322 @@
+715 Muito bem, hoje também vou medalutar até cansar!
+716 Bom dia, %. Então hoje, depois da escola, você vai sair com a Erika?
+717 Vou, sim. A gente vai a Kodawari.
+718 Só as crianças... Será que não tem perigo?
+719 Que nada, vai dar tudo certo! O % já é um homenzinho!
+720 Isso mesmo! Não precisa se preocupar!|Bom, já vou!!
+721 E não se esqueça de estudar direitinho!
+722 Pai! Hoje eu derrotei a Gangue RubberRobo de novo!
+723 O quê?!! A Gangue RubberRobo outra vez?!
+724 Foi! Eles só usam os Medabots para aprontar!
+725 Entendi. O Corpo Select está investigando, mas é difícil descobrir quem eles são. Estamos num beco sem saída!
+726 Tomara que sejam presos logo!
+727 Por hoje chega... Vou dormir.|Amanhã eu vou com a Erika ao Bikkuri Site. Não vejo a hora!
+728 Não volte muito tarde, hein?
+729 Bom dia, %!|O seu Medabot ficou mais forte?
+730 Olá! Hoje também está um dia lindo! Um dia assim pede uma medaluta!
+731 Olá! Não fique só nos Medabots. Brinque de outras coisas também!
+732 Será que hoje vou medalutar em Medarópolis?
+733 Estamos em obras!
+734 Medaluta? Desculpe, esqueci o meu Medawatch.
+735 Kodawari? Fica a oeste de Daikichi.
+736 Dizem que vai ter uma Expo Medabot!
+737 O Corpo Select trabalha dia e noite para proteger a cidade, senhor!
+738 Olááá!
+739 Oi, %! Já voltou?|A Erika ainda não chegou em casa.
+740 Oi, %! Já voltou?|A Erika chegou e se trancou no quarto.
+741 Ah, tá. Então deixa, com licença.
+742 Oi, %! Tem medalutado?
+743 Ouvi dizer que você está indo bem! Força!
+744 O meu Medabot é tão fraquinho...
+745 Um dia quero medalutar com você, %!
+746 Dizem que existem uns 250 tipos de Medabots.
+747 Por mais legal que seja a notícia, magoar as pessoas é uma vergonha para o jornal!
+748 É sempre assim... Boa notícia é difícil de achar!
+749 %, o seu Medabot é demais!
+750 Não vejo a hora do torneio de Medabots!
+751 A Erika é uma moleca, não é?
+752 No sexto ano tem uma pessoa que é forte nas medalutas e dá muito medo!
+753 Hoje tenho que voltar cedo para ver "Medabots" na TV!
+754 Ei! É verdade que você derrotou os Screws?!
+755 Atchim!
+756 O que você quer com o sexto ano?
+757 Esta é a sala do quinto ano.
+758 O medalutador % expulsa a Gangue RubberRobo!!...
+759 %, já juntou muitas medalhas?
+760 Onde será que fazem os Medabots?
+761 O meu irmão me contou que, antigamente, existia uma organização do mal chamada Gangue RubberRobo!
+762 Vamos medalutar qualquer dia!
+763 Não consegui comprar as peças novas...
+764 Ei, ei, não tem muita gente estranha ultimamente?
+765 Como será que se fica forte com Medabots?
+766 E então, já foi à fábrica de doces?
+767 Dizem que a Gangue RubberRobo apareceu no Parque Central!
+768 Esta cidade também ficou perigosa!
+769 O professor já vem! Vá para o seu lugar!
+770 Bom dia, turma! Vamos aprender e nos divertir hoje também!
+771 Bem, por hoje é só.|Turma, voltem para casa com cuidado!
+772 Ei, %!|Agora a gente vai a Kodawari, a cidade de que a vovó da Kameya falou, não vai?
+773 É, eu estava pensando nisso, mas...
+774 Mas...?
+775 Dizem que aluno do primário não pode ir tão longe... Não sei o que fazer...
+776 Não se preocupe! Eu vou junto! Se formos nós dois, tudo bem, não é?
+777 Acho que não é bem assim...
+778 É, sim!! É só você vir comigo, %! Vai dar tudo certo, tudinho! Então vamos! Não se atrase, viu?
+779 Erika...!|Puxa! Ela sempre vai na frente...
+780 Não vá brigar com os amigos por causa de Medabots!
+781 Está gostando dos Medabots, %?
+782 Só estudar não dá, só Medabot também não. Tem que haver equilíbrio!
+783 Oi, %. Aconteceu alguma coisa?
+784 %! A Erika não está aqui!
+785 Obrigado, %! Agora eles devem sossegar um pouco.
+786 Eeei!! %!!
+787 O que foi, presidente?
+788 Os Screws vieram gritando que querem uma revanche! Disseram para você ir ao ginásio!
+789 Quê?!! Os Screws?!
+790 Isso mesmo!|Vá logo ao ginásio! Senão, sabe-se lá o que eles vão aprontar!
+791 T-tá bom.|Vou até lá.
+792 Desculpe, conto com você!
+793 Tenho que ir ao ginásio.
+794 Então você veio! Pelo menos coragem você tem!
+795 Da outra vez a gente pegou leve!
+796 Você ganhou por sorte... Não fique se achando...
+797 Isso mesmo! Hoje não vai ser como da outra vez! Ué? Hoje você está sem companhia? Cadê aquela metida?
+798 A E-Erika não veio! Sou só eu!
+799 Vai encarar a gente sem ajuda?|Então não vou pegar leve!
+800 Que raivaaa!! Não foi uma, foram duas vezes!! Você me paga!!
+801 Chefaaa!!
+802 Ufa! Ai, ai... Consegui ganhar!|...Mas desde quando eu consigo fazer isso?|Nem tive medo de vir sem a Erika...
+803 Acho que lutar ao lado dos Medabots deu mais confiança a você.
+804 Professor Jick!
+805 %, os Medabots são parceiros muito importantes para vocês! Bem, eu tenho o que fazer. Até mais!
+806 Professor!...|...Parceiros muito importantes...
+807 Ah, é mesmo! Tenho que ir logo para Kodawari!
+808 Você é o % que saiu no jornal!
+809 Você é demais, %! Foi muito legal!
+810 Que bom que você derrotou os Screws! Lavei a alma!
+811 %, você é forte com Medabots!
+812 %! Agora eu te vejo com outros olhos!
+813 Tenho que ir para a escola.
+814 Para lá fica a sede dos Medalutadores, mas só entra quem é autorizado.
+815 O Parque Central é o oásis de Medarópolis!
+816 Esta cidade é divertida, tem de tudo!
+817 Esta é a maior cidade da região!
+818 Indo para o sul daqui, você chega a Daikichi.
+819 Compro um Medabot ou compro roupas? Estou na dúvida!
+820 Comprei uma peça nova! Hihi!
+821 Este lugar é bom para passear com o cachorro.
+822 Se nem esta loja tem, só me resta ir a Daikichi...
+823 Vim comprar as peças novas, mas parece que não tem. Será que vou até Daikichi?
+824 Matei o trabalho para tomar sol aqui...
+825 O parque tem muito verde, dá uma calma...
+826 Aqui dá para medalutar sem se preocupar!
+827 Da próxima vez vou trazer a namorada!
+828 O parque está sempre tranquilo.
+829 Por que será que os Medabots são tão legais?
+830 As ruas de Daikichi são um labirinto. Eu sempre me perco!
+831 Para chegar à Kameya, acho que era só virar na tabacaria e depois virar de novo na caixa de correio...
+832 Daikichi mudou bastante mesmo...|Aqui ficava a tabacaria...
+833 A vovó da Kameya não ouve direito. Se você não mostrar bem o que quer, ela não entende.
+834 Que lugar é este? Ai, não entendo nada!
+835 Kameya, Kameya... Ué? Não era por aqui?
+836 Então você quer passar de qualquer jeito, garoto?!|Pois me vença numa medaluta!!
+837 Você manda bem!! Forte desse jeito nas medalutas, não tem com que se preocupar!!
+838 Ainda falta muito, garoto! Volte quando ficar mais forte!
+839 Aqui se guarda uma medalha enorme.
+840 Que tal uma lembrança do Templo da Medalha?
+841 Os medalutadores adoram usar como amuleto!
+842 Levei bronca do sacerdote. Ele disse que não posso mais medalutar...
+843 Use os Medabots para o bem.
+844 Nesta cidade, artesãos à moda antiga fazem de tudo!
+845 Shiranami?|O pôr do sol é bonito, mas tem muita gente esquisita. Não dá vontade de ir.
+846 Nesta cidade tem muitos mestres,|mas do mestre da Oficina Natsume eu nem chego perto! Dá muito medo!
+847 Agora há pouco uns esquisitos invadiram a oficina do mestre Hirota!
+848 O meu Medabot quebrou... Será que o mestre conserta?
+849 Fui consertar o meu Medabot, mas estava cheio de gente esquisita e eu fugi!
+850 A oficina de Medabots? Ah, a Oficina Natsume? Fica no sudeste da cidade.
+851 Shiranami? Dá para ir pelo sul de Kodawari.
+852 Mestres há muitos, mas mestre de verdade|é só o Hirota, da Oficina Natsume!
+853 Só perco. Já perdi a vontade...
+854 A minha faca perdeu o corte. Vou levar para o mestre das facas.
+855 Agora foi a frigideira que furou! Será que existe mestre de frigideira?
+856 Vem gente do país inteiro comprar os produtos de Kodawari!
+857 Vou namorar em Shiranami, mas dá um medo...
+858 Hoje vim encomendar um belo par de sapatos ao sapateiro.
+859 Será que os sapatos que encomendei ficaram prontos?
+860 A oficina de que a vovó falou não é por aqui.
+861 Então esta é a Oficina Natsume... Será que tem mesmo gente trabalhando aqui?
+862 Aaah! V-vão me matar!
+863 O que é isso?! Velho maluco!
+864 Fora daqui!! Seus cabeças-ocas!!
+865 Ei! N-nós somos fregueses!
+866 Fregueses...?|Freguês é quem trata os Medabots com carinho! Nas mãos de uns pirralhos como vocês, os Medabots vivem chorando!
+867 Que metido! Uma melhoria nos Medabots não custa nada!
+868 Calados! Vou apertar os parafusos dessas cabeças com a minha chave universal!
+869 Chefa, vamos fugir! Isso não vai prestar!
+870 Ei, velho! Por hoje você tem que nos perdoar!
+871 Chefa, a frase não era essa!
+872 Cala a boca! Nunca mais a gente volta aqui!!
+873 Chefa, que papelão...
+874 Humpf! Não voltem nunca mais!
+875 Que susto... O que foi isso?
+876 Com licençaaa!
+877 Opa! O que foi, o que foi?! Voltaram, é?!
+878 Hã? N-não é isso!
+879 Então o que é, o que é?!
+880 M-meu nome é %! Sou um aluno comum do primário! A vovó da Kameya me falou daqui e eu vim conhecer...
+881 Ah, então você é o pirralho de que a vovó da Kameya falou? Foi mal, foi mal! Seja bem-vindo! Achei que fosse da turma de agora há pouco!|Então, você quer ver a oficina?
+882 Quero, sim! Mas, se eu for atrapalhar...
+883 Criança não tem que fazer cerimônia! O meu aprendiz saiu para fazer um serviço...|Certo! Eu mesmo mostro! Examine o que quiser ver, que eu explico!
+884 Sim, muito obrigado!
+885 Este é o tanque que limpa medalhas sujas e velhas.|É só pôr a medalha aqui que ela fica brilhando!
+886 Aqui é a doca onde consertamos os Tinpets tortos ou quebrados! É tipo um médico de ossos de Tinpet!
+887 Que tal? Parece novo, não é? Aqui a gente recupera peças descascadas ou enferrujadas!
+888 Que tal estes Medabots?|Todos trabalharam muito. Tenho que fazer com que voltem a andar!|Eles ficam naquela sala. Veja com calma!
+889 Medabot do tipo cão-guardião:/Coma Dog
+890 Medabot do tipo caracol:/Escal Loader
+891 Medabot do tipo tubarão:/Yuichitan
+892 Medabot do tipo automóvel:/Land Motor
+893 Medabot do tipo abelha:/Propolis
+894 Veja a sala do fundo também!
+895 E aí? Gostou?
+896 Sim! Aprendi muita coisa!
+897 Que bom! Que bom!
+898 Ô, mestre...
+899 Ué? Já voltou, Yasukawa...?|...Mas o que foi isso?! Você está machucado!
+900 Eu estava voltando com os materiais que o senhor pediu...|...quando uns sujeitos muito doidos me atacaram... E deu nisso... Me perdoe, mestre...
+901 Mas que coisa! E quem foi que fez isso com você?
+902 Uns esquisitos com um aquário na cabeça...|Só ficavam gritando "robô, robô"...
+903 É a G-Gangue RubberRobo!
+904 Que Gangue RubberRobo é essa?
+905 A Gangue RubberRobo só usa os Medabots para aprontar!
+906 O quêêê?! Usam os Medabots para o mal?! Isso eu não perdoo!
+907 Mestre, pior que isso... Assim não vamos aprontar os Medabots da Expo Medabot até amanhã!
+908 E isso importa agora?!|...Quer dizer... importa, sim. Sem este serviço, a gente morre de fome!
+909 Isso mesmo! A oficina vai à falência!
+910 Grrrrr... Que droga!
+911 E se eu for buscar esses materiais?
+912 O que você disse?
+913 É para agradecer a visita à oficina.|E eles nunca vão imaginar que um aluno do primário está levando materiais de Medabot!
+914 Aaah! Ouviu isso, Yasukawa?!
+915 Ouvi! Fiquei emocionado!
+916 Garoto, tem certeza?
+917 Tenho!!
+918 Certo! Entendido! Então vá buscar os materiais!
+919 A loja de materiais fica nos arredores de Shiranami, ao sul daqui.
+920 Eu aviso o pessoal de lá que você está indo.|Em Shiranami tem gente de todo tipo. Tome cuidado!
+921 Entendi! Então já vou!
+922 Isso, vá com cuidado!
+923 Que tal? Demais, não é?!
+924 Os materiais estão em Shiranami. Tome muito cuidado!
+925 %, olhando para você, eu me lembro de quando era moço!
+926 %! Contamos com você!
+927 %! Muito obrigado por tudo!
+928 A G-Gangue RubberRobo!
+929 O que é, robô?
+930 Devolvam os materiais de Medabots!
+931 Isso não dá, robô! Quem nos atrapalha leva castigo, robô! O seu adversário é o Capanga 55, robô!!
+932 Ele é f-forte, robôôô!!
+933 Eu já disse que não e é não!
+934 Continua com isso, velho? Sem os materiais, você não trabalha!
+935 Se melhorar os Medabots da chefa e fizer os Medabots da Gangue RubberRobo, a gente divide os materiais!
+936 Aqui vai ser a fábrica de Medabots da Gangue RubberRobo, robô!
+937 Ajudar bandido? Prefiro fechar a oficina!!
+938 I-isso não pode, robô! Nós damos muito valor ao seu talento, robô!
+939 Velho! Diga logo que sim! Consertar sucata de Medabot não leva a nada!
+940 Seu moleque!! Olha o que você está dizendo!! Agora eu não perdoo!! CREC! Ai, ai, ai... A m-minha coluna...
+941 Mestre! O senhor está bem?
+942 Opa, garoto! Você voltou!
+943 Ah! É o %!!
+944 Ah! É quem derrotou o senhor Red Makkou, robô!
+945 Isso não é bom, robô! O plano falhou, robô! Vamos fugir, robôôô!
+946 Ei, pessoal da Gangue RubberRobo?! Esperem por mim! Ah, chefa, vou indo!
+947 E-ei! Spike! Sloan!! Pessoal da Gangue RubberRobo...|Droga! Todo mundo fugiu!
+948 Mas que coisa! Que coisa! Com medo do %...|Ei! %!! Agora você me deixou furiosa de verdade! Vai ver do que eu sou capaz!
+949 Droga! Você me paga!
+950 E não voltem mais!
+951 Obrigado, garoto! Você nos salvou!|Mas quem diria que o garoto era tão forte!
+952 Foi muito legal! E, graças ao %, os materiais voltaram!
+953 Então a oficina está a salvo?
+954 Está a salvo, sim!|Já sei, garoto! Estas peças de Medabot eu mesmo restaurei! A potência e o desempenho estão como novos! Vou dar para você!
+955 Conseguiu a peça de cabeça:/"Elmo Guidão"!
+956 Conseguiu a peça de braço direito:/"Mão Guidão"!
+957 Conseguiu a peça de braço esquerdo:/"Braço Guidão"!
+958 Conseguiu a peça de pernas:/"Perna Guidão"!
+959 Conseguiu o "Miniguidão"!
+960 E leve isto também, de brinde!!
+961 Conseguiu a medalha "Tartaruga"!
+962 Ora! Parece que esta medalha você já tem!
+963 Posso mesmo?! Muito obrigado!
+964 Monte este Medabot e use o item "Miniguidão". Aí você desliza pelo mapa que é uma beleza!
+965 E este é um presente meu para o %.|É um ingresso para a Expo Medabot, que vai ser no Bikkuri Site! Com ele, dá para ir até lá no Fire Kamome!
+966 Conseguiu o "Ingresso da Expo"!
+967 Quando o serviço acabar, nós também vamos ao Bikkuri Site!|Garoto!... Não: %! A gente se vê no Bikkuri Site!
+968 Sim! Muito obrigado por tudo!
+969 Erika! Onde você estava...?
+970 E-eu me perdi!!
+971 Eu já visitei a oficina.
+972 Quêêê?! É mesmo?! Não me diga que a Gangue RubberRobo apareceu!
+973 E você derrotou eles de novo, %?
+974 É... Mais ou menos... No fim, quem lutou comigo foram os Screws.
+975 Aaah, não!|Como eu fui perder um furo desses?!!
+976 Que vergonha para uma jornalista...
+977 Eles vão aparecer de novo, com certeza.
+978 Sério?
+979 Sim, tenho essa sensação.|Ah! O pessoal da oficina me deu dois ingressos para o Bikkuri Site. Se você quiser...
+980 Hã? Está me convidando para um encontro?
+981 N-não é isso! É só para a gente se distrair...
+982 Você quer é ver os Medabots, não é?|Tudo bem, vamos juntos! Você sempre me acompanha em tudo, %! Então, até amanhã, domingo!
+983 Bom, também vou para casa antes que fique tarde.
+984 A loja de materiais de Medabots? Não conheço...
+985 O Fire Kamome vai até o Bikkuri Site!
+986 Se você falar com o pessoal daqui, tem quem já parta para a medaluta! Ninguém segura essa gente!
+987 Aquele prédio é a estação do Fire Kamome, que vai para o Bikkuri Site.|Para embarcar, precisa de ingresso!
+988 A Shiranami chegam cargas de navio do mundo inteiro!|Tem até peças de Medabot!
+989 O porto não é gostoso? O cheiro do mar, o som das ondas...
+990 A loja de materiais?|Moleque, não é bom depender dos outros para tudo!
+991 O Bikkuri Site é um dos maiores parques temáticos que existem!
+992 Vendem materiais de Medabots em algum armazém, sim. Procure com as suas próprias pernas!
+993 O Fire Kamome é um trem-bala do mar! Corre a 400 km/h!
+994 Aqui tem muita gente doida. Tome cuidado!|Deixa eu ver... Tome cuidado comigo primeiro!!
+995 V-você...! Você não é um qualquer!|Tome isto e m-me deixe em paz!
+996 Conseguiu um "Medal Snack"!
+997 Cachorro que perde, some da frente!
+998 Aqui tem muita gente doida. Tome cuidado!
+999 Materiais de Medabots? Ah, vendem na loja da direita.|Ué? Ou da esquerda? Ah, procure você!
+1000 Dizem que vai ter uma Expo Medabot no Bikkuri Site!
+1001 Agora há pouco uns chatos que só dizem "robô, robô" saíram do armazém do oeste!
+1002 Dizem que vários designers famosos de Medabots vão estar no Bikkuri Site!
+1003 A Expo Medabot começa amanhã.
+1004 Aaah! A loja está toda destruída! Que horror...
+1005 Hum...
+1006 O senhor é da loja? O que aconteceu aqui?!
+1007 Hummm... Os materiais...
+1008 O que houve com os materiais?!
+1009 Três pestinhas e uns esquisitos de malha levaram tudo...
+1010 Quêêêêê?!
+1011 Entraram de repente e mandaram entregar toda a mercadoria.|Eu tentei impedir, mas... Ai, ai...
+1012 Essa não! Então a Oficina Natsume...
+1013 ...Entendi. Você é o garoto de quem o mestre falou.|Garoto! Volte já para a oficina do mestre!
+1014 Para a Oficina Natsume?!
+1015 Disseram que, sem os materiais, ele não trabalha e vai ter que obedecer a eles!
+1016 A oficina está em perigo!
+1017 Garoto! Leve isto com você!
+1018 Um Tinpet!! Posso mesmo?!|Muito obrigado!!
+1019 Conseguiu um "Tinpet Feminino"!
+1020 Conseguiu a peça de cabeça:/"Repintar"!
+1021 Conseguiu a peça de braço direito:/"Remendo"!
+1022 Conseguiu a peça de braço esquerdo:/"Reparador"!
+1023 Conseguiu a peça de pernas:/"Cauda Cheia"!
+1024 Conseguiu a medalha "Sereia"!
+1025 Cuide do mestre, garoto!
+1026 Eu estou bem. Cuide do mestre, garoto!
+1027 Obrigado por tudo, garoto!
+1028 Olá, %! Como vão as coisas?|Já sei! Que tal criar esta medalha também?
+1029 Conseguiu a medalha "Kuwagata"!
+1030 Uau!! Posso mesmo?!|Muito obrigado!!
+1031 Cuide bem da medalha "Kuwagata"!
+1032 Olá, %! Como vão as coisas?
+1033 Não tem nadinha aqui, robôôô!
+1034 A sala de aula já fechou.
+1035 Conseguiu a medalha "Kraken"!
+1036 Fim!

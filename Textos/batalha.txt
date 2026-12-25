@@ -1,0 +1,247 @@
+#TEST
+8008c080 :/usos da cabeça reduzidos!
+8008c0a0 :/efeitos removidos!
+8008c0b8 :/preparação mais curta!
+8008c0d4 :/preparação concluída na hora!
+8008c0f0 :/a Medaforça aumentou!
+8008c10c :/ficou em confusão!
+8008c11c :/esqueceu a ação!
+8008c130 :/caiu, mas não fez diferença!
+8008c150 :/
+8008c154 : não dá mais para usar!
+8008c16c :/não pode mais esquivar!
+8008c184 :/não pode mais defender!
+8008c19c Peça recuperada!
+8008c1b0 Efeito especial ativado!/Recupera dano até na preparação!
+8008c1e0 :/a peça foi restaurada!
+8008c1f8 :/voltou à vida!
+8008c20c :/absorveu o tempo de preparação!
+8008c520 : peça destruída!
+8008c534 O golpe atravessou para outra peça!
+8008c674 :/não conseguiu fazer nada!
+8008c68c O alvo já estava/fora de combate!
+8008c6b8 A peça visada/já estava destruída!
+8008c6e0 :/a Medaforça falhou!
+8008c704 :/não fez nada!
+8008c8fc Começar a luta!{>9}Ver os Medabots!
+8008c924 Deixar os comandos/no automático?
+8008c94c Jogador 2, deixar os comandos/no automático?
+8008c984 Jogador 1, deixar os comandos/no automático?
+8008c9bc Sim{>3}Não
+8008ca64 : uso restrito!
+8008ca84 O campo está controlado:/não dá para usar a Medaforça!
+8008cac4 O líder inimigo foi derrotado!
+8008cae0 O líder aliado foi derrotado!
+8008cb00 O líder do Jogador 2/foi derrotado!
+8008cb24 O líder do Jogador 1/foi derrotado!
+8008cb6c Resultado da avaliação.../Vencedor: 
+8008cb88 !!
+8008cc34 Medaforça/
+8008cc44  ativada!
+8008cc74 O Medabot parou de funcionar!
+8008cc8c :/pernas destruídas!
+8008cca8 :/cabeça destruída!
+8008ccc0 :/braço direito destruído!
+8008ccdc :/braço esquerdo destruído!
+8008ccf8 :/peça destruída!
+8008cd10 O golpe atravessou para outra peça!
+8008cd64 :/atributos aumentados!
+8008cd7c :/peça recuperada!
+8008cd94 :/peça restaurada!
+8008cdd0 :/não teve efeito!
+8008ced0 :/as peças viraram do tipo óptico!
+8008cef0 :/as peças viraram do tipo explosivo!
+8008cf10 :/as peças viraram do tipo gravidade!
+8008cf30 :/a defesa aumentou!
+8008cf48 Ataque com o poder/da Medaforça!
+8008cf6c Todos os aliados:/mais fácil esquivar!
+8008cf90 Todos os aliados:/mais fácil acertar!
+8008cfb4 Aliados:/preparação mais rápida!
+8008cfd4 O fim da medaluta/está mais perto!
+8008cff8 :/armou armadilha contra golpes e tiros!
+8008d0f8 Não há peças para restaurar!
+8008d140 O terreno mudou!
+8008d184 Não há peça que possa/ganhar mais usos!
+8008d1a8 :/a cabeça ganhou mais usos!
+8008d35c :/camuflado, ficou mais fácil esquivar!
+8008d384 A camuflagem de todos/os Medabots diminuiu!
+8008d3a8 O campo foi controlado:/a Medaforça não pode mais ser usada!
+8008d3e0 O campo voltou ao normal:/a Medaforça pode ser usada!
+8008d4fc A Medaforça aumentou!/O corpo todo transborda de energia!
+8008d55c :/
+8008d560  se transformou!
+8008d574 :/armou armadilha contra golpes!
+8008d594 :/armou armadilha contra tiros!
+8008d5b4 :/preparou o bloqueio único!
+8008d5d0 :/preparou o ataque combinado!
+8008d67c :/Curar, 
+8008d68c :/Proteger, 
+8008d69c :/Apoiar, 
+8008d6ac :/Mirar, 
+8008d6c8 :/Atirar, 
+8008d6e0 :/Fúria, 
+8008d6fc :/Bater, 
+8008d714 Mudança (Especial)
+8008d724 Mudança (Defesa)
+8008d734 Mudança (Ataque)
+8008d744 Mudança (Sabotagem)
+8008d754 Mudança
+8008d75c Reflexo
+8008d764 Contragolpe
+8008d774 Infiltração
+8008d780 Ataque Combinado
+8008d790 Preparar Combinado
+8008d7a0 Reduzir Medaforça
+8008d7b4 Aumentar Medaforça
+8008d7c8 Sacrifício
+8008d7d8 Destruir
+8008d7e0 Impedir Defesa
+8008d7ec Impedir Esquiva
+8008d7f8 Reduzir Usos
+8008d804 Confusão
+8008d80c Travar Peça
+8008d818 Derrubar
+8008d820 Absorver Carga
+8008d82c Carga Contínua
+8008d838 Carga Instantânea
+8008d844 Carga Auxiliar
+8008d850 Anular Rastreio
+8008d85c Camuflagem
+8008d864 Anular Camuflagem
+8008d870 Rastreio
+8008d878 Tiro Antissubmarino
+8008d884 Golpe Antissubmarino
+8008d890 Tiro Antiaéreo
+8008d89c Golpe Antiaéreo
+8008d8a8 Reviver
+8008d8b0 Restaurar
+8008d8b8 Cura Contínua
+8008d8c8 Recuperar
+8008d8d0 Anular Dano
+8008d8e0 Barreira
+8008d8ec Escudo
+8008d8f4 Anular Gravidade
+8008d900 Anular Explosão
+8008d90c Anular Óptico
+8008d918 Controlar Medaforça
+8008d92c Livrar de Contínuo
+8008d938 Livrar de Prisão
+8008d944 Livrar de Parada
+8008d950 Livrar de Falha
+8008d95c Livrar de Efeitos
+8008d968 Desarmar
+8008d974 Derreter
+8008d97c Fogo
+8008d988 Prender
+8008d994 Onda
+8008d9a0 Congelar
+8008d9ac Trovão
+8008d9b8 Vírus
+8008d9c4 Bug
+8008d9cc Bloqueio Único
+8008d9d8 Armadilha de Tiro
+8008d9e8 Armadilha de Golpe
+8008d9f8 Prensa
+8008da00 Quebra
+8008da0c Napalm
+8008da18 Míssil
+8008da24 Feixe
+8008da2c Laser
+8008da38 Metralha
+8008da44 Rifle
+8008da50 Martelo
+8008da5c Espada
+8008dc44 :/efeitos removidos!
+8008dd2c : falha!/A chance de acerto caiu!
+8008dd4c : parada!/Não consegue se mexer por um tempo!
+8008dd70 : prisão!/A preparação vai demorar mais!
+8008dd94 :/
+8008dd98 : não dá mais para usar!
+8008ddbc :/ficou em confusão!
+8008ddcc :/não consegue mais esquivar!
+8008ddf0 :/não consegue mais defender!
+8008e198 A peça visada/já estava destruída!
+8008e1c0 Cabeça
+8008e1c4 Pernas
+8008e1cc Braço direito
+8008e1d4 Braço esquerdo
+8008e214 :/não conseguiu fazer nada!
+8008e230 !
+8008e25c : golpe certeiro!
+8008e26c : dano recebido!
+8008e284 : peça destruída!
+8008e2b0 Sofreu dano!
+8008e2f0 :/esquivou!
+8008e300 :/
+8008e344 :/a defesa falhou!
+8008e358 :/não havia armadilha para desarmar!
+8008e378 :/desarmar a armadilha:
+8008e38c  falhou!
+8008e398 :/não estava sob nenhum efeito!
+8008e3b4 :/não conseguiu remover os efeitos!
+8008e404 Não há peças/para restaurar!
+8008e420 :/não precisava ser revivido!
+8008e43c :/estava fora de combate!
+8008e454 :/a recuperação falhou!
+8008e468 Falha ao restaurar a peça!
+8008e484 :/a tentativa de reviver falhou!
+8008e498 :/não fez nada!
+8008e4b0 Falha ao normalizar o campo:/a Medaforça não pode ser usada!
+8008e4e4 Falha ao controlar/o campo!
+8008e504 A ativação da peça falhou!
+8008e520 :/ataque Destruir!
+8008e538 :/peça destruída!
+8008e550 :/ataque Sacrifício!
+8008e56c O ataque combinado/não pode ser usado!
+8008e588 O ataque combinado/falhou!
+8008e5a0 :/fez um ataque combinado!
+8008e5b4 :/o rastreio falhou!
+8008e5c8 :/a camuflagem falhou!
+8008e5dc :/falhou ao anular a camuflagem!
+8008e5f8 :/falhou ao anular o rastreio!
+8008e614 :/falhou ao derrubar!
+8008e628 :/falhou ao travar a peça!
+8008e640 :/falhou ao confundir!
+8008e654 Não dá para reduzir/mais os usos!
+8008e67c :/falhou ao reduzir os usos!
+8008e694 :/falhou ao impedir a esquiva!
+8008e6ac :/falhou ao impedir a defesa!
+8008e6c4 Não dá para aumentar/mais a Medaforça!
+8008e6f4 :/falhou ao aumentar a Medaforça!
+8008e714 Não dá para reduzir/mais a Medaforça!
+8008e744 :/falhou ao reduzir a Medaforça!
+8008e764 :/falhou ao preparar o combinado!
+8008e780 :/não consegue refletir o ataque!
+8008e798 :/reflete ataques fortes!
+8008e7b4 :/falhou ao refletir!
+8008e7c8 :/reflete os ataques!
+8008e7e0 :/falhou ao transformar a peça!
+8008c064 :/a Medaforça diminuiu!
+8008c508 O Medabot parou de funcionar!
+8008cb58 Fim da medaluta!!
+8008cc64 :/contra-atacou!
+8008cdc0 :/ficou em confusão!
+8008ce10 Não havia peça para destruir!
+8008ce58 Não há ninguém para atacar!
+8008ceb8 :/poder aumentado!
+8008d094 :/não tem peças para recuperar!
+8008d0dc Não há peças para recuperar!
+8008d16c O nível dos inimigos caiu!
+8008d318 :/o rastreio aumentou!
+8008d348 :/o rastreio de todos diminuiu!
+8008d448 :/desarmou a armadilha!
+8008d478 :/caiu na armadilha!
+8008d4ac :/o ataque foi anulado!
+8008d4d8 A Medaforça não pode/aumentar mais!
+8008d548 :/entrou para proteger!
+8008d5fc :/falhou ao armar a armadilha!
+8008d66c :/Outros, 
+8008dc30 :/o efeito acabou!
+8008dd08 : efeito contínuo!/Sofre dano até na preparação!
+8008e16c O alvo já tinha/parado de funcionar!
+8008e1ec O alvo já tinha/parado de funcionar!
+8008e24c : defendeu o golpe!
+8008e2a8 :/
+8008e2d8 :/anulou o ataque.
+8008e32c :/protege todos os aliados!
+8008e3e8 Não havia peças para recuperar!

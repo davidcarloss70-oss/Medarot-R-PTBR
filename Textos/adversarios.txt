@@ -1,0 +1,66 @@
+00 Criança
+01 Menino
+02 Menina
+03 Repórter
+04 Velho Trovão
+05 Assalariado
+06 Médico
+07 Tia
+08 Vovô
+09 Surfista
+0a Encrenqueiro
+0b Sobretudo
+0c Mestre de obras
+0d Ninja
+0e Ferroviário
+0f Escoteiro
+10 Bandeirante
+11 Kunoichi
+12 Recepcionista
+13 Diretor
+14 Ídolo
+15 Roteirista
+16 Segurança
+17 Medabot vira-lata
+18 Pesquisador
+19 Guia
+1a Observador
+1b Capanga
+1c Funcionário
+1d Medalutador
+1e Spike
+1f Sloan
+20 Samantha
+21 Sacerdote
+22 Red Makkou
+23 Green Pork
+24 Pink Duck
+25 Erika
+26 Koji
+27 Silver Bat
+28 Falso Fantasma
+29 Falsa Lady
+2a Rintaro
+2b Prof. Jick
+2c Falso Henry
+2d Medal God
+2e Medal God Real
+2f Catequina
+30 Medalutadores
+31 Prof. Tamao
+32 Yasukawa
+33 Mutsuki
+34 Mestre Hirota
+35 Cutter
+36 Fusaku
+37 Dr. Medabot
+38 Nae
+39 Vice-capitão
+3a Valentão
+3b Hasuke
+3c Capitão
+3d Lady Fantasma
+3e Salty
+3f Kirara
+40 Fantasma
+41 Henry

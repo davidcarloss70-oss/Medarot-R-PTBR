@@ -1,0 +1,39 @@
+#EXE
+8001006c Morango
+80010074 Limão
+80010078 Tangerina
+80010080 Uva
+80010088 Mirtilo
+80010290 Destrói as peças, menos a cabeça,/e causa dano com a armadura que sobra
+800102b8 Deixa todos em confusão,/aliados e inimigos
+800102d8 O dano de todo ataque passa/a ser igual ao poder dele
+800102fc Destrói os inimigos da mesma linha/Pode receber contragolpe
+80010324 Reduz o nível de todos os inimigos/só durante a luta
+80010348 Usa uma Medaforça ao acaso,/entre todas as que existem
+8001036c Gira a roleta para decidir/o dano do ataque
+80010388 Troca o campo de batalha/por outro terreno
+800103a8 Aumenta em 1 os atributos/de todos os aliados
+800103c4 Destrói a mesma peça em você/e em todos os inimigos
+800103e4 Aumenta os usos que restam/na cabeça dos aliados
+80010404 Deixa todos os aliados/mais rápidos
+8001041c Aumenta a camuflagem/de todos os aliados
+80010434 Reduz a camuflagem dos inimigos/e aumenta o rastreio dos aliados
+80010458 Efeito ruim em todos os inimigos/que estão na água
+80010478 Efeito ruim em todos os inimigos/que estão no ar
+80010498 Restaura as peças/de todos os aliados
+800104b4 Recupera a armadura/de todos os aliados
+800104d0 Aumenta a sua defesa/e reduz o dano recebido
+800104f4 Deixa em confusão/todos os inimigos
+80010510 Causa dano no inimigo/e recupera o seu
+80010534 Causa dano em todos os inimigos,/até na preparação
+80010554 Aumenta o tempo de preparação/de todos os inimigos
+80010570 Faz todos os inimigos/pararem
+8001058c Reduz a chance de sucesso/de todos os inimigos
+800105ac Arma uma armadilha que funciona/contra "golpes" e "tiros"
+800105d4 Peças viram do tipo "gravidade":/muito mais sucesso
+800105f8 Peças viram do tipo "explosivo":/atravessam e acertam mais
+80010618 Peças viram do tipo "óptico":/muito mais dano
+80010638 O ataque fica mais forte/a cada uso
+80010658 Ataca somando o poder/de todas as peças de tiro
+80010678 Ataca a mesma peça/de todos os inimigos
+80010694 Ataca todas as peças/de um inimigo

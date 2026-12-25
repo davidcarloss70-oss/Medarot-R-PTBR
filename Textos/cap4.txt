@@ -1,0 +1,467 @@
+1515 Ah, é mesmo! Hoje, depois da escola, tenho que ir à Medal TV.
+1516 Bom dia, %. Hoje você vai à Medal TV, não vai?
+1517 Vou, sim.
+1518 Parece que terminaram a obra no caminho para a TV.
+1519 %, quando souber mais sobre a novela, me conte!
+1520 Tá, pode deixar!|Bom, já vou!!
+1521 Será que a mamãe entra no concurso da novela...?
+1522 Já voltou?|Está com fome, não está?/ Sim! Morrendo de fome!/ Vou brincar mais um pouco!*
+1523 %! Foi à TV?
+1524 Fui! Amanhã vai ter um concurso para escolher a heroína!
+1525 Ah, é? Então a heroína vai ser a Erika, com certeza!|Você também prefere assim, não é, %?
+1526 Hã?! E por que seria ela?!
+1527 Ora, %, ficou com vergonha!
+1528 Uahahaha...!
+1529 Bom dia, Salty!
+1530 Ah, é mesmo! Hoje é o dia do concurso! Será que a Erika vai participar...?
+1531 Será que a Erika está bem?
+1532 A mamãe diz que vai entrar no concurso. Que problema...
+1533 Quem será que fez isso?
+1534 %! Aconteceu uma coisa horrível!|Rabiscaram o rosto de todas as meninas da cidade!|Quem será que faria uma coisa dessas?
+1535 Quê?! É sério?
+1536 Rabiscar o rosto das meninas! Que maldade!
+1537 Logo hoje, no dia do concurso da novela! Assim ninguém vai poder participar...
+1538 Amanhã vai vir um monte de menina bonita de todo canto para o concurso!
+1539 De noite tinha uns esquisitos rondando por aqui! É verdade! É verdade!!
+1540 A Medal TV? É só ir para o oeste.
+1541 Amanhã tem concurso na Medal TV para escolher a heroína da novela!
+1542 Logo hoje, no dia do concurso para escolher a heroína da novela...
+1543 A minha irmã devia desistir, mas está toda animada para entrar no concurso!
+1544 De manhã eu vi o rosto da minha irmã e caí na risada!
+1545 Vai ter um concurso para escolher quem faz a Kirara, a heroína da novela!
+1546 Buááá! Rabiscaram o meu rosto!
+1547 Para o concurso de amanhã, hoje eu vou à esteticista, depois ao cabeleireiro, depois...
+1548 Rabiscaram o meu rosto enquanto eu dormia! Que raiva!
+1549 Quem ganhar o concurso é a mais bonita de todas, não é?|Para falar a verdade, eu me garanto!
+1550 Por mais bonita que seja, ninguém vira heroína com o rosto rabiscado!
+1551 Eu também estou ansioso por essa novela, senhor!
+1552 O Corpo Select está usando todas as forças para achar o rabiscador, senhor!!
+1553 Oi, %! Desculpe, a Erika sempre dá trabalho para você.
+1554 Que nada! Com licença, então.
+1555 Oi, %! As meninas da cidade estão em apuros,|mas, por sorte, parece que a Erika escapou.|Ela está na escola!
+1556 Ué? Hoje a moça que trabalha aqui não veio. Puxa...
+1557 A moça que trabalha aqui é bonita, não é?
+1558 Ficou mesmo muito prático ter uma loja aqui perto!
+1559 É prático ter uma loja aqui, mas ela é meio suspeita, não acha?
+1560 Hihihihi! Está todo mundo em apuros! Com o rosto rabiscado daquele jeito, ninguém vai ao concurso! Hihihihihihi... hi...
+1561 Aah! D-desde quando você está aí?!
+1562 Hã? Faz um tempinho...
+1563 Por acaso... V-você ouviu alguma coisa...?
+1564 Que o concurso...
+1565 Aaaaaaah! Pare! Pare!|Aquilo era brincadeira! Só uma piadinha!|Quem será que fez esses rabiscos, não é?|Rabiscar o rosto das meninas... Não tem perdão!|...Ah! Olha só que horas são! Tenho que ir! T-tchau, garoto!
+1566 O que deu naquela moça?
+1567 Ei, %! Você vai à Medal TV agora, não vai?
+1568 Vou! Parece que vão me explicar tudo sobre a novela!
+1569 Que inveja! Você vai aparecer na novela!
+1570 Eu ainda não acredito...
+1571 Mas será que você dá conta do papel principal? Fico meio preocupada...
+1572 D-dou, sim!
+1573 Será...?|Eu também queria ir, mas não posso largar o trabalho no clube do jornal. Então, tome cuidado, viu?
+1574 As meninas só pensam no concurso!
+1575 Será que não foi coisa do Fantasma Renegado?
+1576 Dizem que quem ganhar o concurso leva até um prêmio em dinheiro!
+1577 Será que a menina de quem eu gosto também foi rabiscada? Que preocupação...
+1578 É você que vai fazer o Henry na novela, não é?|Que inveja... Troca comigo!
+1579 Toda vez que vejo o rosto das meninas eu rio! Assim não dá para estudar!
+1580 Que tipo de menina você quer ao seu lado na novela?
+1581 As meninas não estão mais com cabeça para concurso.
+1582 %, você no papel do Henry? É tão forte assim nas medalutas?
+1583 Será que não vão cancelar a aula de hoje?
+1584 Amanhã tem o concurso para escolher a heroína da novela!
+1585 Aaai! Não olhe!
+1586 Bom, a Erika é que não vai ser heroína de novela.
+1587 Com o rosto assim, não posso ir ao concurso... Snif, snif...
+1588 O concurso da heroína? Ai, %! Eu sou tão bonita assim?
+1589 E se este rabisco não sair nunca mais?
+1590 Finalmente chegou a hora de mostrar ao mundo a minha beleza!|Quem vai ganhar o concurso sou eu!
+1591 Eu devia ter faltado à escola hoje.
+1592 Que inveja... Eu também queria ser heroína de novela! Será que eu entro no concurso?
+1593 %! Dê um jeito neste rabisco!!
+1594 Você, no papel principal? Mentira!
+1595 Acho que nunca aconteceu uma coisa dessas nesta escola!
+1596 Li o jornal da escola! %, você é demais!
+1597 Para falar a verdade, tinha uma menina metida que eu também queria rabiscar...
+1598 Quero que chegue o torneio de Medabots, mas primeiro vem a heroína da novela!
+1599 Eu queria ganhar o concurso e ser a heroína da novela, mas com este rosto já era...
+1600 Será que eu entro no concurso da heroína?
+1601 Rabiscaram o meu rosto!!
+1602 Quem será que vai ser a heroína da novela?
+1603 Eu também queria fazer uma novela com aquela menina...
+1604 Quem fez isso só pode ter sido os Screws!
+1605 Não tem concurso para meninos?!! Com a minha beleza, eu ganhava na certa!!
+1606 Rabiscar o rosto de uma mulher! Não perdoo!!
+1607 E se eu me vestir de menina e entrar no concurso?
+1608 Dizem que rabiscaram todas as meninas! Que bom que eu sou menino. Ufa!
+1609 A heroína?
+1610 Rabiscos!
+1611 Eu sou o famoso aluno assustador do sexto ano!
+1612 Quem ganhar o concurso da heroína leva até um prêmio em dinheiro!|Mas agora eu nem posso participar...
+1613 O medalutador % vira astro de novela?!...|E a heroína vai ser a vencedora do concurso!!...
+1614 A minha irmã também vai entrar no concurso!
+1615 Rabiscaram o rosto da minha irmã também!
+1616 Hã? Você vai aparecer na novela? Demais!
+1617 Já pensou se dois alunos desta escola aparecem na novela?!
+1618 Dizem que os rabiscos não saem de jeito nenhum!
+1619 Todas as meninas à minha volta são rivais!
+1620 Este rabisco não sai!
+1621 Hoje tenho que voltar cedo e comprar a roupa para o concurso de amanhã!
+1622 Agora só me resta disfarçar com muita maquiagem!
+1623 Vou entrevistar as meninas que vão entrar no concurso da heroína!
+1624 Rabiscar as meninas... Pfff! Tem cada figura neste mundo!
+1625 Quero acompanhar a vencedora do concurso até ela virar heroína da novela. Mas quem será que vai ganhar...?
+1626 Eu também fui rabiscada! Mas virar notícia do meu próprio jornal... Que sorte!
+1627 Soube que você vai aparecer numa novela! É uma daquelas de escola, cheias de emoção?
+1628 Fazer isso com as minhas aluninhas queridas!!
+1629 %, você já é um artista mirim!
+1630 Assim não dá para dar aula...
+1631 %! Papel principal na novela, que incrível! Boa sorte!
+1632 O professor Jick talvez saiba como apagar os rabiscos.
+1633 Uau!... K-Koji!
+1634 O que o Koji está fazendo aqui...?
+1635 Olá, %!
+1636 Bom dia, professor! Ué, Karin?!
+1637 %, alguém rabiscou o rosto da Karin! Então eu a trouxe para o professor Jick apagar os rabiscos...
+1638 Entendi... É por isso que o Koji está aqui.
+1639 De manhã me olhei no espelho e o meu rosto estava rabiscado...|Eu lavei, mas não sai...
+1640 Foi feito com uma tinta especial. Com sabão comum não vai sair.
+1641 Assim não vou poder ir ao concurso da novela hoje... Snif...
+1642 Karin, você ia entrar no concurso?
+1643 Isso não tem perdão! Rabiscaram todas as meninas da cidade!
+1644 Todas...? E você, Erika?
+1645 Hã? Eu?... Eu acho que... t-tive sorte...?
+1646 %, acho que há um motivo oculto por trás deste caso.
+1647 Um motivo oculto...?
+1648 Se alguém fez isso para que nenhuma outra menina fosse ao concurso, o culpado vai estar lá, com certeza!|E deve saber como apagar esta tinta!
+1649 %! Vá ao concurso e pegue o culpado!!
+1650 Tá, pode deixar!
+1651 %, soube que você vai aparecer numa novela!|Você deve estar nervoso, mas, se der o seu melhor, vai dar tudo certo!
+1652 %, talvez isto também seja coisa da Gangue RubberRobo.
+1653 Eu vou ficar com a Karin.
+1654 Se o papai e a mamãe virem estes rabiscos, vai ser um horror...
+1655 Opa, %! Você vai aparecer na novela! Vamos fazer uma edição especial. Conto com você para a entrevista!
+1656 O furo de hoje está decidido!! Rabiscos misteriosos no rosto das mulheres!! Obra de extraterrestres?! É este o nosso furo!!
+1657 A escola inteira só fala de você, %!|Eu tenho trabalho a fazer, então vá à Medal TV sem mim, tá?
+1658 Você vai aparecer na novela, é?|Pois eu não tenho nem um pingo de inveja!!
+1659 Não sei quem foi, mas teve a coragem de rabiscar o meu rosto!
+1660 Quando o Medabot da chefa for consertado, vamos ter revanche!!
+1661 Quando o rabisco da chefa sair, vamos ter revanche!!|Mas a cara da chefa... Pffff...!
+1662 Da próxima vez a chefa ganha...
+1663 ...A cara da chefa... Pff!
+1664 Dizem que os Screws também aparecem no terraço!
+1665 Que silêncio neste ginásio...
+1666 Indo para o sul daqui, você chega a Daikichi.
+1667 Estou na dúvida: que roupa eu ponho no concurso?
+1668 Com este rosto, de que adianta uma roupa bonita?!
+1669 Medabot é legal, mas... Mulher gosta mesmo é de novela! De heroína!
+1670 Tudo bem... Já desisti de ser heroína. Com o rosto rabiscado...
+1671 Dizem que quem ganhar o concurso leva um prêmio em dinheiro... Ai, o que será que eu compro?
+1672 Quem sabe não escolhem uma heroína de rosto rabiscado...?...Impossível...
+1673 Será que eu também entro no concurso?
+1674 Também me rabiscaram...
+1675 Será que esta loja não vende maquiagem?
+1676 Será que esta loja não vende um produto para tirar rabiscos?
+1677 Da próxima vez vou trazer a namorada!
+1678 Por aqui tem uns medalutadores encrenqueiros! Ninguém segura essa gente!
+1679 Eu também vou entrar no concurso! Hã? É para heroína?
+1680 Como vai? Tudo bem? OK! OK! Comigo vai tudo maaal... Ai...
+1681 De madrugada vi uma mulher maluca correndo por aí e rindo! Me deu um medo!
+1682 "Eroína" de novela? Que diacho é isso?
+1683 Você tem o passe! Pode entrar!
+1684 O destino é o Bikkuri Site, um centro de eventos de todo tipo!
+1685 É a primeira vez que vejo o Fire Kamome! Que lindo!
+1686 A Expo Medabot vai só até hoje.
+1687 Olá, senhor %! Você viu os meus Medabots?
+1688 Está se divertindo?
+1689 Está gostando?
+1690 Os prêmios já acabaram!
+1691 O Jet Bus vai partir!
+1692 Muita gente famosa vem à Medal TV!
+1693 Soube que rabiscaram o rosto de todas as meninas da cidade.
+1694 Dizem que quem ganhar o concurso leva um prêmio em dinheiro!
+1695 Será que não vão cancelar o concurso de hoje?
+1696 No verão dá para tomar banho de mar aqui!
+1697 Dizem que só rabiscaram as meninas bonitas.
+1698 Eles gravam muitas novelas aqui!
+1699 Quem será que rabiscou as meninas?
+1700 Hã? O que eu estou fazendo aqui?|Vim tirar fotos exclusivas das estrelas!
+1701 Dizem que rabiscaram até o rosto das estrelas!
+1702 Daqui para a frente é a Montanha Divertida. Ainda não abriu para visitas, então não dá para entrar.
+1703 Dizem que a Medal TV tem esse nome porque o prédio parece uma medalha.
+1704 Rabiscaram o rosto da minha filha também! Não perdoo!
+1705 Eu quero ser a heroína da novela! Como será que se faz?
+1706 Agora há pouco encontrei o Okataka, o humorista, na rua!
+1707 Agora há pouco um humorista riu de mim na rua! Buá!
+1708 Mais à frente fica o centro de pesquisas. Mas, não sei por quê, não dá para passar.
+1709 Aqui é a Medal TV.
+1710 Obrigado por esperar! O Jet Bus vai partir!
+1711 Este barco vai para o Bikkuri Site.
+1712 Você tem o passe? Pode embarcar!
+1713 Eu gosto de ir ao Bikkuri Site de barco!
+1714 É legal andar de barco! Dá para ver paisagens que não se veem da terra!
+1715 Barco é bom, tem cheirinho de mar!
+1716 Bem-vindo à Medal TV! Em que posso ajudar?
+1717 Bem-vindo à Medal TV! O concurso está sendo realizado no quarto andar.
+1718 Ai! Que correria! Que correria!
+1719 Ai! Que correria! Que correria!
+1720 A próxima reunião é no terceiro andar, a outra é no quarto andar...
+1721 A próxima gravação é nos Estados Unidos! A outra é na Itália!
+1722 Que artista será que eu chamo desta vez?
+1723 Que programa será que eu faço desta vez?
+1724 O que será que eu ponho no especial? Culinária...? Não, viagem?
+1725 Estamos na maior correria por causa do concurso!
+1726 O Kanamen? Ah, está no segundo andar.
+1727 O Kanamen? É jurado no quarto andar!
+1728 Esta roupa não combina com a Erika.
+1729 Isso! Esta roupa combina com a Erika!
+1730 Conseguiu a "Roupa Estilosa"!
+1731 Aqui ficam as salas de reunião e os camarins dos artistas.
+1732 Hoje deixamos as salas livres para o concurso... mas ninguém aparece...
+1733 O Kanamen está na sala do fundo.
+1734 O Kanamen está na maior correria por causa do concurso!
+1735 Ué? Em que estúdio é agora? Para lá? Para cá?
+1736 Hehehe... Ainda não achei o caminho... Snif...
+1737 Opa! Olha só! Você veio, meu! Que alegria!
+1738 Sim! Eu prometi!
+1739 É sobre a novela, não é? Eu sei, meu! De verdade!|Mas você já sabe? O concurso é para escolher a heroína, que vai contracenar com você!|Já espalhei anúncios por toda a cidade!|Agora é só esperar o concurso de amanhã!|Que menina bonita será que vai vir? Mal posso esperar, de verdade!
+1740 Ai, que nervoso!
+1741 É? Está nervoso? Uahahaha!
+1742 Haha... Haha...
+1743 Bom, por hoje é só isso, mas... É a primeira vez que você vem a uma TV, não é? Dê uma volta com calma, de verdade!
+1744 Opa, não é o %? O que foi, meu?
+1745 Kanamen! O senhor queria falar comigo?
+1746 Eu...? Eu não chamei você, %!
+1747 Hã? Mas agora há pouco um funcionário disse...
+1748 Ei! O que é isso?!! Está me machucando! Me solta!!
+1749 O quê?! O que aconteceu?!
+1750 Essa voz... É a Erika!!
+1751 Dê uma volta com calma, de verdade!
+1752 Espere mais um pouco! Eu vou decidir direitinho...
+1753 O quê?! O que aconteceu?! De verdade?!
+1754 Ei! Me solta!
+1755 Que barulheira, robô! Fique quietinha, robô!
+1756 Se você entrar no concurso, a gente se dá mal, robô!
+1757 É pela nossa gratificação!!
+1758 Então fique quietinha, robô!
+1759 É só um rabisquinho no rosto, robô!
+1760 Já disse para parar! Eeeei!
+1761 Aqui ficam vários estúdios.
+1762 As roupas para o concurso estão numa sala do primeiro andar.
+1763 Este é o estúdio principal!
+1764 Então, a próxima, por favor!
+1765 Número 26, Tone Yoshizaki! Vim no lugar da minha netinha!
+1766 ...Obrigado, vovó... De verdade...
+1767 ...A próxima, por favor!
+1768 Númelo vinte e chete! Hinano Kyogoku! Muito plazeeer!
+1769 ...Quantos anos você tem?
+1770 Um aninho!!
+1771 Volte daqui a uns dez anos...
+1772 O que é isso?! Uma atrás da outra: velhinha, bebê, velhinha! Por que não aparece nenhuma menina da idade certa?! O que está havendo, de verdade?! Assim eu fico bravo! Próxima! A próxima!
+1773 Número 28, Ume Matsumoto!
+1774 ...Ai! De novo?!
+1775 Nossa, que horror!
+1776 Koji?! Você estava aqui?
+1777 Que concurso horrível! Não aparece nenhuma menina! Bom, rabiscaram todas as meninas da cidade...
+1778 A Karin também...
+1779 Ah, que raiva! %! Eu vou pegar o culpado!! Até mais!
+1780 Ora, se não é o %! Estou meio ocupado agora! Se quiser alguma coisa, pode ser depois? Próxima! A próxima!
+1781 Obrigada! Que roupa linda!! Com ela eu vou ao concurso! Fica olhando, %!
+1782 E-Erika!
+1783 %! Que tal? Como está o concurso?
+1784 Só tem velhinha e bebê...|E a Karin?
+1785 Está bem.|Durante o dia o pai e a mãe dela não estão em casa, então ela voltou para lá.
+1786 ...Ei, eu tive uma ideia genial...|Eu vou entrar no concurso!!
+1787 V-você, Erika?
+1788 Não é bem para ficar no lugar da Karin, mas...|Eu vou revelar o plano do culpado num superfuro!!
+1789 Mas e se você ganhar...?
+1790 Ué?! Aí a gente vê!
+1791 Mas para entrar no concurso você não precisa de uma roupa bonita?
+1792 Vá procurar!
+1793 Por favor! Ache uma roupa para mim!!
+1794 Puxa! Fazer o quê...
+1795 Isto é uma TV! Tem que haver uma roupa em algum lugar!!
+1796 Esta é a última, Kanamen.
+1797 ...Por favor, de verdade...
+1798 Uau! Que beleza de menina! O que está havendo, assim de repente?! Ei! Como você se chama?
+1799 Glup?! É... É... S-Sakura... T-Torimi!
+1800 Ótimo!!|Não sendo velhinha nem bebê, qualquer uma serve! De verdade!! Está decidido, vai ser ela...
+1801 Opa! Olha só! Quantos anos você tem?!
+1802 Dez anooos!!
+1803 De verdade? É a idade certinha para o papel da Kirara! Hum... Qual das duas será que eu escolho? Qual das duas?! Que dúvida, meu! Podem esperar um pouco? Vou pensar no assunto. Esperem no camarim!
+1804 Até o fim do concurso, só entram as participantes.
+1805 Vou paquerar a moça do palco... Hihihi...
+1806 Este concurso é bem divertido! Enquanto espero, será que dou uma volta pela TV?
+1807 Ei, ei! O que é aquilo?! Quem é aquela menina?!
+1808 Uma menina bonitinha, robô!
+1809 Bonitinha nada!|Vocês não rabiscaram o rosto de todas as meninas da cidade ontem à noite?
+1810 É claro que sim, robô! A gente rabiscou com todo o capricho, robô!
+1811 Então por que aquela coisinha esquisita veio ao concurso?!
+1812 Ela era menina, robô? Na hora de rabiscar, a gente jurava que era menino, robô!
+1813 "Ela era menina, robô?"...! Vocês não entenderam?! Se eu não ganhar o concurso, o prêmio não vem!|E, sem ele, a gratificação de vocês também já era!
+1814 I-isso é ruim, robô! Vão lançar um jogo que eu quero, robô!
+1815 Então tratem de dar um jeito nisso!
+1816 Robô!! A gratificação, robô!!
+1817 Esperem aí!
+1818 Robô? O que foi, senhora Pink Duck?
+1819 Entre aquela menina e eu, quem é mais bonita?
+1820 Robô!
+1821 Quem... é... mais... bo-ni-ta...?
+1822 I-isso é...
+1823 Quem?
+1824 É c-claro que é a senhora, dona Pink Duck, robô!
+1825 Hum! É claro! Aquela pirralha não chega aos meus pés!
+1826 Me senti o espelho da Branca de Neve, robô... Tudo pela gratificação, robô...
+1827 O que estão esperando?! Vão logo!!
+1828 Robô, robôôô!
+1829 %, pode ir! Eu também vou dar uma volta pela TV!
+1830 %! O senhor Kanamen está chamando!
+1831 Venha já para a sala de reunião do segundo andar... robô!
+1832 Daqui para a frente o público não pode entrar.
+1833 O concurso é por aqui.
+1834 Aqui é o camarim!
+1835 Eu queria uma menina da idade certa...
+1836 Que estranho, só tem velhinhas e bebês...
+1837 Agora há pouco vi uma fantasia estranha no terceiro andar... A gente tinha uma roupa daquelas?
+1838 Paaare!
+1839 Isso a gente não pode parar, robô!
+1840 A Gangue RubberRobo também tem contas a pagar, robô!
+1841 E o que é que eu tenho com isso?!
+1842 Hã?! Quem é, robô?! O %!
+1843 %!
+1844 Ah! Ele é... quem derrotou o senhor Red Makkou e o senhor Green Pork... É isso, robô! É o tal menino %, robô! Droga! Veio nos atrapalhar, robô! Veio tirar a nossa gratificação, robô! Não vamos deixar, robô! Vamos medalutar, robô!
+1845 P-perdemos, robô! Q-que raiva, robô! A n-nossa gratificação, robô!
+1846 Oh, hohohohoho! Parem já!! Como se atreve a fazer isso com os meus queridos capangas?!
+1847 Senhora Pink Duck! A gente se esforçou, robô!
+1848 Eu sei! Mas vocês vão ficar sem gratificação! Está decidido!
+1849 Aaah!! Ploft...
+1850 Se quiser salvar aquela baixinha ali, lute comigo!
+1851 ...Baixinha?
+1852 Maaas não precisa se machucar por causa daquela cara de bolacha!
+1853 ...Cara de bolacha?
+1854 Se for agora, eu deixo passar! Que tal? Vá para casa, vá!
+1855 Grrrraaaah!! Eu fico quieta e você fala o que quer?! Agora chega!
+1856 Erika! O seu rosto...
+1857 %! Acaba logo com essa tiazona! É uma ordem!
+1858 U-uma ordem...?
+1859 ...Tiazona...
+1860 ...Tiazona...
+1861 Tiazona, tiazona, tiazona, tiazona, TIAZONA!!
+1862 Sua pirralha! Eu só tenho 19 anos!!
+1863 Você é uma tiazona, sim! Humpf!
+1864 Grrraaah! Agora eu me irritei! Vou encher você de rabiscos até chorar!
+1865 Pode vir, se for capaz! Vamos, %! Acaba com ela!
+1866 ...T-tááá!
+1867 Aaai! Os meus Medabots!
+1868 Rá! Viu só como eu sou forte?!
+1869 ...Quem derrotou ela fui eu...
+1870 Grrr! Baixinha! Um dia eu ainda te faço chorar!
+1871 Vai sonhando, tiazona! Blé!
+1872 Bom... %! Obrigada!
+1873 De nada, mas... O seu rosto...
+1874 O meu rosto... Está tão ruim assim?
+1875 É... Está bem ruim...
+1876 Um espelho, um espelho!
+1877 Aaaaaaah!
+1878 E agora...? Assim eu não posso voltar para casa! Snif...
+1879 Ah! Esqueci de perguntar a eles como se apaga!
+1880 Pronto! Está decidido!
+1881 Uau! O que foi?!
+1882 O papel da Kirara é dela! Está decidido!
+1883 Está com vergonha de quê, meu?! Mostre o rosto!
+1884 Não! É que... Aconteceu uma coisa!
+1885 Que conversa é essa?! Você não tem mais idade para fazer birra!|Para o papel da Kirara, melhor do que uma beldade é uma menina cheia de energia! Vamos! Vire para cá...
+1886 Uaaaaaaah! O que é isso, de verdade?!
+1887 Então... É que...
+1888 O que está havendo?! Ah, o concurso virou uma bagunça...|...Ai, não tem jeito. A novela está cancelada! %, me desculpe!|O concurso fracassou, então não tem mais papel do Henry...
+1889 Quêêê?!
+1890 Desculpe!|Hummm...|Já sei! Fique com isto e me perdoe!
+1891 Conseguiu a "Chave Kanamen"!
+1892 É a chave do armário do depósito, no primeiro andar.|Era uma coisa que eu guardava com carinho, mas agora não tem jeito!! Fique com ela, %!
+1893 Posso mesmo? Muito obrigado!
+1894 Então até mais, %!
+1895 E eu que quase virei heroína!!
+1896 Que bom que a heroína não vai ser a Erika... Ufa!
+1897 O que foi que você disse?!!
+1898 Uau!! Desculpa! Desculpaaa!!
+1899 Opa! Já voltou, Pink Duck?! E aí, como foi o concurso?
+1900 É claro que você ganhou e trouxe o prêmio, oinc! Agora a gratificação sai e eu termino o meu novo design, oinc!
+1901 E eu vou comprar as peças novas!
+1902 É... Para falar a verdade... É difícil de dizer, mas...
+1903 Hã? O que foi?
+1904 O concurso não deu certo...
+1905 O quêêê?!
+1906 Como assim, oinc?!
+1907 No concurso, aquele menino me atrapalhou...
+1908 O %?!
+1909 Oinc! Ele de novo!
+1910 E a gratificação de vocês...|...não existe!
+1911 Aaah! Que crueldade!
+1912 Que maldade, oinc!
+1913 Maldito... Maldito %!|Não foi uma, nem duas: já são três vezes que ele nos atrapalha!|Agora não perdoo! Não vou perdoar nuncaaa!
+1914 Eu também não, oinc! Não perdoo, oinc!
+1915 Que barulheira é essa?! O que foi?!
+1916 S-senhor Medal God!
+1917 Oh! Já voltou, Pink Duck?|E então, como foi?
+1918 M-mil desculpas! Aquele menino, o %, me atrapalhou de novo...
+1919 IDIOTA!
+1920 Até quando vão apanhar de uma criança?!
+1921 M-mil desculpas!
+1922 Pink Duck!|O seu castigo é limpar os banheiros da base por uma semana!
+1923 Aaah!
+1924 Senhor Medal God! Dê-me mais uma chance!
+1925 Não! Desta vez eu acabo com ele, oinc!
+1926 Calados, seus tolos!
+1927 Ouçam bem! Vocês falharam! Na Gangue RubberRobo não há segunda chance! Silver Bat! O Silver Bat está aí?!
+1928 ...Uaaah... Alguém chamou o Silver Bat, yes?
+1929 Acorde logo, seu idiota!
+1930 A-aaah! S-senhor Medal God!!|Silver Bat às suas ordens, yes!
+1931 Hum. Silver Bat, preciso da sua força.|O inimigo da Gangue RubberRobo é um menino chamado %.|Quero que acabe com ele, que faça picadinho, purê, farofa! E então? Você consegue?
+1932 Este Silver Bat já tem um plano, yes!
+1933 Oh! Assim é que se fala!
+1934 Deixe tudo com o Silver Bat, yes!... Hehehe...
+1935 Hum! Pela nossa ambição, conto com você...
+1936 Às ordens, yes...
+1937 ...Bem...|Red Makkou, Green Pork, Pink Duck... O Silver Bat tem uma pergunta para vocês, yes. É sobre as medalhas, yes...
+1938 G-glup! Q-que história é essa de medalhas?!
+1939 N-nós não fizemos nada, oinc!
+1940 I-isso mesmo! Ninguém pegou as suas medalhas!
+1941 Ei! Sua boba!
+1942 Então foram vocês mesmo, yes!!|Vocês pegaram a coleção de medalhas do caixão, yes!|Todo mundo sabe que, com poucas medalhas, o Silver Bat fica de mau humor, yes!
+1943 N-não precisa ficar tão bravo...
+1944 I-isso, oinc! Você tem tantas medalhas...
+1945 Que mal faz usar umas poucas num plano...? Não é?
+1946 É claro que faz, yes!|Sem muitas medalhas, o Silver Bat não dorme, yes! Aquelas medalhas são um tesouro, yes! Que mal faz usar num plano...? Faz, YES!!
+1947 C-calma! A c-culpa foi nossa!
+1948 Desculpa, oinc!
+1949 N-não faço mais isso!
+1950 Puf, puf, puf... Está bem. Só desta vez eu perdoo, yes.|Afinal, já pensei num jeito de ter mais medalhas, yes...
+1951 ...Humpf! Que metido... Maníaco por medalhas...
+1952 Disse alguma coisa, yes?
+1953 Não, não, não, não, não, não! Não disse nada!
+1954 Hehehehehe...... Medalhas, yes... Deem as medalhas para o Silver Bat, yes! As medalhas chamam por mim, yes!!
+1955 ...U-ufa...
+1956 Os prêmios dos três pavilhões já acabaram.
+1957 Que tipo de ataque será que aquela peça faz?
+1958 Que potência a desta cabeça!
+1959 Adoro pescar!
+1960 Não atrapalhe o meu encontro!
+1961 Não atrapalhe o nosso encontro!
+1962 Hoje estou de folga! Que inveja, não é?
+1963 Está trancado...
+1964 Ah! Num lugar destes!!
+1965 Conseguiu a medalha "Urso"!
+1966 Conseguiu a medalha "Água-viva"!
+1967 Você abriu o baú!
+1968 Conseguiu a medalha "Rato"!
+1969 Ora! Parece que esta medalha eu já tenho!
+1970 Conseguiu a medalha "Pinguim"!
+1971 Não pode subir no palco!
+1972 Quer usar o elevador?/ Usar!/ Não usar!*
+1973 A que andar quer ir?| Segundo andar/ Terceiro andar/ Quarto andar=
+1974 Segundo andar.
+1975 Terceiro andar.
+1976 Quarto andar.
+1977 A que andar quer ir?| Primeiro andar/ Terceiro andar/ Quarto andar=
+1978 Primeiro andar.
+1979 A que andar quer ir?| Primeiro andar/ Segundo andar/ Quarto andar=
+1980 A que andar quer ir?| Primeiro andar/ Segundo andar/ Terceiro andar=
+1981 Já disse que não tem nada aqui, robô!

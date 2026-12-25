@@ -1,0 +1,640 @@
+#FMAP
+8008b8f0 Banheiro
+8008b8fc Vestiário
+8008b908 Sala do Chefe
+8008b914 Sala de Operações
+8008b924 Base RoboRobo 8
+8008b938 Base RoboRobo 7
+8008b94c Base RoboRobo 6
+8008b960 Base RoboRobo 5
+8008b974 Base RoboRobo 4
+8008b988 Base RoboRobo 3
+8008b99c Base RoboRobo 2
+8008b9b0 Base RoboRobo 1
+8008b9c4 Túnel RoboRobo
+8008b9d8 Conveniência
+8008b9e4 Arena
+8008b9f4 Nimousaku
+8008ba08 Subterrâneo 4
+8008ba18 Subterrâneo 3
+8008ba28 Subterrâneo 2
+8008ba38 Subterrâneo 1
+8008ba48 Fábrica de Doces
+8008ba5c Sótão
+8008ba68 Sala de Exposição
+8008ba74 Observatório 1F
+8008ba88 Observatório
+8008ba98 Biblioteca
+8008baa4 Museu
+8008bab4 Laboratório 3F
+8008bac0 Laboratório 2F
+8008bacc Laboratório 1F
+8008bad8 Anki
+8008bae8 Ruínas 7
+8008baf4 Ruínas 6
+8008bb00 Ruínas 5
+8008bb0c Ruínas 4
+8008bb18 Ruínas 3
+8008bb24 Ruínas 2
+8008bb30 Ruínas 1
+8008bb3c Loja de Lembranças
+8008bb48 Ruínas da Medalha
+8008bb58 Trilha da Montanha
+8008bb64 Medal Stadium
+8008bb78 Estádio 1F
+8008bb88 Estádio 2F
+8008bb98 Parque Central
+8008bba8 Montanha Divertida
+8008bbb8 Fundos do Pavilhão
+8008bbc8 Pavilhão
+8008bbd4 Estúdio
+8008bbe0 Camarim
+8008bbec Figurino
+8008bbfc Elevador
+8008bc0c Medal TV 4F
+8008bc1c Medal TV 3F
+8008bc2c Medal TV 2F
+8008bc3c Medal TV 1F
+8008bc4c Medal TV
+8008bc58 Cais
+8008bc64 Atrás do Camarim
+8008bc70 Pavilhão Oeste
+8008bc7c Pavilhão Sul
+8008bc88 Pavilhão Leste
+8008bc94 Bikkuri Site
+8008bca4 Fire Kamome
+8008bcb8 Estação F. Kamome
+8008bcc8 Shiranami
+8008bcd8 Depósito
+8008bce0 Oficina Natsume
+8008bcf4 Kodawari
+8008bd04 Kameya
+8008bd0c Templo da Medalha
+8008bd1c Daikichi
+8008bd2c Medalutadores
+8008bd3c Parque Medaro
+8008bd4c Medarópolis
+8008bd5c Ginásio
+8008bd6c Loja Bologna
+8008bd80 Terreno Baldio
+8008bd88 Base Select
+8008bd9c Sala dos Professores
+8008bdac Sala de Ciências
+8008bdb8 Sala de Aula
+8008bdc4 Escola 4F
+8008bdd4 Escola 3F
+8008bde4 Escola 2F
+8008bdf4 Escola 1F
+8008be04 Conveniência
+8008be10 Clube de Fotografia
+8008be1c Casa da Erika
+8008be2c Casa dos Tenryo 2F
+8008be40 Casa dos Tenryo 1F
+8008be54 Pátio
+8008be60 Omikuji
+8008bff8 O Medabot "Lady Booster" não está montado!|Cabeça: "Elmo Alado"!/Braço direito: "Mão Alada"!|Braço esquerdo: "Braço Alado"!/Pernas: "Perna Alada"!|Assim o Medabot "Lady Booster" fica pronto!
+8008c0e4 O Medabot "Land Rotor" não está montado!|Cabeça: "Elmo Guidão"!/Braço direito: "Mão Guidão"!|Braço esquerdo: "Braço Guidão"!/Pernas: "Perna Guidão"!|Assim o Medabot "Land Rotor" fica pronto!
+8008c1c8 Não dá para usar agora!!
+8008c1e0 Este item não pode ser usado!!
+8008c204 Você não tem nenhum item!!
+8008c228 Consiga peças/com a senha!
+8008c24c Papel misterioso 4/que o Kawamura deu
+8008c278 Papel misterioso 3/que o Kawamura deu
+8008c2a4 Papel misterioso 2/que o Kawamura deu
+8008c2d0 Papel misterioso 1/que o Kawamura deu
+8008c2fc Medalha antiga/achada na escavação
+8008c328 Chave da emissora de TV/que o Kanamen deu
+8008c354 Entrada para as/Ruínas da Medalha
+8008c378 Roupa estilosa
+8008c38c Crachá da equipe/da Medabot EXPO
+8008c3b4 Faz o Medabot virar avião
+8008c3d8 Material para fazer Medabots
+8008c3f8 Faz o Medabot virar submarino
+8008c420 As medalhas roubadas de todos
+8008c43c Para ver os cards de Medabot
+8008c460 Faz o Medabot virar carro
+8008c484 Medalha de campeão/do torneio de Medabots
+8008c4b0 Entrada para a/Medabot EXPO
+8008c4dc Mostra todos os lugares
+8008c4fc O maior sucesso!/O rei dos salgadinhos!
+8008c52c Passe livre do Fire Kamome/e da EXPO
+8008c558 Usar talvez traga sorte
+8008c578 Usar evita uma medaluta
+8008c59c Pontos de Amigo
+8008c5b0 Papel 4
+8008c5bc Papel 3
+8008c5c8 Papel 2
+8008c5d4 Papel 1
+8008c5e0 Medalha Fóssil
+8008c5f0 Chave Kanamen
+8008c600 Entrada
+8008c614 Roupa Estilosa
+8008c624 Crachá da Equipe
+8008c634 Asas do Vento
+8008c644 Material
+8008c650 Periscópio
+8008c660 Medalhas
+8008c668 Porta-Cards
+8008c678 Miniguidão
+8008c688 Hipermedalha
+8008c698 Ingresso
+8008c6a4 Mapa da Cidade
+8008c6b4 Medal Snack
+8008c6c4 Passe Livre
+8008c6d0 Amuleto
+8008c6dc Medalha RoboRobo
+8008c7f8 Tempo de luta
+8008c814 Longo
+8008c81c Normal
+8008c824 Curto
+8008c830 Vibração
+8008c83c Sim
+8008c844 Não
+8008c84c Opções
+8008c888 Olááá! Está na hora da previsão do tempo Meda Meda, viu?!
+8008c8bc Esta foi a previsão do tempo Meda Meda!
+8008c8dc Hoje o tempo vai ficar tão maluco que nem dá para prever, viu?! Está uma confusão só, viu?!|Saiam de casa com as peças mais fortes, viu?!
+8008c968 Hoje é dia do Torneio Hiper Medabot, viu?! Está cheio de Medabots incríveis!!|Boa sorte para todo mundo, viu?!
+8008c9d4 Hoje vão aparecer muitas bombas velhas debaixo da terra. Vai ser um dia com cheiro de pólvora, viu?!|Não esqueçam as peças de boa defesa e as de "Anular Explosão", viu?!
+8008ca64 Hoje a noite vai ficar toda estrelada, viu?!|Vai dar para ver bem as constelações, viu?!
+8008cac0 Hoje o tempo está ótimo para observar. As medalutas com "Rastreio" vão estar na moda, viu?!|Para ninguém achar vocês, usem peças de "Anular Rastreio", viu?!
+8008cb54 Dentro das ruínas está fresquinho. Um lugar tão gostoso que até fantasma descansa, viu?!|Se vocês assustarem os fantasmas, vão voar "Feixe" e "Laser". Cuidado, viu?!
+8008cbf8 Hoje tem torneio de Medabots, viu?! Até a previsão Meda Meda vai tirar folga!|Boa sorte para todo mundo, viu?!
+8008cc5c A montanha está cheia de gente acampando, mas também aparecem muitos e muitos Medabots selvagens, viu?!|Se virem um Medabot selvagem, o melhor é fugir, viu?!
+8008ccf4 Perto da Medal TV, às vezes aparecem peças de "Destruir", viu?!|Cuidem bem das suas peças e derrotem logo os Medabots inimigos, viu?!
+8008cd98 Hoje é dia de festa! Vão aparecer Medabots de todo tipo, vai ser uma correria, viu?!|Escolham bem as peças antes da medaluta, viu?!
+8008ce18 O Fire Kamome flutua com um motor linear, viu?! Ele flutua acima da Terra, viu?!|Vai aparecer muita, mas muita "Prensa". Vai ser difícil, viu?!
+8008ceb0 Está soprando um vento gostoso, viu?! Mas os ataques vão voando junto com o vento!|Preparem bem as peças de "Anular" antes de sair, viu?!
+8008cf4c Hoje, em Kodawari, vão cair muitos e muitos raios, viu?!|Tomem bastante cuidado com o "Trovão", viu?!
+8008cfd0 Hoje a roupa vai secar bem, viu?! Mas, à tarde, pode chover "Armadilha de Tiro"!|Escolham bem as peças de ataque antes de sair, viu?!
+8008d06c Hoje vai ventar muito, viu?! No parque, o vento da "Onda" vai soprar com força!|Cuidado para as peças não saírem voando, viu?!
+8008d104 Hoje a cidade vai ficar cheia de peças explosivas. Vai ser um dia com cheiro de queimado, viu?!|O melhor é fazer medalutas rápidas, viu?!
+8008d1cc Salvar
+8008d1d4 Status
+8008d1e0 Itens
+8008d1ec Medawatch
+8008d2dc O poder da Submetralhadora
+8008d2f8 A fofa Betty Bear
+8008d30c Laser: dano enorme
+8008d324 Cyandog é um atirador
+8008d340 Rollstar é veloz
+8008d358 O segredo da pane
+8008d370 Plano para reforçar Metabee
+8008d38c O poder da medalha
+8008d39c Luta escaldante
+8008d3b0 O segredo da medalha
+8008d3c0 Defesa com o braço esquerdo!
+8008d3d8 A criação do Tinpet
+8008d3f0 Tiroteio com Cyandog
+8008d40c Medabots não temem a água
+8008d428 Vamos trocar as peças
+8008d440 Metabee contra Rokusho
+8008d458 Começa a luta!
+8008d46c Você não tem este card
+8008d4ec Você comeu o Medal Snack!|Ganhou 1 Ponto de Amigo!! Agora dá para conseguir aquela peça!!!
+8008d550 Você comeu o Medal Snack!|Veio um card de Medabot!! Guarde no Porta-Cards!!!
+8008d5b4 Você comeu o Medal Snack!|Ficou cheio de energia!!
+8008de08 Testes/ Seiji Hirai/ Norihiro Maeda/ Takenori Miyazaki
+8008de5c CG da abertura/ Fabrica Ltda.
+8008de98 Agradecimentos/ Teruyuki Shirakawa/ Wataru Kitamura/ Ryo Wasaki/ Kana Hirano/ Hiroshi Saito/ Marukata/ Hisashi Fujiwara
+8008df30 Som/ Iku Mizutani/ Hisako Mizutani/ Kinuyo Ueda
+8008df74 Programação/ Toshikazu Iwasa/ Moriyuki Kanaya/ Tetsuya Oku/ Hiroshi Saito
+8008dfd0 Gráficos/ Shuya Takaoka/ Toshiaki Kaname/ / CG Center
+8008e030 Roteiro/ Hajime Ito/ Hiroshi Saito
+8008e064 Ideia do roteiro/ Shuya Takaoka
+8008e090 Planejamento/ Shuya Takaoka/ Toshiaki Kaname
+8008e0c4 Ideia original/ Teruyuki Shirakawa
+8008e0ec Direção/ Toshiaki Kaname
+8008e110 Produção/ Toshikazu Iwasa
+8008e138 Supervisão/ Kimio Hirota
+8008e160 Produção executiva/ Takashi Matsumoto
+8008e194 Equipe Natsume
+8008e1a8 Criação dos personagens/ Rin Horuma/ Kenki Fujioka
+8008e1e4 Obra original/ Rin Horuma
+8008e200 Agradecimentos/ Katsutoshi Fujioka
+8008e230 Editor-chefe/ Shinpachiro Ikeda/ / Koichi Kamizono/ Kayo Sato/ / Yukio Shinto/ Yoji Moriyama
+8008e2b4 Equipe Kodansha
+8008e2cc Testes/ Masayoshi Nagai/ Atsuki Takeda/ Makoto Sato/ Masazumi Okabayashi
+8008e334 Agradecimentos/ Yasushi Kamegai/ Masumi Kishimoto
+8008e374 Divulgação/ Takashi Yamauchi
+8008e3a0 Vendas/ Nobuhiro Nakano/ Yoshikazu Watanabe
+8008e3e0 Assistente de direção/ Hironobu Minagawa
+8008e414 Direção/ Naoya Kawamura/  (na verdade, Kawamura-á)
+8008e454 Produção/ Shuhei Iida/  (na verdade, God Iida)/ Kaichiro Mitsuzawa
+8008e4b0 Supervisão/ Seiji Tashiro
+8008e4d8 Equipe Imagineer
+8008e4f0 Equipe Medabot R
+8008e59c Medaluta a sério
+8008e5b0 Trocar peças
+8008e5c4 Trocar medalhas
+8008e5d8 Senha
+8008e5e4 Cancelar
+8008e66c Fundo do Mar
+8008e678 Praia
+8008e684 Interior
+8008e690 Cidade
+8008e69c Floresta
+8008e6a8 Planície
+8008e6b4 Vale
+8008e6c0 Rochedo
+8008e6c8 Deserto
+8008e6d0 Ermo
+8008e6d8 Henry
+8008e6e0 Fantasma
+8008e6ec Kirara
+8008e6f4 Salty
+8008e700 Lady Fantasma
+8008e710 Capitão
+8008e71c Hasuke
+8008e724 Valentão
+8008e730 Vice-Capitão
+8008e740 Nae
+8008e748 Dr. Medabot
+8008e75c Fusaku
+8008e764 Cutter
+8008e770 Mestre Hirota
+8008e780 Mutsuki
+8008e788 Yasukawa
+8008e794 Prof. Tamao
+8008e7a4 Medalutadores
+8008e7b4 Catequina
+8008e7c0 Novo Medal God
+8008e7d4 Medal God
+8008e7e4 Falso Henry
+8008e7f0 Prof. Jick
+8008e800 Rintaro
+8008e80c Falsa Lady Fantasma
+8008e820 Falso Fantasma
+8008e830 Silver Bat
+8008e840 Koji
+8008e848 Erika
+8008e850 Pink Duck
+8008e860 Green Pork
+8008e870 Red Makkou
+8008e880 Sacerdote
+8008e88c Samantha
+8008e898 Spike
+8008e8a4 Sloan
+8008e8b0 Medalutador
+8008e8c0 Funcionário
+8008e8cc Capanga RoboRobo
+8008e8e0 Observador
+8008e8f0 Recepcionista
+8008e900 Pesquisador
+8008e910 Medabot Selvagem
+8008e920 Segurança
+8008e92c Roteirista
+8008e940 Ídolo
+8008e94c Diretor
+8008e95c Promotora
+8008e96c Kunoichi
+8008e978 Bandeirante
+8008e988 Escoteiro
+8008e998 Ferroviário
+8008e9a8 Ninja
+8008e9b4 Mestre de Obras
+8008e9c4 Homem do Sobretudo
+8008e9d4 Arruaceiro
+8008e9e0 Surfista
+8008e9ec Vovô
+8008e9f8 Tia
+8008ea04 Dr. Charlatão
+8008ea10 Assalariado
+8008ea20 Velho Rabugento
+8008ea30 Clube do Jornal
+8008ea40 Menina
+8008ea4c Menino
+8008ea58 Criancinha
+8008ea68 1
+8008ea6c 2
+8008ea70 3
+8008ea74 Nv
+8008ea7c Virar líder
+8008ea8c Pôr no time
+8008ec8c Conseguiu a peça {A}:/"{B}"!
+8008ecb0 A senha digitada/não está correta
+8008ecd8 Senha OK!
+8008ecf0 Digite a senha/da peça que você quer
+8008ed20 Para trazer peças/de "Medabot 2":|digite a "senha de saída"/no "Medabot 2"
+8008eeb8 2
+8008eebc 3
+8008eec0 Nv
+8008eec8 Virar líder
+8008eed8 Pôr no time
+8008eee8 Mr. Uruchi
+800dd404 Bem-vindo!/O que deseja?
+800dd434 Escolha a peça/para comprar
+800dd45c Escolha a peça/para vender
+800dd484 O que deseja?
+800dd4a4 Falta dinheiro
+800dd4bc Escolha uma peça
+800dd4dc Você não pode ter mais desta peça
+800dd508 Você não tem peças/para vender!
+800dd528 Bem-vindo à rede! Aqui você pode fazer medalutas com amigos e trocar peças e medalhas!
+800dd598 Você não tem Pontos de Amigo!!
+800dd5bc Você vai usar 1 Ponto de Amigo em troca da peça.
+800dd5fc Coloque os Memory Cards: Jogador 1 na entrada 1 e Jogador 2 na entrada 2
+800dd6bc Martelo/Golpe corpo a corpo normal
+800dd6e8 Rifle/Tiro normal
+800dd714 Metralha/Tiro normal
+800dd744 Laser/Dobra o poder
+800dd770 Feixe/Dobra o poder
+800dd798 Míssil/Acerta ao acaso e atravessa
+800dd7d0 Napalm/Acerta ao acaso e atravessa
+800dd808 Quebra/Dobra o sucesso
+800dd834 Prensa/Dobra o sucesso
+800dd85c Armadilha de Golpe/Dano em quem usa "golpes"
+800dd88c Armadilha de Tiro/Dano em quem usa "tiros"
+800dd8bc Bloqueio Único/Bloqueia 1 ataque qualquer
+800dd8f4 Bug/Reduz a chance de sucesso
+800dd920 Vírus/Reduz a chance de sucesso
+800dd950 Trovão/Faz o rival parar
+800dd98c Congelar/Faz o rival parar
+800dd9c8 Onda/Aumenta o tempo de preparação
+800dd9f8 Prender/Aumenta o tempo de preparação
+800dda28 Fogo/Causa dano até na preparação
+800dda60 Derreter/Causa dano até na preparação
+800dda94 Desarmar/Destrói "armadilhas"
+800ddac8 Livrar de Efeitos/Cura todos os efeitos ruins
+800ddb00 Livrar de Falha/Cura "Bug" e "Vírus"
+800ddb38 Livrar de Parada/Cura "Trovão" e "Congelar"
+800ddb70 Livrar de Prisão/Cura "Prender" e "Onda"
+800ddbac Livrar de Contínuo/Cura "Derreter" e "Fogo"
+800ddbe8 Controlar Medaforça/Impede usar a "Medaforça"
+800ddc28 Anular Óptico/Bloqueia "Laser" e "Feixe"
+800ddc60 Anular Explosão/Bloqueia "Míssil" e "Napalm"
+800ddc98 Anular Gravidade/Bloqueia "Quebra" e "Prensa"
+800ddcd4 Escudo/Protege os Medabots aliados
+800ddd04 Barreira/Bloqueia ataques aos aliados
+800ddd2c Anular Dano/Bloqueia ataques fracos
+800ddd60 Recuperar/Recupera a peça danificada
+800ddd90 Cura Contínua/Recupera dano até na preparação
+800dddc4 Restaurar/Restaura a peça destruída
+800dddf0 Reviver/Revive o aliado fora de combate
+800dde1c Golpe Antiaéreo/Acerta fácil Medabots voadores
+800dde54 Tiro Antiaéreo/Acerta fácil Medabots voadores
+800dde8c Golpe Antissubmarino/Acerta fácil Medabots submarinos
+800ddec4 Tiro Antissubmarino/Acerta fácil Medabots submarinos
+800ddefc Rastreio/Aliados acertam com facilidade
+800ddf28 Anular Camuflagem/O inimigo esquiva com dificuldade
+800ddf5c Camuflagem/Fica fácil esquivar dos ataques
+800ddf88 Anular Rastreio/Todos os ataques erram mais
+800ddfbc Carga Auxiliar/Reduz o tempo de preparação
+800ddfec Carga Instantânea/Zera o tempo de preparação
+800de020 Carga Contínua/Preparação mais curta
+800de054 Absorver Carga/Rouba o tempo de preparação
+800de088 Derrubar/Derruba e faz esquecer a ordem
+800de0b8 Travar Peça/A peça não pode ser usada
+800de0e0 Confusão/Não consegue escolher o alvo
+800de10c Reduzir Usos/Reduz os usos da cabeça
+800de140 Impedir Esquiva/Não deixa esquivar
+800de16c Impedir Defesa/Não deixa defender
+800de198 Destruir/Destrói o inimigo indefeso
+800de1cc Sacrifício/Perde a peça: dano enorme
+800de20c Aumentar Medaforça/Aumenta a Medaforça
+800de23c Reduzir Medaforça/Reduz a Medaforça
+800de26c Preparar Combinado/Prepara o "Ataque Combinado"
+800de2b0 Ataque Combinado: fogo!/Ataca com o "Ataque Combinado"
+800de2f0 Infiltração/Golpeia o alvo escolhido
+800de32c Contragolpe/Devolve só os ataques fortes
+800de364 Reflexo/Devolve os ataques do rival
+800de39c Mudança/Vira outra peça
+800de3c8 Mudança (Sabotagem)/Vira peça de "sabotagem"
+800de400 Mudança (Ataque)/Vira peça de "ataque"
+800de438 Mudança (Defesa)/Vira peça de "defesa"
+800de470 Mudança (Especial)/Vira peça "especial"
+800de4a8 Medabot Voador/Forte em "Ermo" e "Deserto"
+800de4dc Medabot Flutuante/Vai bem em qualquer terreno
+800de50c Medabot Multipernas/Forte em "Rochedo" e "Vale"
+800de540 Medabot Bípede/Forte em "Planície" e "Floresta"
+800de57c Medabot com Rodas/Forte em "Cidade" e "Interior"
+800de5b4 Medabot Tanque/O terreno não faz diferença
+800de5ec Medabot Submarino/Forte em "Praia" e "Fundo do Mar"
+800de628 Medabot Submarino/Forte em "Praia" e "Fundo do Mar"
+800de664 Medabot Submarino/Forte em "Praia" e "Fundo do Mar"
+800de6a0 Medabot Submarino/Forte em "Praia" e "Fundo do Mar"
+800de858 Use o Memory Card para/fazer uma "Medaluta a sério"
+800de894 Use o Memory Card para/fazer a "Troca de peças"
+800de8d0 Use o Memory Card para/fazer a "Troca de medalhas"
+800de90c Transfira peças/usando a senha
+800de934 Sair da "Medanet"
+800df7a8 A medaluta não é só uma luta de Medabots!
+800df7e0 E a lição de casa, já fez?!
+800df80c Que tal brincar de Medabots com o papai?
+800df838 Au, au, au, au! Au, au, au!
+800df85c O meu Medabot é forte pra valer!!
+800df888 Hum… Meu jovem, será que você consegue me superar?
+800df8c0 Hihihi! Quer uma medaluta com a mocinha aqui?
+800df8f0 Será que você acompanha os meus golpes elegantes?
+800df924 Hoje a gente resolve isso de uma vez!
+800df950 Pegue leve comigo, por favor
+800df974 Eu até brinco com você, tá?
+800df994 Vou acabar com você, sem dó!
+800df9c4 A sua roupa… Vou sujar todinha de lama…
+800df9f4 Quer provar o poder de um Hiper?
+800dfa20 De qual Medabot você gosta mais?
+800dfa50 Aceitaria lutar comigo?
+800dfa74 Está preso! Está preeeso!
+800dfa94 Vou mostrar a verdadeira força do Corpo Select
+800dfacc Eu luto pela justiça, senhor!
+800dfaf4 Como eu esperei por este dia! Snif… Que emoção!
+800dfb38 Sai da frente! Eu vou para o espaço!!
+800dfb64 Todo mundo, todo mundo vai virar RoboRobo, robô!
+800dfb9c Esse Medabot vai entrar para a minha coleção!
+800dfbd8 Oinc! Isso não é nada bonito, oinc!
+800dfbfc Vai me desobedecer, é?
+800dfc1c Vou enlouquecer o Medabot de vocês, zansu!
+800dfc48 A ambição da Gangue RubberRobo não pode acabar aqui!
+800dfc8c Bora fazer uma medaluta!!
+800dfcac Está querendo briga comigo, do clube de Medabots?!
+800dfce4 O meu Medabot é bem duro, viu, chefia?
+800dfd14 Vamos medalutar, amigos
+800dfd30 Me desafiar para uma medaluta? Você está cem anos adiantado!!
+800dfd78 Vamos dar o nosso melhor!
+800dfda0 Mim ser muito bom com Medabot também!
+800dfdd8 Ora essa! Vai encarar o meu Medabot, é? Então vem!
+800dfe1c Eu ainda estou treinando com os Medabots
+800dfe50 Sim, sim, Medabots, né?
+800dfe6c Seja bem-vindo!
+800dfe84 Ei, está atrapalhando a obra! Fora! Fora!
+800dfeb8 Medaluta, é? Vamos, vamos!
+800dfee0 A caneta é mais forte que a espada! E o Medabot é mais forte ainda!
+800dff20 Lute, guerreiro do escritório! Dias melhores virão!
+800dff60 Quer uma medaluta com a tia?
+800dff84 Quer uma medaluta com a tia?
+800dffa8 Tudo na vida é experiência
+800dffc4 Qual material você quer?
+800dffe8 Opa! Aqui, eu mesmo entro na medaluta!
+800e002c Vou levar todas as medalhas!
+800e0054 Que menino fofo! Venha cá
+800e0080 Eu sou o Henry… O medalutador Henry…
+800e00b4 A gente faz um monte de atividades!
+800e00e8 A gente faz um monte de atividades!
+800e011c A gente faz um monte de atividades!
+800e0150 Eu ainda não entendo muito de Medabots
+800e0184 Eu ainda não entendo muito de Medabots
+800e01b8 Eu ainda não entendo muito de Medabots
+800e01ec Eu já falei que não pode fazer medaluta aqui!
+800e0220 Sai da frente! Dona de casa é muito ocupada!
+800e0254 Robotalhar… A gente nunca enjoa, em qualquer idade
+800e0284 Puf, puf, puf… Quer ver o Medabot do tio?
+800e02b8 Corto como a ventania!
+800e02d4 O ninja se esconde na escuridão e vive oculto do mundo
+800e0308 Ei, está atrapalhando a obra
+800e0324 Se me vencer, ganha uma peça
+800e0348 Medabot não é só coisa de menino!
+800e037c Daqui ninguém passa!
+800e03a0 Bora medalutar comigo!!
+800e03c0 Ei, que Medabot legal você tem aí, hein?
+800e03f4 O meu Medabot é muito, mas muito forte!!
+800e042c Então… Medaluta, lutem!
+800e045c Então… Medaluta, lutem!
+800e048c Então… Medaluta, lutem!
+800e04bc Então… Medaluta, lutem!
+800e04ec Você vai derreter com o meu charme!
+800e0514 Deixa eu ver o seu Medabot
+800e053c Lute, guerreiro do escritório! Dias melhores virão!
+800e057c Agora é a era dos Medabots!
+800e05a4 Que história eu escrevo hoje?
+800e05d0 Pode partir!
+800e05e4 Deixe as peças aqui! Guiguigui…
+800e060c Que Medabot raro, hein?
+800e0630 Nossa, que medalha rara
+800e064c A medaluta é por aqui
+800e0674 Eu quero ir para a Galáxia das Medalhas
+800e069c Ora, ora! O valentão daqui sou eu!!
+800e06d0 Eu quero ir para a Galáxia das Medalhas
+800e06f8 Você precisa de pelo menos 2 Medabots montados!
+800e0738 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e0784 Você precisa de pelo menos 1 Medabot montado!
+800e07c4 Não dá para fazer uma medaluta entre dados salvos iguais!
+800e0804 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e0850 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e089c Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e08e8 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e0934 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e0980 Considero que os dois lados aceitaram esta luta! Então… Medaluta, lutem!!
+800e0b78 Só brincar com Medabots não pode, hein?
+800e0ba0 Puxa, como você ficou forte!
+800e0bc0 Au… Au, au, auuu…
+800e0be8 O quê?! Eu perdi?!
+800e0c0c Boys, be ambitious! Meu jovem… Como era mesmo o resto?
+800e0c50 Que forte! Você é bom de medaluta
+800e0c74 Muito bem! Continue assim!
+800e0ca4 Calma aí! A disputa ainda não acabou!
+800e0cd4 Foi divertido. Vamos medalutar outra vez
+800e0d0c Ei, isso não tem graça nenhuma!
+800e0d34 Só pode ser brincadeira!
+800e0d54 Me sujei todo…
+800e0d6c Superar um Hipermedalutador…
+800e0d98 Você gosta mesmo de Medabots, não é?
+800e0dd4 Aprendi bastante! Muito obrigado
+800e0e10 Aaah! Essa não! Retirada!
+800e0e3c A força do Corpo Select não é só isso…
+800e0e74 O caminho da justiça é duro, senhor!
+800e0e9c Snif… Perdi, mas foi uma luta feliz
+800e0ecc Aah… O meu espaço… O meu sonho…
+800e0f00 Glória à Gangue RubberRobo!
+800e0f24 Você me paga! Esse Medabot ainda vai ser meu!
+800e0f64 Oiiinc!! Que lindo, oinc!!
+800e0f90 Aaai, não! Eu perdi?!
+800e0fb4 A coleção de medalhas de mim!
+800e0fd8 O meu sonho termina aqui…? Não aceito! Não aceito!!
+800e101c Eba!! Fiz uma medaluta com um medalutador forte!!
+800e1054 Tsc! Que saco!
+800e106c Uaaa! Me pegaram! Chefiiinha!!
+800e109c O seu Medabot é forte
+800e10bc Iiiih! A minha Olivia perdeu?!
+800e10f4 Incrível! Você ainda pode ficar mais forte!
+800e1120 Oh! Os meninos do Japão são fortes!
+800e114c Eita! Mas você é forte, hein?
+800e1178 Ainda me falta muito treino…
+800e11a8 Você é bom com Medabots, menino
+800e11d4 Obrigado, volte sempre!
+800e11f0 Xi… Fizeram isto nas coxas
+800e1210 Nossa… Assim a gente perde mesmo
+800e1234 A manchete de amanhã: "Perdi a medaluta"!
+800e1270 Pelo jeito, a crise ainda vai longe
+800e1298 Cuide bem da Erika, tá?
+800e12bc Cuide bem da Erika, tá?
+800e12e0 Pratique boas ações
+800e1300 Com habilidade, qualquer Medabot serve!
+800e1328 Eu perdi! Eu! Isso não pode! Não pode mesmo!
+800e1370 Perdi, perdi!
+800e1388 Que menino chato! Eu te odeio! Hunf!
+800e13b8 Guiguiguigui… E… u sou o Hen… Piii
+800e13ec Venha participar com a gente um dia!
+800e1420 Venha participar com a gente um dia!
+800e1454 Venha participar com a gente um dia!
+800e1488 Medabots são bem legais
+800e14ac Medabots são bem legais
+800e14d0 Medabots são bem legais
+800e14f4 …Hummm! Quanta energia! Muito bem! Cof, cof!
+800e152c Um Medabot bonzinho ajuda mais que o meu filho!
+800e156c Robotalha é mesmo muito difícil…
+800e1594 Puf, puf, puf… Vi um Medabot incrível
+800e15c8 …E, como a ventania, fui derrotado!
+800e15f8 Não quer seguir o caminho ninja também?
+800e1624 Xiii!
+800e1630 A minha mesada vai toda embora com Medabots…
+800e1668 Buááá! E eu estava tão confiante…
+800e1690 Pode passar…
+800e16b4 Acho que vou voltar para o mar…
+800e16e4 Posso te chamar de chefe?
+800e1718 Buááá! Ele está sendo mau comigo!!
+800e1748 Fim de jogo!
+800e1768 Fim de jogo!
+800e1788 Fim de jogo!
+800e17a8 Fim de jogo!
+800e17c8 Vou largar a carreira de ídolo…
+800e17ec Hehehe… Já peguei os seus dados
+800e1818 Pelo jeito, a crise ainda vai longe
+800e1840 Pronto! O próximo programa vai ser "O Pequeno Gênio dos Medabots"!
+800e1888 Socorro, o prazo está acabando!
+800e18a0 Obrigado por viajar conosco
+800e18c8 Na próxima, eu levo a peça
+800e18e8 Um dia, me deixe estudar isso
+800e1910 Vou desvendar o mistério dessa medalha
+800e1938 Obrigada pela medaluta
+800e195c Um dia eu vou para a Galáxia das Medalhas
+800e1980 Agora nós somos parceiros!
+800e19a8 Um dia eu vou para a Galáxia das Medalhas
+800e19cc Vitória do Jogador 1! Girem a roleta!!
+800e19fc Vitória do Jogador 2! Girem a roleta!!
+800e44bc Eu te desafio para uma medaluta!
+800e44d4 Você perdeu!!
+800e44e8 Ah………! Não há nenhum Medabot montado!
+800e452c A medalha "{A}"/aprendeu a Medaforça/"{B}"!
+800e4564 A medalha de % ganhou/{A} de experiência!
+800e4598 A medalha "{A}"/subiu de nível!
+800e45c0 A habilidade da/medalha "{A}" aumentou!
+800e45f0 "{A}"/subiu {B}!
+800e460c Levaram a peça {A}:/"{B}"!
+800e4630 Conseguiu a peça {A}:/"{B}"!
+800e4654 Conseguiu a Medalha RoboRobo!
+800e4678 Quer usar a Medalha RoboRobo?/Não usar/Usar*
+800e46b4 Conseguiu o Medal Snack!
+800e616c Ah………! A medalha…?!
+800e6198 Mudou para uma nova forma!
+800e7038 Conseguiu a peça {A}:/"{B}"!
+800e705c Conseguiu a medalha/"{A}"!
+800e707c Ah……! Você já tem esta medalha!|Você desistiu da/medalha "{A}"!|Em troca, todas as habilidades aumentaram 4 pontos!
+800e7104 Você venceu a medaluta! Que bela vitória! Continue com tudo!
+800e7158 Salvando!! Não tire nem coloque o Memory Card!!
+800e71a0 Falha ao salvar!! A medaluta será interrompida!!
+800e71e0 O arquivo está incorreto!! A medaluta será interrompida!!
+8008b8e0 Cabine
+8008beb4 Sem uma medalha, não dá para ligar o Medawatch!!
+8008bf10 O Medabot "Clear Diving" não está montado!|Cabeça: "Mira Cabeça"!/Braço direito: "Mira Mão"!|Braço esquerdo: "Mira Braço"!/Pernas: "Mira Perna"!|Assim o Medabot "Clear Diving" fica pronto!
+8008c7d0 Sem uma medalha, não dá para salvar!!
+8008d1c0 Previsão
+8008d2c4 Rajada Mortal, fogo!
+8008ddd4 1999 IMAGINEER/ 1999 NATSUME
+8008e588 Medaluta amistosa
+8008e660 Cibernético
+8008ec58 Você já tem a peça/desta senha!
+8008eeb4 1
+800dd690 Espada/Golpe corpo a corpo normal
+800de81c Use o Memory Card para/fazer uma "Medaluta amistosa"
+800e0b4c Hunf! Da próxima vez, eu não perco!
+800e7000 Que azar! Não ganhou nada! Que pena!

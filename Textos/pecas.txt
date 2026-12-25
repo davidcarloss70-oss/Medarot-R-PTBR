@@ -1,0 +1,257 @@
+#cabeça|braço direito|braço esquerdo|pernas
+00 Míssil Psíquico|Míssil Elétrico|Míssil Magnético|Lápide
+01 Rifle Explosivo|Rifle de Fogo|Rifle de Chama|Cauda Rubra
+02 Elmo Alado|Mão Alada|Braço Alado|Perna Alada
+03 Corpo Querubim|Mão Querubim|Braço Querubim|Perna Querubim
+04 Quebra Oculta|Espada Curta|Micro Espada|Perna do Céu
+05 Cabeça Águia|Mão de Falcão|Braço de Cisne|Perna de Peru
+06 Peso Duro|Peso Pesado|Peso Barriga|Linha Voadora
+07 Cabeça-Dura|Soco Dom-Dom|Soco Pá-Pá-Pá|Voadora
+08 Fantasmal|Bloqueador|Mascarado|Sonhador
+09 Cabeça Exótica|Mão Exótica|Braço Exótico|Voo Exótico
+0a Som de Apelo|Cachecol|Silenciador|Cantor
+0b Dispersor|Esmagador|Respingador|Flutuador
+0c Clarão Argila|Clarão de Mão|Clarão Braçal|Tchau-Uau
+0d Obturador|Trava de Mão|Trava Braçal|Bakuhá
+0e Cristal Dragão|Água Curativa|Fonte Reparo|Cama Dragão
+0f Capuz Branco|Mão Branca|Manga Branca|Faixa Branca
+10 Bomba de Pedra|Bomba de Mão|Bomba Braço|Grandão
+11 Flauta Otite|Olheiro|Observador|Movedor
+12 Manjerona|Dois Algodões|Bumerangue|Caixa Limpa
+13 Cabeça do Dia|Mão do Dia|Braço do Dia|Cauda do Dia
+14 Truque Chapéu|Truque Luva|Truque Pulseira|Flutuante
+15 Trap em Série|Trap Barata|Trap Baratinha|Corredor
+16 Chocador|Agarrão|Torção|Veloz
+17 Oh-Teito|Trocador|Fraturador|Rapidão
+18 Raio Solar|Sobe Já|Sobe Mais|Tronco
+19 Corpo Colorido|Mão Colorida|Braço Colorido|Giratório
+1a Quatro Reis|Chute-Show|Rei do Show|Perna-Vapor
+1b Quebra Mortal|Míssil Mortal|Laser Mortal|Rastejo Mortal
+1c Pai-San|Gá-San|Mé-San|Comporta
+1d Tapa no Ombro|Pescoço-Foice|Guilhotina|Louva-a-Deus
+1e Doca Escorpião|Pinça Escorpião|Veneno Escorpio|Corre-Corre
+1f Antena|Sabre Samurai|Pim-Pom|Atacante
+20 Míssil|Revólver|Submetralhadora|Ochitsuka
+21 Lâmina Oculta|Corta-Navios|Dorso Punho|Contorno
+22 Canhão Frontal|Rifle de Mira|Rifle Guerra|Obuseiro
+23 Radiador|Pula Minuto|Pula Hora|Passo Flor
+24 Fluxo Abaixo|Queda Contagem|Queda Tempo|Grude-Grude
+25 BS|Sabre de Jornal|Martelo Pi-Pi|Brigador
+26 Bala Reação|Ibaruba|Metralhadedo|Inquieto
+27 Capacete|Hell-Might|Hellsing|Caos Infernal
+28 Circuito Leve|Jab Leve|Golpe Leve|Alerta Rápido
+29 Muro Sagrado|Doadora|Tradutora|Anágua
+2a Cabelo Variável|Canhão Vulcan|Tiro Curto|Babado Largo
+2b Caçador|Espada Flexível|Martelo Palha|Gume Afiado
+2c Mais Energia|Cano de Tiro|Longo Alcance|Abdutor
+2d Sopro de Fogo|Golpe Clava|Golpe Certeiro|Perna Ataque
+2e Manto de Suor|Capa de Suor|Túnica de Suor|Tamancos
+2f Sorriso Mortal|Aceno Mortal|Onda Mortal|Rabo na Frente
+30 Beleza Charme|Festa Charme|Limpeza Charme|Pudim Fofo
+31 Espelho Refletor|Parado Aí|Escudo Brilho|Mestre Templo
+32 Elmo Guidão|Mão Guidão|Braço Guidão|Perna Guidão
+33 Raio Plasma|Raio Teleguiado|Raio Seguidor|Rei da Rua
+34 Armadura Clara|Armadura Dir.|Armadura Esq.|Cavalo-Mola
+35 Sombreiro|Arma Espinho|Arma Bárbara|Ligeiro
+36 Bolsa Máxima|Espada Máxima|Broca Máxima|Expresso
+37 Alma Dani|Alma Absorve|Alma Drone|Upa-lá-lá
+38 Base de Luta|Cápsula|Bala Canhão|Fortaleza
+39 Marcus|Atirador|Arqueiro|Base Sagitário
+3a Pião de Guerra|Vara Explosiva|Ioiô Ioiô|Bilboquê
+3b Pam|Pum|Pim|Trem-Abóbora
+3c Laser Teranos|Laser Megatoro|Laser Giganto|Tanque de Rolo
+3d Tiro Limpo|Martelo Granada|Martelo Ouro|Botas Grandes
+3e Anticéu|Raio Explosor|Raio Esmagador|Perna Terra
+3f Comutador|Asa Direita|Asa Esquerda|Sólido
+40 Flip|Flap|Flop|Flavor
+41 Para-Explosão|Pino em Chamas|Agulha Rajada|Bloco Vassoura
+42 Base de Míssil|Intermíssil|Míssil Guiado|Tanque Molenga
+43 Tombinho|Derruba|Tomba-Tomba|Rola-Rola
+44 Cabeça Extra|Mão Extra|Braço Extra|Tanque Extra
+45 Mira Cabeça|Mira Mão|Mira Braço|Mira Perna
+46 Raio Sarcara|Fluxo Aquático|Fluxo Marinho|Tatenade
+47 Repintar|Remendo|Reparador|Cauda Cheia
+48 Reversor|Devolver|Retorno|Barbatana Lisa
+49 Escorregão|Acidente|Problema|Cauda Lança
+4a Olho Pipoca|Garfo Zau|Picada Zau|Saltitante
+4b Onda Nova|Onda Clinch|Onda Mordida|Shachihoko
+4c Êxtase|Explosão|Profundi|Sola Profunda
+4d Hamster-Cam|Rede Estelar|Escudo Chama|Estrela-do-Mar
+4e Pistola d'Água|Chuveiro|Corrente|Brilho
+4f Cabeça Dublê|Mão Dublê|Braço Dublê|Nadadeira Dublê
+50 Chumbo Grosso|Ciclone|Tornado|Leque de Vento
+51 Hexadon|Toque em Falso|Bugador|Traseiro
+52 Onda Psíquica|Onda Elétrica|Onda Magnética|Caixão
+53 Arma Explosiva|Arma de Fogo|Arma de Chama|Cauda Vermelha
+54 Cabine|Estabilizador|Asa|Motor a Jato
+55 Corpo Angelical|Mão Angelical|Braço Angelical|Perna Angelical
+56 Queda Meteoro|Pressão|Esmagadeira|Flutua
+57 Vazio|Evitar|Saída|Excitar
+58 Cabeça de Mel|Espelho|Clarão|Haniwa
+59 Dogu|Sino Dotaku|Sino Bate-Bate|Tubulão
+5a Falange|Cópia de Som|Som Retorno|Órgão de Tubos
+5b Cristal Dragão|Água da Cura|Fonte da Vida|Ninho do Dragão
+5c Barreira Campo|Barreira Energia|Barreira Força|Voo da Flor
+5d Rajada Mortal|Bomba Mortal|Raio Mortal|Espaguete
+5e Trombada|Sabre|Capa-Escudo|Investida
+5f Armadilha Boba|Trap Pega-Pega|Trap Gosmenta|Teia de Aranha
+60 Bandana|Arame|Rede|Pés de Polvo
+61 Hacker|Vírus|Invasor|Almíscar
+62 Guardiã|Canceladora|Recuperação|Cabo
+63 Laser Solar|Força Solar|Placa Solar|Fonte de Calor
+64 Corpo Invisível|Mão Invisível|Braço Invisível|Gira-Gira
+65 antena|sabre samurai|pim-pom|atacante
+66 míssil|revólver|submetralhadora|ochitsuka
+67 Manto Oculto|Kunai|Espada Ninja|Pé Furtivo
+68 Mikazuchi|Esgrima|Florete|Hakama
+69 Peso do Corpo|Machado Leve|Grande Machado|Perna Kintaro
+6a Airbag|Soco Giratório|Soco Megaton|Daikokucho
+6b Tiro Samurai|Sabre de Raio|Sabre Samurai|Musha Xabu
+6c Canhão Linear|Rifle Sniper|Rifle Assalto|Pés de Aço
+6d Milho Ácido|Bomba Ácida|Chuva Ácida|Passo Nativo
+6e Ar-Condicionado|Aletas de Calor|Ventilador|Pulo de Coelho
+6f Gás de Fumaça|Mão Batedora|Braço Batedor|Pé na Tábua
+70 Corpo Mudo|Mão Muda|Braço Mudo|Perna Muda
+71 Corpo Diabo|Mão Diabo|Braço Diabo|Perna Diabo
+72 Força Total|Metralhadora|Magnum|Minissaia
+73 Taser|Arma Choque|Bastão Choque|Passarela
+74 Nevasca|Gelo|Congelar|Trenó
+75 Santuário|1os Socorros|Vacina|Avental
+76 Charme|Bomba Pólvora|Granada Mão|Coxas
+77 Corpo Justo|Chicote|Doce de Braço|Salto Alto
+78 Tiro Corporal|Míssil Antiaéreo|Longo Alcance|Corrida Plasma
+79 Laser Plasma|Laser Guiado|Laser Seguidor|Perseguidor
+7a Despertador|Raio Direito|Raio Esquerdo|Corrida de Cão
+7b Finale|Carnaval|Festival|Anda na Bola
+7c Victoriarmor|Vulcan|Gatling|Carro Blindado
+7d Escudo Claro|Escudo Noturno|Grande Escudo|Cavalo de Troia
+7e Radar de Busca|Radar de Ponto|Radar Corte|Cadeira
+7f Recarga|Carga|Gerador|Caracol
+80 Bateria|Laser Normal|Hiperlaser|Tanque Casco
+81 Míssil Tanque|Teleguiado|Granada|Tanque Bloco
+82 Depurador|Quebrador|Gráviton|Carro Útil
+83 Atropelo|Guarda Direita|Grande Escudo|Carona
+84 Cobertura|Caça-Trap|Caça-Barreira|Escavadeira
+85 Bomba de Chão|Buraco Negro|Buraco Escuro|Senta
+86 Antiágua|Água Morna|Água Fria|Hélice
+87 Parafusadeira|Chave Phillips|Chave Fenda|Bate-Cauda
+88 Pérola|Drenagem|Sucção|Un, Deux, Trois
+89 Raio Kappa|Bomba Pepino|Bomba Lótus|Coral
+8a Reparo Total|Mão Curativa|Braço Reparo|Tchu-Tchu
+8b Ressurreição|Mão Livre|Braço Novo|Barbatana
+8c Mascote|Sopro de Bolha|Sopro de Balão|Linha Aérea
+8d Emburrado|Hurra|Hip Hip Hurra|Bola Flutuante
+8e Tiro Caranguejo|Pinça Falsa|Pinça Real|Pulo Lateral
+8f Antenador|Corta-Tudo|Bastão Bum|Fatiador
+90 Mís-Sil?|Raio Cai|Gatoling|Cai-Cai
+91 Auréola|Completo|Perfeito|Inteiro
+92 Beldade|Olha à Direita|Olha a Canhota|Tamorika
+93 Cogumelo|Shiitake|Matake|Salada d'Inseto
+94 Omelete|Hamlet|Ovo e Presunto|Meio Ovo
+95 Escondido|Compasso|Complô|Pato Agachado
+96 Fratura|Toque Passado|Eco Passado|Umbilical
+97 Cartola|Hora do Chá|Cambridge|Cauda de Palha
+98 Cabeça Orbital|Propulsor|Foguete|Perna H-2
+99 Parulamana|Bit Mágico|Bomba Terror|Pappunpip
+9a Bico|Satélite Azul|Hidrogênio|Águia do Mar
+9b Javali|Furadeira|Filhote Javali|Reto em Frente
+9c Válvula Ferro|Mangueira Fogo|Mangueira Água|Bomba Hiper
+9d Pura Mágica|Um Dois Três|Olha pra Mim|Mochila
+9e Sombra Ninja|Cajado Monge|Corda Corte|Bomba-Bô
+9f Sentença Mortal|Impulso d'Alma|Corte Espírito|Sem Pés
+a0 Anel de Anjo|Sabre Luminoso|Espada Neon|Bolhas de Luz
+a1 Calendula|Dragocam|Dragotama|Corrente Brava
+a2 Trabalhador|Gancho Fixo|Bola Demolidora|Múltiplas Pistas
+a3 Kanemokento|Garra-Pé|Grande Garra|Guenigatta
+a4 Serpente|Bocarra|Olho Espelho|Barriga Cobra
+a5 Coroa Dourada|Osso Estaca|Bastão Mágico|Nuvem Dourada
+a6 Mega Cano|Alvo Difícil|Django Morto|Modo Recarga
+a7 Tiro Grande|Explodir|Arma Pesada|Pegada Firme
+a8 Elmo Duro|Bola de Luva|Pega-Bola|Pega-Grama
+a9 Juba Tripla|Kotegail|Tsukki Rápido|Jogo de Pernas
+aa Tubarão Beagle|Escavador|Sonho Broca|Meias de Porco
+ab Quimera Prata|Quebra Cunha|Punição|Aquateque
+ac Vingador|Tapete Mudo|Gancho Solo|Crime e Laço
+ad Kit Bath|Névoa Cortante|Perfurador|Espeta Aí
+ae Cérebro Pim-Pom|Mão Hercúlea|Braço Férreo|Calça Vamos-lá
+af Míssil Destrui.|Broca Fatal|Marreta|Perna Fatal
+b0 Máscara|Barra Paralela|Luva Martelo|Protetor
+b1 Cabeçada|Quebra-Rocha|Quebra-Telha|Chute Giratório
+b2 Três Socos|Agarra-Já|Arremesso|Queda Segura
+b3 Lobo de Mibu|Corte Kotetsu|Grito do Vento|Manto Dandara
+b4 Garganta Dura|Mata Tudo|Taco Quebrado|Meião 50
+b5 Costeleta|Golpe Máquina|Soco Máquina|Ovelha Brava
+b6 Cardente|Luz Elétrica|Choque Elétrico|Dentelétrico
+b7 Bichano|Hora do Correio|Pata Chique|Corre Aqui
+b8 Vaqueira|Pulseira Leite|Novo Leite|Presunto Box
+b9 Tiger-less|Tigre Bravo|Tigre Trans|Zebra-Sieg
+ba Olhos de Rubi|Coelha Cara|Coelha Quente|Pula-Gata
+bb Gola Marinheiro|Cachecol Fofo|Tricô-Bô|Kedama
+bc Lilmawatt|Mono Frutas|Yashimint|Sobe-Árvore
+bd Um-Lote|Aqui Escava|Umetette|Pantera Tinta
+be Gorila Road|Go Funk|Go Dunk|Gorila Loader
+bf Caminhão|Grande Carga|Carga Puxada|Cargueiro
+c0 Dança Prisão|Bate-Perna|Algemado|Rolo de Rua
+c1 Gás-Rato|Guts Force|Vácuo-Fanto|Lagarta Forte
+c2 Touro|Corte de Carne|Empilhadeira|Motor Mu-Mu
+c3 Boina|Estaca Kaki|Triângulo|Alcazu
+c4 Turista|Acelera|Embreagem|Motor Veloz
+c5 Kaba-Tent|Maga-Baton|Kaba-Ranger|Kaba-Let
+c6 Rinoceronte|Saigongon|Ciberno|Jaggernaut
+c7 Kibacker|Corta-Nadadeira|Corta-Barbatana|Tratorota
+c8 Baioscópio|Investida Já|Harpão|Motor Profundo
+c9 Hélice Zero|Asa Relâmpago|Planador Lua|Catapulta
+ca Rotor Zum|Rotor Bam-Bam|Rotor Bari-Bari|Rotor Dobrável
+cb Terminal Aéreo|Asa Garuda|Planador Rocha|Via Aérea
+cc Cérebro a Jato|Flügel Sol|Flügel Del|Pé-Foguete
+cd Triturador|Oh-Saurer|Koh-Saurer|Mecatar
+ce Leão Marinho|Gold Line|Gaigaon|Sabre-Dentes
+cf Kiback|Mão Esquerda|Dinamine|Bombonbom
+d0 Olho de Titã|Anel-Anel|Lâmpada-Lamp|Arabim-Pet
+d1 Asa Furacão|Vendaval Zum|Aeroboom|Salto Tufão
+d2 Flamendete|Trompa de Ouro|Trompa Milênio|Vaca-Flor
+d3 Sono Leve|Barreira Rolo|Cancela Warp|Casco-Met
+d4 Asa Trovão|Feijão-Luz|Pika-Impulso|Salto Tormenta
+d5 Rosto Lindo|Víbora Orgulho|Píton Desejo|Vestido Rainha
+d6 Merry Três|Mé-rdo|Mé-tower|Ovelhita
+d7 Míssil Coque|Estrela Kiseru|Baú de Moedas|Panelão
+d8 Sonata Midgard|Solo Machado|Coro Escudo|Marcha Asgard
+d9 Sacada Real|Sentinela|Portal Monarca|Torre Tirana
+da Com Você|Esperança|Coragem|Capela do Sol
+db Lovely Ohai|Esfera d'Alma|Bola da Sorte|Hakama Vermelho
+dc Twin Zuin|Duplo Double|Broza Prosa|Dois Porquinhos
+dd Tchau-Hoikô|Tchau-Senkô|Tchau-Tankô|Tchau-Hankô
+de Caveira|Mordida|Dentada|Exposto
+df Miolo de Siri|Nau Caranguejo|Proletário|Fazer o Quê
+e0 Alto-falante|Lente Capta|Filme Contagem|Tripé
+e1 Cedro|Cogu-Rude|Rosa Hera|Toco Cortado
+e2 Ponta Flecha|Luar Crescente|Flecha Cometa|Centaurus
+e3 Recorte|Nanoveneno|Nanopeçonha|Cauda Belo
+e4 Bola d'Água|Tartaruga|Vaso-Laser|Aquatto
+e5 Halconia|Mopple|Obon Cobon|Roda-Rato
+e6 Mugamuccha|Uchamuccha|Hamamuccha|Dotakeccha
+e7 Folha Verde|Magnum Besta|Fogo-Fátuo|Terra Terios
+e8 Radiante|Codorna|Gira-Gula|Rola-Rolo
+e9 Dino-Met|Dragão Espada|Dragão Chifre|Couraça
+ea Dança Morcego|Garra Morcego|Presa Morcego|Bat-Bassa
+eb Pura Médica|Bisturi|Kit de Cura|Chinelo Limpo
+ec Estilo Bandana|Serrote Trovão|Martelo Mach|Impulso-Tobi
+ed Caveira Pirata|Cimitarra|Mão de Gancho|Barqueiro
+ee Bandana Gangue|Corneta Gangue|Lâmina Capanga|Sandália Shark
+ef Cachimbo|Culpado: Você|Rastro Watson|Caça no Pátio
+f0 Yokozuna|Derruba-Tapa|Mata-Empurrão|Vira-Fora
+f1 Olho Único|Con-Borg|Kana-Borg|Salto de Talos
+f2 Carga Total|Faca Surpresa|Emboscada|Duelo Frontal
+f3 Honra Samurai|Laço Samurai|Alma Samurai|Defesa Samurai
+f4 Cérebro Cinza|Escudo Juiz|Bastão Crime|Proto-Auto
+f5 Locomotiva|Caldeira de Aço|Cilindro de Aço|Aro de Ferro
+f6 Canguru|Jab e Gancho|Upper Direto|Cauda Saltante
+f7 Cano Cinza|Esquadrão|Tri-Soldado|Lagarta-Lança
+f8 Nadadora|Golfinho|Orca|Nadadeira Lisa
+f9 Red Cliff|Tesourão|Lança-Lança|Avental Rubro
+fa Fei-Oh|Sai-Fei|Ton-Fei|Fei-On
+fb Míssil II|Revólver II|Submetralha II|Ochitsuka II
+fc Proeminência|Ignição|Explosão Fogo|Fogo-Artifício
+fd Cabeça Medako|Mão Medako|Braço Medako|Pé Medako
+fe -|-|-|-
+ff -|-|-|-

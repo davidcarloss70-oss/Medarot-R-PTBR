@@ -1,0 +1,478 @@
+1037 Uaaah... Bom dia... Salty.
+1038 Ah, é mesmo! Hoje eu vou com a Erika ao Bikkuri Site!
+1039 Salty, você fica cuidando da casa.
+1040 Caim...
+1041 Caim, caim...
+1042 Bom dia, %. Então hoje você vai sair com a Erika?
+1043 Vou, sim. A gente vai ao Bikkuri Site.
+1044 Que beleza! É um encontro?
+1045 N-não é nada disso!
+1046 Você faz sucesso, hein, %?
+1047 Ai, já falei que não é isso!|Bom, já vou!
+1048 Vá com cuidado!
+1049 %! Já voltou?|Está com fome, não está?/ Sim, morrendo de fome!/ Vou brincar mais um pouco*
+1050 Já vou preparar a comida!
+1051 E então, gostou do Bikkuri Site?
+1052 Gostei, foi muito legal!|Ah, é mesmo!|Talvez eu apareça numa novela da TV, no papel principal de "Henry, o Medalutador"!!
+1053 O % numa novela?!
+1054 Isso mesmo! O diretor me convidou...
+1055 Nossa! Muito bem, %!
+1056 Mas será que eu consigo fazer o papel do Henry?
+1057 É sinal de que você ficou forte, %!|Ah, %, você é o orgulho do papai! Uahahaha!
+1058 Por hoje chega... Vou dormir.|Amanhã, depois da escola, tenho que ir à Medal TV...
+1059 Não volte muito tarde, hein?
+1060 Vá e volte com cuidado!
+1061 Olá! Hoje também está um dia lindo! Um dia assim pede uma medaluta!
+1062 Será que hoje vou medalutar no Parque Central?
+1063 Estamos em obras.
+1064 Medaluta? Desculpe, esqueci o meu Medawatch.
+1065 A Expo Medabot vai ser no Bikkuri Site!
+1066 Dizem que a Expo Medabot começa hoje!
+1067 Eu queria tanto ir à Expo Medabot, senhor!
+1068 Hoje não tem aula...
+1069 Tenho que ir buscar a Erika.
+1070 Ficou muito prático ter uma loja aqui perto!
+1071 Bom dia, %! Então, vamos?
+1072 Mamãe, já vou!!
+1073 Ora, ora, como a Erika está animada!|%, cuide bem da Erika!
+1074 Pode deixar!
+1075 Ufa! Finalmente chegamos a Shiranami!|É a primeira vez que nós dois viemos tão longe, não é?
+1076 É, agora que você falou...
+1077 %...
+1078 Hã? O quê?
+1079 Vamos dar as mãos?
+1080 Q-quê? N-não, sai pra lá!
+1081 Hihihi! É brincadeira! Só estava mexendo com você!
+1082 Ah! Essa não! Esqueci o filme da câmera!
+1083 Vou comprar e já volto! Vai na frente!
+1084 Eu não entendo a Erika...
+1085 Oi, %! Cuide bem da Erika hoje.
+1086 Oi, %! Obrigada por hoje.|Foi só chegar e a Erika disse que ia escrever uma matéria para o jornal da escola. Está trancada no quarto desde então!
+1087 Ah, tá. Com licença, então.
+1088 Esta cidade é divertida, tem de tudo!
+1089 Ultimamente há uns esquisitos que só falam "robô, robô". Que chateação!
+1090 Que sombra gostosa...
+1091 O parque tem muito verde, dá uma calma...
+1092 Por que será que os Medabots são tão legais?
+1093 Vou te dar uma coisa boa!
+1094 O Medal Snack estava gostoso?
+1095 A vovó da Kameya não ouve direito. Se você não mostrar bem o que quer, ela não entende.
+1096 Dizem que, juntando os 4 "Papéis", acontece uma coisa boa!
+1097 É um presente do Kawamura-á!|Vamos, pegue!
+1098 Conseguiu o "Papel 2"!
+1099 Opa! %! Como vai o seu Medabot?
+1100 Venha quando quiser, %!
+1101 O Bikkuri Site, no meio do mar, é um dos maiores parques temáticos que existem!
+1102 O Fire Kamome é um trem-bala do mar! Corre a 400 km/h!
+1103 Aqui tem muita gente doida. Tome cuidado!
+1104 A Expo Medabot está acontecendo no Bikkuri Site!
+1105 Vários designers famosos de Medabots estão no Bikkuri Site!
+1106 A Expo Medabot começou hoje!
+1107 Por hoje, a Expo Medabot já acabou.
+1108 %!!
+1109 Desculpa! Vamos!
+1110 Ora! Não são o % e a Erika?
+1111 Karin! Koji!
+1112 Vocês também vão ao Bikkuri Site, Karin?
+1113 Sim! Vamos ver os Medabots.
+1114 Então vamos todos juntos! Vamos?
+1115 ...Eu não quero...
+1116 Com mais gente é mais divertido, Koji!
+1117 ...Eu preferia ir só com você, Karin...
+1118 Ai, Koji!!
+1119 Bom, vamos logo!
+1120 Parece até um piquenique!
+1121 ...Logo no meu encontro com a Karin...
+1122 Obrigada por viajar no Fire Kamome! Mostre o seu ingresso, por favor.
+1123 Você usou o ingresso...
+1124 Pode entrar!
+1125 %! Já de volta?
+1126 Hum... Catequina?
+1127 Soube que você derrotou o Green Pork, da Gangue RubberRobo!
+1128 Hã? Como é que você sabe?
+1129 Eu sei de tudo!
+1130 A-ah, é...?
+1131 E boa sorte no papel principal da novela!
+1132 ...Como será que ele sabe até da novela?
+1133 %, hoje foi muito legal! Obrigada por me convidar para a Expo!|Bom, agora eu tenho que fazer o jornal.|Tchau!
+1134 Tá, tchau!
+1135 O Bikkuri Site é enorme!
+1136 Dizem que na Expo Medabot vão estar até os designers de Medabots!
+1137 É a primeira vez que vejo o Fire Kamome! Que lindo!
+1138 Dizem que o Fire Kamome chega ao Bikkuri Site em 30 minutos!
+1139 O Fire Kamome 222 vai partir em instantes.
+1140 O Fire Kamome corre sobre o mar a 400 km/h. É o expresso mais rápido do mundo!
+1141 Ah!! Tem lugar ali!!
+1142 É bem confortável!
+1143 Que velocidade! As nuvens passam tão rápido!
+1144 Onde será que a gente está agora?
+1145 Que Medabots será que vamos ver na Expo?
+1146 Dizem que tem vários eventos lá!
+1147 O Bikkuri Site se divide em três grandes pavilhões.
+1148 Dizem que também dá para ir ao Bikkuri Site de navio.
+1149 Desta vez, quem veio foi o senhor Cutter, o designer de Medabots!
+1150 Incrível! Que rápido!
+1151 Nunca pensei que o Fire Kamome fosse tão rápido!
+1152 Dizem que lá tem sorteio de presentes. Não vejo a hora!
+1153 O lugar é enorme. Tenho que tomar cuidado para não me perder.
+1154 Agora há pouco vi a sombra de um peixão no mar...
+1155 Só na Expo Medabot dá para ver tantos Medabots novos de uma vez só!
+1156 Dizem que lá dá para ganhar peças de Medabot!
+1157 A Expo é legal porque dá para ver muita coisa!
+1158 Sinto muito. Daqui para a frente está reservado.
+1159 Para viajar, nada como um lugar de primeira!
+1160 Como ele anda por levitação magnética, é muito silencioso!
+1161 Quero tirar uma foto. De onde será que fica melhor?
+1162 Ei! Não tem uma coisa no mar desde agora há pouco?
+1163 Ah! O que é aquilo? Vejam! Aquela sombra preta...
+1164 Deixa eu ver... Hã?...Não é uma baleia?
+1165 Que baleia rápida!
+1166 Tem baleia num lugar destes?
+1167 O que será que era?
+1168 Será um monstro marinho?
+1169 Agora que você falou, tem um boato de que há um ser misterioso por aqui!
+1170 Não! É uma baleia! Só pode ser!
+1171 Chegaremos ao Bikkuri Site em instantes. Não se esqueçam dos seus pertences!
+1172 Que Medabots será que vai ter? Não vejo a hora!
+1173 Então este é o Bikkuri Site! Para receber a Expo, só podia ser um prédio enorme!
+1174 É verdade! Que emocionante!
+1175 Bom, e agora, o que a gente vai fazer?
+1176 Cada um vai para onde quiser, é claro! Todo mundo quer ver uma coisa diferente!
+1177 Eu também quero ver tudo com calma. Por mim, está ótimo!
+1178 Decidido! Vamos indo?
+1179 Vou tirar um monte de fotos!
+1180 Ainda não é hora de embarcar.
+1181 Obrigada por viajar no Fire Kamome!
+1182 O Fire Kamome 777 vai partir em instantes.
+1183 Que bom que deu para ver tantos Medabots novos!
+1184 Eu ainda volto à Expo Medabot!
+1185 A Expo Medabot foi muito legal!
+1186 Bom, vamos para casa!
+1187 %! Estava esperando você! Pensei em voltarmos todos juntos! Ué? Cadê os seus amigos? Vá chamar todos, que eu espero!
+1188 %, vamos voltar logo? Estou com uma fome, mas uma fome...
+1189 Pronto! Estão todos aqui? Então vamos para casa?
+1190 Tenho que voltar logo para escrever a matéria do jornal!
+1191 A Expo foi muito interessante!
+1192 Eu já estou é com cansaço...
+1193 Finalmente voltou! %, nós já estamos indo!
+1194 Amanhã o serviço espera a gente!
+1195 Hoje foi muito divertido!
+1196 Apareça na oficina de novo!
+1197 Eu também vou esperar por você!
+1198 Até mais, %! Vamos, Yasu!
+1199 É para já, mestre!
+1200 Vamos para casa também?
+1201 Vamos. Amanhã tem aula...
+1202 Hoje aconteceu tanta coisa...
+1203 Bom, vamos para casa!
+1204 Então, passem bem!
+1205 Vamos para casa também!
+1206 Tá, vamos!
+1207 Com licencinha, visse?
+1208 Pois não?
+1209 Você não viu um menino de cabelo vermelho por aqui, visse?
+1210 Não, não vi.
+1211 Ué? Que estranho, visse? Rintaro, aonde você se meteu...? Muito obrigado, visse?
+1212 O mestre está nos bastidores.
+1213 Ora, se não é o %! Muito prazer em vê-lo!|Vim com o mestre entregar uma mercadoria.|Hã? O mestre? Está nos bastidores!|Ah, já sei! Se for falar com ele, leve isto! Ele vai ficar feliz! Vá logo!
+1214 Conseguiu o "Crachá da Equipe"!
+1215 Que desgraça, %!|Tem uma gente trocando as peças dos Medabots sem permissão! E ainda por cima grudam tudo com cola!|Só pode ser coisa da tal Gangue RubberRobo!
+1216 %! Era mesmo a Gangue RubberRobo!
+1217 Daqui para a frente é a cabine do condutor.
+1218 Aqui são os bastidores.
+1219 Ei, não pode! Daqui para a frente, só entra quem tem o Crachá da Equipe.|Você tem o Crachá da Equipe? Se tiver, mostre.
+1220 Senhoras e senhores, chegou a hora! Com vocês, a nossa atração principal: o senhor Cutter!
+1221 Oinc... Senhoras... e senhores... Bzzt! Eu sou... Circle... Cutter... Cutter... Cutter...!
+1222 Bem, senhor Cutter, pode responder às perguntas do público?
+1223 Eu! Eu!
+1224 Pois não, a mocinha ali!
+1225 Senhor Cutter!|O senhor é famoso por trabalhar muito rápido, não é?|Quanto tempo leva para criar um design?
+1226 Do... do... Dois meses... Duas semanas... Dois dias... Duas horas... Vinte minutos... Vinte minutos... Dois minutos... Dois segundos... Dois segundos... Bzzzt!
+1227 Só dois segundos?
+1228 E-ei, você!
+1229 Peraí, mano! Esse aí é falso, mano!! Foi ele que transformou os Medabots em Medarruins, mano!|Vem!! Kantaroth!!
+1230 Agora mostra quem você é, mano!
+1231 Grrrrr...!
+1232 Oinc! Oinc, oinc, oinc! Que sufoco, oinc!|Então você descobriu o meu disfarce, oinc!|Eu até ia te elogiar, mas mudei de ideia, oinc!
+1233 Seu vilão!! Cadê o senhor Cutter de verdade, mano?!
+1234 Nós pegamos ele, oinc!
+1235 Eu vou acabar com você, mano!! Vem medalutar comigo!!
+1236 Não quero, oinc!! Toma!!
+1237 Uau! Kantaroth! Kantaroth!!
+1238 Oinc! Oinc, oinc, oinc! Por um bom tempo esse Medabot não se mexe, oinc!! E agora eu fujo, oinc!!
+1239 A Gangue RubberRobo de novo?!
+1240 Vamos atrás dele, rápido!
+1241 Apareceu a Gangue RubberRobo!
+1242 %! Você tem que salvar o senhor Cutter!
+1243 Vou ver o Circle Cutter! O meu coração está disparado!
+1244 Que horror! Vou fugir!
+1245 Hã? Já passou o perigo?
+1246 Eu adoro os designs dele!
+1247 Uma gente esquisita tomou o salão de eventos!
+1248 Que bom que o senhor Cutter está bem!
+1249 O senhor Cutter faz designs muito divertidos!
+1250 Fujam! Fujam!
+1251 Eu vou pegar um autógrafo do senhor Cutter!
+1252 Ai, ai... As minhas pernas não se mexem...
+1253 Disseram que ia ter um evento. Será que demora?
+1254 Tenho que fugiiir!
+1255 Que medo...
+1256 Ei, ei, o que vai ter aqui?
+1257 Ei, ei, já começou?
+1258 Ei, ei, já acabou?
+1259 No caminho para cá, encontrei uma gente esquisita!
+1260 Eu não tenho nada a ver com isso! É verdade! Viu? Viu?
+1261 Agora há pouco tinha uns esquisitos na frente do estande!
+1262 Onde está o senhor Cutter de verdade?!
+1263 Rintaro... Ainda não te achei, visse?
+1264 Rintaro! Finalmente te achei, visse?!
+1265 O evento virou uma bagunça!
+1266 Você tem o Crachá da Equipe! Pode entrar, pode entrar!
+1267 Daqui para a frente, só entra quem tem o Crachá da Equipe.|Você não tem, não é?
+1268 A palestra já vai começar.
+1269 Nossa! Achei que ia ser um desastre!
+1270 Medabot também precisa ter um bom design!
+1271 Que ar puro aqui fora!
+1272 Agora há pouco tinha um gordo reclamando dos designs!
+1273 Eu adoro os Medabots da marca Cutter!
+1274 Senhor %! Muito obrrigado porr antes! Porr favorr, aceite isto!
+1275 Conseguiu a medalha "Cavaleiro"!
+1276 Oh! Parrece que esta medalha você já tem!
+1277 Uau! Muito obrigado!
+1278 Senhor %! Muito obrrigado porr antes!
+1279 O evento virou uma bagunça!
+1280 Não tem lugar, estou de pé. Troca o seu lugar por isto?
+1281 Lugar? Hahaha... É brincadeira!
+1282 Ninguém passa por aqui até acharmos quem mexeu nos Medabots!
+1283 %! Já vai começar!
+1284 %! Faça alguma coisa, rápido!
+1285 Vou entrevistar o senhor Cutter até cansar!
+1286 Apareceu a Gangue RubberRobo!|%! Salve logo o senhor Cutter!
+1287 Vamos ouvir o senhor Cutter! Que emoção!
+1288 Kantarooth! Não desgruda, mano!
+1289 Ufa! O meu Medabot voltou ao normal, mano! Cadê aquele cara, mano?
+1290 Eu já derrotei ele!
+1291 Hã?! É sério, mano?! Você é demais, mano!!|Eu sou o Rintaro Namishima! Prazer, mano!
+1292 Eu sou o %. O prazer é meu!
+1293 Opa! Já é tarde, mano! Tenho que voltar logo, senão o presidente do clube briga comigo!! A gente se vê! Aí vamos medalutar, mano!
+1294 Quem enfrenta o senhor Green Pork se machuca, robô!
+1295 Silêncioooo!!|Eu sempre quis dizer isso, robô!
+1296 Nós só queremos o Cutter, robô!
+1297 ...Robô? A gente já não se viu em algum lugar, robô?
+1298 O senhor Green Pork é forte, robô!
+1299 Ora, você é amigo do Rintaro?|Então fique com isto!
+1300 Conseguiu a peça de cabeça:/"Peso do Corpo"!
+1301 Conseguiu a peça de braço direito:/"Machado Leve"!
+1302 Conseguiu a peça de braço esquerdo:/"Grande Machado"!
+1303 Conseguiu a peça de pernas:/"Perna Kintaro"!
+1304 Aonde será que foi o Rintaro...?
+1305 Este é o Pavilhão Leste do Bikkuri Site.
+1306 O que foi?
+1307 Alguém aprontou com o meu Medabot!
+1308 Aprontou como?
+1309 Trocaram as peças e grudaram com cola! O meu Doggy...
+1310 Que maldade! Quem será que fez isso...?
+1311 Um tal de Rintaro está atrás do culpado, mas ainda não pegou! Quando eu puser as mãos nele, vou fazer picadinho!!
+1312 Droga!! O meu Doggy!!
+1313 Tch! Seja quem for, não vou perdoar!|Ninguém mexe com o nosso Clube de Medabots!
+1314 Aonde o Rintaro se meteu, visse...? Ai, ai...
+1315 O meu Dondogu virou um dogu esquisito, visse?!
+1316 Então o culpado era a tal Gangue RubberRobo, visse? Quem será essa gente, visse?
+1317 Sim! Uma medaluta, não é? Então, boa sorte!
+1318 Parabéns! O seu prêmio é uma medalha!
+1319 Conseguiu a medalha "Kappa"!
+1320 Ora! Parece que esta medalha você já tem!
+1321 Até os Medabots serem consertados, não haverá prêmios.
+1322 Que pena! Tente outra vez!
+1323 É um prêmio por pessoa em cada pavilhão.
+1324 Este é o Pavilhão Oeste do Bikkuri Site.
+1325 Ah, por que logo eu tenho que procurar o Rintaro?|Num lugar tão grande, não há como achar!!
+1326 Ah! Por que até a minha Olivia virou um Medarruim?!
+1327 Vim até aqui e nem tive tempo de ver nada. Que perda de tempo!
+1328 Uaaau! Incrível! Queria medalutar com um Medabot destes!
+1329 %! Uns esquisitos trocaram as peças dos Medabots da Expo!
+1330 Tem Medabots para todo lado! É mesmo uma Expo Medabot!
+1331 Koji, estou com medo...
+1332 Parabéns! O seu prêmio é um Tinpet!
+1333 Este é o Pavilhão Sul do Bikkuri Site.
+1334 Fui procurar o Rintaro e quem se perdeu fui eu, urso...
+1335 Ele virou um ursinho tão feio, urso...
+1336 Buá! Não quero mais me perder, urso!
+1337 %! Esta peça é incrível! A defesa é altíssima!|Contra esta peça, talvez até você perca, %!
+1338 %!|A Gangue RubberRobo mexeu nos Medabots agora há pouco!
+1339 Parabéns! O seu prêmio são peças de Medabot!
+1340 Conseguiu a peça de cabeça:/"Raio Kappa"!
+1341 Conseguiu a peça de braço direito:/"Bomba Pepino"!
+1342 Conseguiu a peça de braço esquerdo:/"Bomba de Lótus"!
+1343 Conseguiu a peça de pernas:/"Coral"!
+1344 Opa! Se não é o %! Que bom que você veio!|Eu também acabei de chegar para entregar uma mercadoria! E aí, está vendo os Medabots?
+1345 São mesmo incríveis!
+1346 Demais, não é? Hã? São demais!|Quem fez o design destes Medabots foi o Circle Cutter, uma pessoa muito famosa! Quero apresentar você a ele, mas ele ainda não chegou.|Que tal dar mais uma volta e depois voltar aqui?
+1347 O senhor Cutter ainda não chegou! O que será que houve?
+1348 O senhor Cutter está meio esquisito...
+1349 %! O senhor Cutter finalmente chegou!|Senhor Cutter, tem um minutinho?|Este é o % de quem eu falei!
+1350 Muito prazer... Senhor %... Eu, Cutter... Cutter... Cutter... É o meu nome... Eu faço o design... design... design... dos Medabots...
+1351 Os seus designs são muito legais, senhor Cutter!
+1352 Obrigado... Que bom que você gostou... Que sufoco... Oinc!
+1353 Hã? Oinc? O que foi?
+1354 Bem, preparar... Preparar... Tenho que me preparar... Com licença...
+1355 Daqui a pouco vai ter a palestra do senhor Cutter.|%, por que não vai assistir?
+1356 Não pode! É proibido entrar por aqui!
+1357 Seus malditos! Para onde levaram o senhor Cutter?!!
+1358 V-você é aquele velho teimoso!!|Que ótimo! Você também vem com a gente, robô!
+1359 Mestre!
+1360 Opa, %!|Desculpe!|Parece que eles pegaram o senhor Cutter!
+1361 Xi!! É ele de novo!!
+1362 O que é que vocês querem, afinal?!!
+1363 Oinc! Oinc! Oinc! A Expo Medabot agora é da Gangue RubberRobo, oinc! E todos os Medabots do Bikkuri Site vão ser nossos! Oinc, oinc, oinc!|O senhor Cutter vai para a Base RoboRobo criar comigo os Medabots RoboRobo, oinc!
+1364 E este aí, quem é, oinc?
+1365 É um tal de %, um chato que vive nos atrapalhando, robô!
+1366 Foi você, %, que derrotou o Red Makkou, oinc?|Perder para uma criança... O Red Makkou não é de nada, oinc!
+1367 Vocês estragaram os Medabots da Expo|e agora querem sequestrar o senhor Cutter! Eu não vou deixar! Venha medalutar comigo!!
+1368 Medalutar eu não quero, oinc!
+1369 Hã?
+1370 Eu odeio medalutas, oinc! Por isso vou fugir, oinc!
+1371 Mestre! Eu vou atrás deles!|O senhor conserta os Medabots da Expo!
+1372 Certo! Deixe comigo! Tome cuidado, %!!
+1373 Sim, pode deixar!
+1374 Medabot feio é Medarruim, robô!
+1375 O gosto do senhor Green Pork é o máximo, robô!
+1376 Uau! Quantos Medabots, robô! Eu quero, robô!
+1377 O bom gosto do senhor Green Pork, robô!
+1378 Nem precisava trocar as peças, robô... Que cansaço, robô...
+1379 Por que este lugar é tão grande, robô?
+1380 Estamos trocando as peças conforme o gosto do senhor Green Pork, robô!
+1381 Vou me esforçar pelo senhor Green Pork, robô!|Quem é ele? É um chefe muito, muito importante da nossa gangue, robô!
+1382 O senhor Green Pork disse que Medabot tem que ser bonito, robô!
+1383 Acho que assim como está já é bom, robô.
+1384 Tanto faz, mas este lugar é grande demais!
+1385 Uma gente esquisita trocou as peças sem permissão!
+1386 O que foi aquilo? Quem eram aqueles caras?
+1387 Que Medabot bonito!
+1388 Que Medabot feio!
+1389 Me apaixonei por aquele braço direito!
+1390 Acho aquele braço esquerdo ruim!
+1391 Tem uma broca! Homem que é homem gosta de broca!
+1392 Tiraram a broca! Buá, buá, buá...
+1393 Os três pavilhões estão dando prêmios!
+1394 Não é hora de juntar peças!
+1395 Quando será que vão lançar aquele Medabot?
+1396 Com um design destes, eu não compro...
+1397 Que tipo de ataque será que aquela peça faz?
+1398 Uns esquisitos disseram que era feio e levaram as peças! As peças!
+1399 Seria prático ter um destes em casa!
+1400 Em casa eu não quero.
+1401 É um Medabot do tipo leve!
+1402 Um gordo trocou as peças sem permissão!
+1403 Quantos Medabots! Só podia ser aqui!
+1404 O que são aquelas pernas?
+1405 Aquele braço é do tipo corpo a corpo!
+1406 De que tipo é aquele braço???
+1407 Xi! Esta peça é do tipo "À Prova d'Água"!
+1408 A peça perdeu a habilidade...
+1409 Com esta peça dá para usar "Gravidade"?
+1410 Esta peça é de "Rastreio"?
+1411 Esta peça tem um "Rastreio" ótimo!
+1412 Esta peça tem um "Rastreio" péssimo!
+1413 Ah! Que Medabot fofo!
+1414 Aquele Medabot tão fofo... Que tristeza...
+1415 Um Medabot para usar no mar? Ótimo para passear!
+1416 Um Medabot que não serve em lugar nenhum? Para que isso?
+1417 Que combinação equilibrada!
+1418 Que combinação desequilibrada!
+1419 Que braço forte... Ah! Mas demora demais para "Carregar"!
+1420 Que braço fraco...
+1421 Com este "Mirar", o Medabot daquele cara já era... Hehehe...
+1422 Com esta peça não ganho do Medabot daquele cara...
+1423 Com este "Anular", o ataque daquele cara já era... Hohoho...
+1424 Com esta peça, o ataque daquele cara...
+1425 Que demais! Que lindo! Irado!!
+1426 Que Medabot mais feio!!
+1427 Com licença! Eu queria um folheto deste Medabot.
+1428 Com licença! Este Medabot está esquisito!
+1429 A "Blindagem" daquela peça é altíssima!
+1430 A "Blindagem" daquela peça é baixíssima!
+1431 Este Medabot é do tipo que ressuscita! Anotado, anotado!
+1432 Este Medabot não faz nada? Por quê?
+1433 Aquele Medabot é inspirado num animal!
+1434 Aquele Medabot é inspirado em quê?
+1435 Quero aquela peça!
+1436 Aquela peça eu não quero!
+1437 Que Medabot de nome bonito!
+1438 Que Medabot de nome feio!
+1439 Que... Que Medabot mais lindo!
+1440 Que... Que Medabot mais esquisito!
+1441 Que potência a desta cabeça!
+1442 Esta cabeça não tem potência nenhuma!
+1443 Gosto do design daquele Medabot!
+1444 Odeio o design daquele Medabot!
+1445 Ainda não é hora de embarcar no Jet Bus.
+1446 Venha me pegar, oinc! Que lento, oinc! Que molenga, oinc! Vou fugir de novo, oinc!
+1447 Até onde você vai fugir?!
+1448 Puf, puf... Que insistente, oinc... Mas... Puf, puf... É aqui que eu me despeço, oinc!!
+1449 Ah! O que é aquilo?
+1450 É o Submarino RoboRobo, design meu, oinc! Lindo, oinc!! É naquela beleza que eu vou fugir, oinc! Oinc! Oinc! Oinc!
+1451 ......
+1452 O que foi, oinc? Pode se espantar, oinc!
+1453 Que feio!
+1454 Oinc?!
+1455 Se é um submarino, por que tem cara de porco?
+1456 Oinc!! É lindo, oinc! Não é feio, oinc!
+1457 Agora eu fiquei uma fera, oinc!! Vou acabar com você, oinc! Vamos medalutar, oinc!!
+1458 Aaah! Perdi, oinc!!
+1459 Devolva o senhor Cutter!
+1460 Que raiva, oinc! Um dia você ainda vai dizer que eu desenho bem, oinc!
+1461 Você me paga, oinc!
+1462 Ah! Ei! Me deixem entrar, oinc! Eu ainda estou aqui fora, oinc!
+1463 Muito obrrigado!
+1464 De nada! O senhor se machucou?
+1465 Tudo bem comigo! Como é o seu nome??
+1466 Eu me chamo %.
+1467 Oh, senhor %!|Grraças ao senhor %, a Expo vai voltarr ao norrmal! Oh! Já sei! Parra agrradecer, eu dou isto!
+1468 Conseguiu o "Passe Livre"!
+1469 Com ele, você pode virr à Expo a qualquerr hora!
+1470 Posso mesmo?
+1471 Sim, é verrdade verrdadeirra!
+1472 Muito obrigado!
+1473 Agora eu vou ajudarr no pavilhão!|Adeus, senhor %!
+1474 Bom, também vou para casa...
+1475 Bom! Muito bom! É o máximo!|Este ângulo! Que tomada! De verdade, meu!
+1476 ???
+1477 Eu? Quer saber quem eu sou? Quer mesmo? Eu sou o Kanamen, diretor de TV! De verdade, meu!
+1478 Diretor de TV?
+1479 Isso! O meu trabalho é fazer programas de TV bem legais! De verdade! Olha, estou fazendo um chamado "Henry, o Medalutador"!
+1480 "Henry, o Medalutador"?
+1481 Isso, meu! E eu estava quebrando a cabeça para achar o ator do Henry, de verdade!|Bem nessa hora eu vi você medalutando com aqueles esquisitos!|O menino que enfrenta a organização do mal! As suas armas: a coragem e o Medabot!|Mas, diante do plano terrível do inimigo, ele não tem chance!|Só que o menino se levanta! E, com o Medabot, busca a vitória! Que demais!
+1482 E-então... Esse papel...?
+1483 Isso mesmo, meu! O papel principal é seu, %! Está decidido! Que tal?
+1484 Quêêêêêê?! É sério?! N-não é um sonho?!
+1485 Não é sonho, não! Eu quero que você faça o Henry! Topa?
+1486 ...E-e agora?
+1487 Ainda na dúvida! Ainda na dúvida! Diga logo que sim!
+1488 Hummmm...!|Eu topo!
+1489 É isso aí! É assim que se fala!|%, desculpe pedir isso,|mas você pode ir amanhã à Medal TV?
+1490 Tá bom!
+1491 Lá eu explico tudo!|Então, conto com você, %! De verdade, meu!
+1492 Eu, o personagem principal de uma novela... Ainda não acredito...
+1493 Eu ouvi! Eu ouvi! É um superfuro!!
+1494 Ah! Erika!
+1495 Uma novela com o % no papel principal!|Acho que até eu fiquei mais animada do que você!|Vou contar para todo mundo agora mesmo!!
+1496 Será que a Erika vai pôr isso no jornal da escola de novo...?
+1497 Ah, Catequina!
+1498 ...Como será que ele sabe até da novela?|Que sujeito misterioso...
+1499 Garoto! Ficou mais forte nas medalutas?
+1500 Volte sempre!
+1501 O banheiro não é por aqui, robô!
+1502 Vamos atrás deles, rápido!
+1503 Bom, vou buscar a Erika.
+1504 Olá, %!
+1505 Ué, você é aquele que me deu o mapa...
+1506 Eu sou o Catequina!|A propósito, me pediram para entregar isto a você, %! Tome!
+1507 Conseguiu a peça de cabeça:/"Antena"!
+1508 Conseguiu a peça de braço direito:/"Sabre Samurai"!
+1509 Conseguiu a peça de braço esquerdo:/"Marreta Pim-Pom"!
+1510 Conseguiu a peça de pernas:/"Atacante"!
+1511 Até mais!
+1512 O Catequina é gente boa!
+1513 Conseguiu a medalha "Coelho"!
+1514 Por hoje já acabou!

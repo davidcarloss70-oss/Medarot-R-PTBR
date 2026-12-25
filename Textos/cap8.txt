@@ -1,0 +1,357 @@
+3088 %! Se quiser a Pedra da Medalha de volta, venha ao pátio da escola!
+3089 Ah, espere! Catequina!
+3090 %, cadê ele?!
+3091 Disse para ir ao pátio da escola!
+3092 Certo, vamos!!
+3093 Muito bem! Agora, com as "Asas do Vento"...|Ué?! As "Asas do Vento" estão quebradas!!|Droga! Será que foi aquele raio estranho?!
+3094 Vamos deixar o estádio com o professor!|Tenho que ir logo para o pátio!
+3095 A cidade está meio agitada!
+3096 Este é o centro do mundo dos Medabots!
+3097 O meu Medabot está com defeito...
+3098 Alguém saiu correndo para lá!
+3099 Dizem que a obra desta região dá em algum lugar!
+3100 Será que eu também entro na Gangue RubberRobo?
+3101 Quem diria que o culpado era o Catequina!
+3102 Que peças será que estão na moda agora?
+3103 Onde está o Catequina...?
+3104 Hehehe, estava esperando você, tá-rá!
+3105 Garoto! Vim agradecer pelo outro dia, sabe?
+3106 Os Caçadores de Medalhas!!
+3107 Se a gente desistir assim, o nosso orgulho de Caçadores de Medalhas não perdoa, tá-rá!
+3108 Que peninha! Desta vez vamos levar todas as suas medalhas!|Vamos lá! Tudo pronto?!!
+3109 P-perdemos de novo...
+3110 Aaai! Perdão!
+3111 Onde está o Catequina?
+3112 E-eu conto, tá-rá... Eu conto, mas deixe a gente ir, tá-rá!|Esse Catequina está na base da Gangue RubberRobo...
+3113 Uau!! Tá-rá!!
+3114 P-por quê?! Nós não estamos do mesmo lado?!
+3115 Traidores! Não preciso mais de vocês!!
+3116 Socor... Aaah!!
+3117 O q-que foi isso?! Uma coisa parecida com uma flecha acertou os Caçadores de Medalhas...
+3118 Ei! Aguentem firme!
+3119 Espereee!
+3120 Quem é que vai esperar?!
+3121 Uau! O que é isso?!
+3122 Xi!! O %!!
+3123 Erika! Koji e Karin também!
+3124 Vimos ela falando com o tal do Catequina!
+3125 Ah! Lembrei! É a Pink Duck!
+3126 D-descobriram?!
+3127 Ah! Tem gente caída aqui!
+3128 Parece que eles só estão dormindo!
+3129 Mas por que logo aqui...?
+3130 De repente, uma coisa parecida com uma flecha caiu do céu...
+3131 É o T-Terakado...
+3132 Terakado?
+3133 É o satélite que vigia as medalutas ilegais!|Com o poder da Pedra da Medalha, agora ele obedece à Gangue RubberRobo!
+3134 Hã? Então por que ele atacou os próprios aliados?
+3135 E-eu não sei...
+3136 Mentira!!
+3137 Se não disser a verdade, vai se machucar!!
+3138 Uh...
+3139 Aaaah!!
+3140 Uau!! De novo!
+3141 S-senhor Medal God!! P-por quê...?!
+3142 Pink Duck!! Aguente firme!!
+3143 E-eu já não tenho salvação...|Só entrei na Gangue RubberRobo porque disseram que iam comprar um monte de coisas para mim... E deu nisso...
+3144 Pink Duck!! Diga só uma coisa!!|Onde está o Catequina?!
+3145 Humpf... %, até onde vai a sua bondade?|Até parece que eu vou contar...
+3146 Por favor! A Pedra da Medalha não pode ficar nas mãos do mal!!
+3147 .........|Nunca conheci ninguém como você...|Está bem, eu conto.|Ele está na base da Gangue RubberRobo!
+3148 Na base da Gangue RubberRobo?!
+3149 Isso. Ela fica embaixo desta escola. A entrada fica dentro da Bologna...
+3150 Embaixo da escola?! Desde quando...?
+3151 Mas na base tem um monte de gente da Gangue RubberRobo, e os outros chefes também devem estar lá...|Você não vai voltar inteiro... Ploft...
+3152 Pink Duck!!
+3153 Não acredite nela tão fácil, %!
+3154 Isso mesmo! Afinal, ela é da Gangue RubberRobo!
+3155 Eu acho que ela está dizendo a verdade.
+3156 Tenho que achar o Catequina o quanto antes! Eu vou até lá!
+3157 Entendi! Então deixe eles com a gente!
+3158 %, recupere a Pedra da Medalha e trate de voltar!!
+3159 %! Tome cuidado!
+3160 Pessoal!!
+3161 Vocês se machucaram?
+3162 Ah...
+3163 Ainda estou meio tonta...
+3164 Não, está tudo bem!|O Fantasma levou a gente para um lugar seguro!|Ele era mesmo gente boa!
+3165 Entendi...|Ué? Não estou vendo o Fantasma...
+3166 Deve ter ido embora.|A propósito, %!... Por que a escola flutuou?
+3167 A base da Gangue RubberRobo... levou a escola em cima... e... flutuou...
+3168 É sério?!
+3169 Não acredito... E onde está essa base agora?
+3170 Já afundou!
+3171 Ah...... Não aguento...|Não entendo mais nada...
+3172 Karin, você está bem?
+3173 É melhor você descansar um pouco.
+3174 Vou fazer isso...
+3175 %! Parece que acabou, não é?
+3176 Ah, doutor! Mas o professor Jick ainda está lá dentro...
+3177 Ora, não se preocupe!
+3178 Vejam! Olhem ali!
+3179 Professor!
+3180 %! Você conseguiu escapar!
+3181 Jick, você está muito machucado! Temos que cuidar disso!
+3182 Não, isto não é nada...|Mas a Pedra da Medalha ainda está dentro da base...
+3183 Jick! É melhor que uma coisa dessas não exista. Vamos deixá-la dormir no fundo da terra!
+3184 Desculpem por tudo isso...|Fantasma, e o meu irmão e os outros?
+3185 Já foram capturados.
+3186 Entendi... O meu irmão vai ter que pagar pelo que fez...|%, você foi incrível... Obrigado!
+3187 Que nada...
+3188 Jick! Vamos voltar à sede e cuidar de você!|Fantasma! Leve o Medal God e os outros ao Corpo Select.
+3189 Invadiiir! Onde estão os bandidos?!
+3190 Sigam o capitão!
+3191 Só chegaram agora... Que caras de pau...
+3192 É verdade... Bem, vamos deixar o Medal God e os outros com eles.
+3193 Sim, vamos!
+3194 Então, %, nós já vamos!
+3195 Jick, Fantasma, vamos?
+3196 Vamos também!
+3197 Vamos!
+3198 Então, % e Erika, nós já vamos.
+3199 Até a próxima vez eu vou melhorar e ganhar de você! Prepare-se!
+3200 Tá, vou esperar!
+3201 Então, passem bem!
+3202 Tchau, tchau!
+3203 %, obrigada por me salvar!
+3204 Não foi nada! Só fiz o que tinha que fazer.
+3205 %, você não ficou mais corajoso do que antes?
+3206 S-será...?
+3207 Eu gosto de quem é corajoso!
+3208 ...Smack!
+3209 Brincadeirinha!!
+3210 E-Erika...
+3211 !!!!!|U-um terremoto?!
+3212 Ah!! A e-escola!!
+3213 A Erika e os outros estão na escola...!! Será que aquilo é a base da Gangue RubberRobo?!|Se isso também for coisa da Pedra da Medalha...!!|Tenho que achar logo o Catequina!!
+3214 !!!!!|A b-base...
+3215 Será que a Erika e os outros estão bem?!
+3216 A e-escola... Ai, ai, ai...
+3217 S-será que eu estava sonhando?
+3218 Mas as crianças estão dentro da escola!
+3219 Estou ficando meio tonto...
+3220 Mas que coisa! A escola...
+3221 Vi uma coisa que não devia ter visto!
+3222 Daqui para a frente é a Medal TV.
+3223 O que vai ser dos alunos?!
+3224 Tirei fotos de tudo!
+3225 Temos que avisar logo o Corpo Select!
+3226 Ainda existe muita coisa misteriosa neste mundo!
+3227 Desse jeito, a escola pode cair a qualquer hora!
+3228 Calma! Tenham calma!
+3229 Destruíram a fábrica de doces!
+3230 E agora, o que vai ser de nós?
+3231 É uma maldição! Só pode ser!
+3232 Que paz, senhor!
+3233 Que desgraça! E agora?
+3234 Ainda estou t-tremendo, senhor!
+3235 %! Já voltou?
+3236 %! O q-que é isso?!
+3237 Parece que é a base da Gangue RubberRobo!|Vou salvar a Erika e os outros!
+3238 O quê?! Você vai até lá?!|Espere aí! Não vou deixar você ir sem mim! O papai vai junto...
+3239 Não se preocupe! Eu sou um Hipermedalutador!
+3240 Quer dizer que... Você ganhou, %?
+3241 Ganhei! Então não se preocupe!
+3242 %, você ficou forte de verdade!|Certo, então tome muito cuidado!
+3243 %, você ficou forte de verdade! Tome muito cuidado!
+3244 %, a escola voltou ao normal!!
+3245 %! Já voltou?
+3246 %! A escola...!
+3247 Espere aí! É perigoso!|Tinha uma gente vestida de um jeito estranho por aqui... A mamãe está preocupada...
+3248 Não se preocupe! Fique dentro de casa!
+3249 %... E eu que achava que você ainda era uma criança... Não faça nenhuma loucura, viu?!
+3250 %! Você não se machucou?!
+3251 %! O que está acontecendo?!
+3252 Parece que é a base da Gangue RubberRobo!|Vou salvar a Erika e os outros!
+3253 Quê?!! A Erika está lá?!
+3254 %, por favor!! Salve a Erika!!
+3255 %, a Erika está bem?
+3256 Agradecemos a todos os clientes por todo este tempo!//               Bologna
+3257 A entrada da base é aqui dentro! Muito bem!
+3258 Vem, $!!
+3259 $! Derrube a porta!!
+3260 Certo! Vamos lá!!
+3261 Tenho que deter logo o Catequina!
+3262 Você achou um "Tinpet Masculino"!|Quer pegar?/ Pegar!/ Deixar!*
+3263 Você achou um "Tinpet Masculino"!|Mas você já tem 9 Tinpets e não pode pegar mais!!|O Tinpet ficou para trás...
+3264 Muito bem, você chegou até aqui, moleque!
+3265 Onde está o Catequina?!
+3266 Deixe todos os seus Medabots aqui e eu conto!
+3267 Não!!
+3268 Então vou tomar à forçaaaa!!
+3269 Grr!! Que ousadiaaaa!|Então vou usar o meu trunfoooo! Senhor Medal God, me dê o seu podeeer!!
+3270 O q-que é isso?!
+3271 Uahahaha! Não se assuste, moleque!|Desta vez quem ganha sou euuuu!|Sinta a força destas medalhas, muitas vezes mais poderosaaaas!!
+3272 Uaaah!!|Nem com as medalhas reforçadas eu ganhoooo?!!|Q-quem é você, afinal...? Senhor Medal Gooood...... Ploft...
+3273 Hum... Então o Red Makkou foi derrotado...|Mesmo com as medalhas reforçadas pela Pedra da Medalha|ele não ganhou...?|As medalhas ficaram mais fortes, mas ele era um medalutador de segunda!|Só que aquele moleque ainda vai demorar para chegar até aqui...|Certo!! Apressem a decolagem da base!!
+3274 O Catequina está mais para cima!
+3275 Xi!|Se você está aqui, é porque o Red Makkou foi derrotado, oinc!! Senhor Medal God!! Socorro, oinc!!
+3276 Agora eu não tenho mais medo de você, oinc! Vai pagar por tudo até hoje, OINC!!
+3277 OINC!! Já era, oinc!!
+3278 O Green Pork também não deu conta...|E então, Catequina? Como vai a decolagem da base?
+3279 Está quase pronta!|Só falta colocar a Pedra da Medalha, que é a fonte de energia!
+3280 Entendi! Só falta um passo para a nossa ambição!|Conto com você, Catequina!
+3281 Deixe comigo!!
+3282 Vamos, tenho que correr!!
+3283 %! Eu estava esperando você!
+3284 Hã? E-esperando por mim?
+3285 Me pediram para entregar isto a você! Aqui está!
+3286 Uau! Posso mesmo? Muito obrigado!
+3287 Bom, eu tenho que correr! Tchau!
+3288 Ué, é só um caixão... Que mau gosto!
+3289 O que foi que você disse, yes...?|Quem fala mal da minha cama não tem perdão, yes!
+3290 Uau! Apareceu!! Você é o Silver Bath!!
+3291 Eu sou o Silver BAT, yes!! Agora eu fiquei bravo, yes!|Senhor Medal God! Dê o poder da Pedra da Medalha às minhas medalhas, YES!!
+3292 Agora não adianta pedir desculpas, yes!|Vou mostrar como eu sou diferente dos outros chefes, yes!!
+3293 Não... Não pode ser... yes...... Ploft...
+3294 Será que... Ele não m-morreu, não é?
+3295 Ei! Está vivo...?|Ufa, parece que só desmaiou!
+3296 Eu sabia que você viria!
+3297 Essa voz...
+3298 Nos encontramos de novo! Eu sou o Medal God, o comandante da Gangue RubberRobo!
+3299 Onde está o Catequina?!!
+3300 O Catequina? Não sei...|Mas que maravilha... É realmente uma maravilha!|Se você e eu unirmos as forças, dominar o mundo não será só um sonho!|E então? Não quer entrar para a Gangue RubberRobo? Será muito bem-vindo!
+3301 N-não, obrigado!
+3302 Você vai ganhar uma mesada bem gorda! Nem assim?
+3303 Devolva logo a escola!!
+3304 Não quer mesmo...? E se eu disser que não devolvo a escola?
+3305 A-aí eu acabo com você!
+3306 Hehehe! Você quer me derrotar? Muito bem!
+3307 Veja isto...|Não são os seus queridos amigos?!
+3308 Erika! Koji! Karin!! Maldito!!|O que você vai fazer com eles?!
+3309 Isso mesmo! O Terakado agora está nas minhas mãos!|Você entende o que isso quer dizer, não é?
+3310 D-droga! Que covardia!!
+3311 Hum! Vou tomar isso como um elogio!
+3312 Se você ajudar a nossa gangue, %,|os seus amigos não vão se machucar...
+3313 Grr.........
+3314 A Gangue RubberRobo é uma maravilha! Dá para aprontar à vontade!!
+3315 N-não!! Eu nunca vou entrar para a Gangue RubberRobo!!
+3316 Entendi. Então não liga para o que vai acontecer com os seus amigos!|Bem, quem vai levar o primeiro dardo...?
+3317 M-maldito...
+3318 Uau! O controle do Terakado!|Q-quem é?!
+3319 Conservado em temperatura ambiente, embrulhado em amor!|O medalutador mais picante de todos, o Fantasma Renegado, acaba de chegar!|%, o Terakado não pode atacar agora! Derrote o Medal God já!!
+3320 V-você é...! C-certo!! Vamos lá!!
+3321 Que ousadia!! Vou acabar com você!!
+3322 ISSO AÍ!! Derrotei o chefe da Gangue RubberRobo!!
+3323 Q-q-que força! Nem o reforço da Pedra da Medalha dá conta?!!
+3324 Graaaaaah!!
+3325 Uau!!|O Medal God...!!
+3326 Parece que era falso!
+3327 Falso?
+3328 Isso, igual ao robô do Henry...
+3329 Então onde está o verdadeiro?
+3330 Deve haver outra sala.|Bem, eu já vou! Adeus!
+3331 Outra sala?
+3332 Ah, espere!
+3333 Ah, tem uma entrada aqui!!
+3334 Professor Jick?!
+3335 Pare com isso, por favor! Ir para a Galáxia das Medalhas...!
+3336 Não quero ouvir!
+3337 Em cima desta base está a escola!|Você vai envolver crianças que não têm culpa de nada?!|Irmão! Pense bem!!
+3338 Calado! Eu não sou mais seu irmão!|Eu sou o Medal God, o comandante da Gangue RubberRobo!!
+3339 E-entendi! Pelo visto, não adianta mais falar com você! Então vou ter que impedi-lo à força!!
+3340 Ora! Quer resolver isso numa medaluta?|Muito bem! Eu aceito!!
+3341 Eu não posso perder!!
+3342 Nem eu!!
+3343 %...
+3344 O senhor está bem?
+3345 Estou, mais ou menos...
+3346 Professor... É verdade? O Medal God é o seu irmão?
+3347 %! Quem diria que você conseguiria chegar até aqui!
+3348 Medal God! Um medalutador de verdade luta de forma justa...
+3349 Que saudade dessas palavras!|Houve um tempo em que eu também me orgulhava de ser chamado de Hipermedalutador.
+3350 ...Você era um Hipermedalutador...?
+3351 É natural o seu espanto! Bem, já faz muito tempo!|Assim como você, eu venci o Torneio Hiper Medabot! E quem você acha que foi o meu adversário na final?|O meu irmão mais novo, este aí!
+3352 O professor Jick...?
+3353 Isso! E valia o cargo de presidente da empresa dos Medalutadores! O Jick era forte, é verdade! Mas eu venci! Venci o meu irmão!|Só que as pessoas à nossa volta...!|Ficaram do lado do Jick, que perdeu! Ninguém me elogiou... Ninguém! Teve até quem dissesse que era melhor eu ter perdido!|E, para mostrar a eles quem eu sou, trouxe a Gangue RubberRobo de volta!
+3354 Isso foi porque você queria usar os Medabots para o mal!!
+3355 Fazendo isso, ninguém vai aplaudir você!!
+3356 Hum, talvez não...|Catequina!
+3357 Faça a base decolar!
+3358 N-não! Não deixe o Catequina ir!|Se a base decolar, a escola que está em cima vai ser destruída!!
+3359 Quê?!! É verdade?!
+3360 O foguete está pronto para o lançamento. A partida será em 30 minutos.|Todos os tripulantes devem fazer os preparativos imediatamente.|Repetindo: faltam 30 minutos para o lançamento do foguete.|Todos os tripulantes devem fazer os preparativos imediatamente.
+3361 Jick! Eu venci!
+3362 Não adianta mais falar com o meu irmão!|%! Derrote o meu irmão... não, o Medal God!
+3363 T-tá bom!
+3364 Hum! Seu frangote! Você, derrotar o grande Medal God?|Muito bem! Prove do verdadeiro terror das medalhas reforçadas pela Pedra da Medalha!!
+3365 V-vamos lá!!
+3366 Grr...
+3367 E a-aí?! Viu só?!!
+3368 E-eu ainda... Ainda não perdi...|À Galáxia das Medalhas... Partida...... Argh!!
+3369 %! Vá logo atrás do Catequina! Eu já vou também!
+3370 Entendi!
+3371 Catequina! Pare já com isso!
+3372 Hã?!! O %! Não me diga que... E o senhor Medal God?
+3373 Eu derrotei ele!
+3374 N-não pode ser!...
+3375 Já acabou! Pare o foguete!
+3376 N-não diga besteira! Eu não posso fazer isso!|Eu vou à Galáxia das Medalhas, vou dominar o mundo... comer coisas gostosas... casar com uma moça bonita... e depois... Ah, sei lá, vou fazer tudo isso!
+3377 Você acha mesmo que dá para chegar à Galáxia das Medalhas?
+3378 Eu era do Centro de Pesquisas! Estudava a Galáxia das Medalhas! Com a Pedra da Medalha, os meus cálculos não falham!|%, saia da frente!!
+3379 Então era isso... Mas eu não vou deixar!|Se quiser ir mesmo assim, vai ter que me derrotar primeiro!
+3380 Droga! Se vai me atrapalhar de qualquer jeito, então eu aceito a luta!!
+3381 Grr...|Ainda não acabou... Saia da frente!
+3382 Não vou deixar!
+3383 Me solta! Já disse para soltar!
+3384 N-nãããão!
+3385 Me SOLTAAA!
+3386 Agora está tudo pronto para o lançamento! Uahahahahaha!|...Ploft...
+3387 Faltam 5 minutos para o lançamento do foguete. Todos os tripulantes devem ir para os seus lugares imediatamente.|Repetindo:|faltam 5 minutos para o lançamento do foguete. Todos os tripulantes devem ir para os seus lugares imediatamente.
+3388 E-essa não!!|Desse jeito, a Erika e os outros, na escola...!!
+3389 %! Deixe isto comigo e fuja logo!
+3390 Professor!!
+3391 Eu dou um jeito no foguete! Saia logo desta base, %!
+3392 T-tá bom! Entendi!
+3393 Quem é você, robô?
+3394 É um capanga novo, robô?|Vá logo se trocar, robô!
+3395 Emagrece, robô!
+3396 Que susto eu levei agora há pouco!
+3397 Aqui dá para medalutar sem se preocupar!
+3398 Para chegar à Kameya, se não me engano, é só virar na tabacaria e depois virar de novo na caixa de correio.
+3399 Levei bronca do sacerdote. Ele disse que não posso mais medalutar...
+3400 Será que ninguém vende cera por aqui?!
+3401 Participar de torneio de Medabots não é para mim! Assistir é bem mais divertido!
+3402 Com esta roupa não dá para sair em público! Por isso vim mandar fazer uma!
+3403 Aquele artesão é ruim! Não consertou a minha cômoda!
+3404 Quando será que vão consertar isto?
+3405 O trabalho não acabava e eu não pude ir ver o torneio de Medabots!
+3406 Shiranami fica ao sul daqui.
+3407 O Bikkuri Site, no meio do mar, é um dos maiores parques temáticos que existem!
+3408 A Expo Medabot está fechada agora.
+3409 Que bom que deu para ver tantas paisagens bonitas!
+3410 Será que não vai ter outra Expo Medabot?
+3411 Hã? O que eu estou fazendo aqui?|Vim tirar fotos exclusivas das estrelas!
+3412 Ué? Em que estúdio é agora?
+3413 Será que ano que vem eu também entro no torneio?
+3414 Para ir à colina Hoshimiru, tem que subir a ladeira.
+3415 Depois de ler, devolva os livros ao lugar.
+3416 Bem-vindo ao museu...
+3417 Não ponha a mão aí! Acabei de limpar!
+3418 Este é o Centro de Pesquisas de Medabots.|Eu sou a Nami, prima da Nae. Muito prazer!
+3419 É bom passar cera no Medabot para ele não enferrujar!
+3420 %, a Erika ainda não chegou em casa.
+3421 Quem é você? Não pode ficar rondando por aqui!
+3422 Dizem que agora não dá para entrar nas ruínas.
+3423 Quantas medalhas será que tem enterradas lá?
+3424 Há muita coisa exposta no salão. Dê uma olhada!
+3425 Talvez isto dê em algum lugar!
+3426 Muito bem! Vem, $!
+3427 Quebra aquela pedra!!
+3428 Certo! Vamos lá!!
+3429 O Medal God está desmaiado...|Ah! Uma medalha!!
+3430 Conseguiu a medalha "Mal"!
+3431 Ora! Esta medalha eu já tenho!
+3432 O Medal God está desmaiado...
+3433 Você achou um "Tinpet Feminino"!|Quer pegar?/ Pegar!/ Deixar!*
+3434 Você achou um "Tinpet Feminino"!|Mas você já tem 9 Tinpets e não pode pegar mais!!|O Tinpet ficou para trás...
+3435 Hã? O que foi?
+3436 Você é o %! Daqui você não passa, robô!
+3437 Uau! Socorro!
+3438 Droga! Gangue RubberRobo maldita!
+3439 Já disse que não passa e não passa, robô!
+3440 Onde estou...? Uma fábrica?!|Então o caminho dava aqui!
+3441 Esta é a fábrica de doces.
+3442 Conseguiu a medalha "Robotalha"!
+3443 Conseguiu a medalha "!"!
+3444 Conseguiu a medalha "?"!

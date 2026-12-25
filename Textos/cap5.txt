@@ -1,0 +1,404 @@
+1982 Uaaah... Dormi tão bem!
+1983 Ontem foi um dia daqueles! A novela já era, a Erika foi rabiscada...|Ah, é mesmo! Será que o rabisco da Erika saiu? Vou dar um pulo lá!
+1984 Bom dia, %. Dormiu bem?
+1985 Dormi! Apaguei até de manhã!
+1986 Que susto você me deu! Foi dormir sem nem jantar...
+1987 Bom dia, %! Que pena a novela, hein?
+1988 %, você já sabe? Amanhã, na folga, vai ter um torneio de Medabots!
+1989 Hã? É sério?
+1990 Que tal você participar também, %, para testar a sua força?
+1991 É mesmo! Tomara que eu consiga!|Bom, já vou!
+1992 Ora, bom dia! O que foi? Hoje você acordou cedo!
+1993 Bom dia, %! Hoje é o torneio de Medabots, não é? Boa sorte! Eu queria ir ver você, mas hoje também tenho que trabalhar na folga...
+1994 Tudo bem, trabalho é trabalho.
+1995 %, não faça nada perigoso, hein?!
+1996 Não se preocupe!|Os Medabots são feitos para não machucar as pessoas.
+1997 Opa, você entende mesmo do assunto!
+1998 Hehe! Eu estudei bastante!
+1999 Quem dera você se esforçasse assim nos estudos da escola...
+2000 É-é verdade...|B-bom, já vou!
+2001 Vá com cuidado!
+2002 %! Vai poder ir ao torneio?
+2003 Vou! A Erika e eu somos representantes da escola!
+2004 Que bom! Boa sorte no torneio de amanhã!
+2005 Obrigado, vou dar o meu melhor!
+2006 Bom dia, Salty!|Ah, é mesmo! Hoje é o torneio de Medabots! Que nervoso...
+2007 %, Medabot é legal, mas você está estudando?
+2008 Boa sorte, %!
+2009 Bom dia, %!
+2010 Bom dia!... Ah! O rabisco saiu!
+2011 Isso mesmo! A Erika está de volta!!|Acordei hoje e tinha sumido! Aposto que o rabisco da Karin também sumiu!
+2012 Que bom! O Koji também deve estar feliz!
+2013 Mas a novela foi cancelada...|Acho que eu estraguei tudo para você, %...
+2014 Não faz mal! Não adianta ficar triste.
+2015 Isso mesmo! Você já sabe que amanhã tem torneio de Medabots? Eu estou pensando em participar. E você, %?
+2016 É claro que eu também vou!|Ué, mas você tem Medabot, Erika?
+2017 Tchã-ram! O papai comprou ontem para mim, porque eu estava chorando por causa do rabisco!
+2018 Nossa! Até você chora às vezes, Erika?
+2019 O quê? É tão estranho assim?
+2020 É que até que você tem um lado de menina...
+2021 "Até que"?! Que falta de educação!
+2022 Brass! Dê uma lição no %!
+2023 Uau!! P-para com isso!!
+2024 Bem, por hoje é só.|Turma, agora vamos escolher os representantes da escola para o torneio de amanhã. Quem quiser participar, vá para o pátio!
+2025 Vou esperar você no pátio!
+2026 Oi, %! A Erika está no quarto, cuidando do Medabot dela!
+2027 Ah, tá. Com licença, então.
+2028 Oi, %! A Erika já saiu. Desculpe!
+2029 Olá! Hoje também está um dia lindo! Perfeito para medalutas!
+2030 Olá! Hoje é dia de brincar com Medabots!
+2031 Dizem que quem ganhar o torneio pode ir ao Torneio Hiper Medabot!
+2032 Medal Snack é uma delícia!
+2033 Hoje eu trouxe o meu Medawatch!
+2034 A Expo já acabou.
+2035 Fui a Shiranami e consegui todas as peças!
+2036 Bom trabalho, senhor! Hoje eu também sou medalutador, senhor!
+2037 Ficou mais forte nas medalutas?
+2038 Hum... A moça que trabalha aqui está com um curativo no rosto... O que será que houve?
+2039 Dentro da loja não dá para medalutar, não é?
+2040 Que bom que abriram uma loja aqui perto!
+2041 Catequina?
+2042 ...Sim... Eu sei... Estou fazendo tudo direitinho! No local do torneio já está...
+2043 Ei, Catequina!
+2044 ...Sim... Sei, sei...
+2045 Hã?! Uaaah! Ah! Essa não!|Vou desligar!
+2046 O-olá! Se não é o %! O q-que foi?
+2047 Estava no telefone com alguém?
+2048 E-era... o meu avô! Isso! O meu avô!
+2049 Ah, tá...
+2050 A-ah, isso não importa, %!|E o torneio de Medabots, como vai?
+2051 Vou como representante da escola!
+2052 A-ah, é?! Isso vem a calhar...
+2053 Hã?
+2054 N-nada, é coisa minha!|Até mais, %! Boa sorte no torneio de amanhã!
+2055 Afinal, o que será que o Catequina faz da vida?
+2056 Tenho que ir buscar a Erika!
+2057 Hoje não tem aula!
+2058 Você é forte, %! Boa sorte no torneio!
+2059 Droga! Eu também queria ir ao torneio!
+2060 Então este ano o representante da escola é você!
+2061 Hoje eu só não estava num bom dia!
+2062 Perdi! Boa sorte no torneio!
+2063 Perdi! Boa sorte no torneio!
+2064 Perdi! Boa sorte, %!
+2065 Como você é forte! Boa sorte no torneio!
+2066 Mentira! Eu não vou ser representante?!
+2067 Vou torcer por você no torneio!
+2068 Vá logo falar com o professor!
+2069 Ei! O que você sentiu ao virar representante da escola?
+2070 Acha que vai ganhar o torneio?
+2071 Só quatro alunos desta escola podem ir ao torneio.|Todos vão medalutar, um por vez, e os quatro melhores serão os representantes!|Então... Medaluta! LUTEM!
+2072 Agora é você, %! Boa sorte!
+2073 Tá!
+2074 Pronto, acabou! Vitória do %!
+2075 Você conseguiu, %! Foi moleza!!
+2076 Agora é você, Erika. Tudo bem?
+2077 C-claro! Fica olhando!
+2078 Pronto, acabou! Vitória da Erika!
+2079 Viu só, %? Eu tenho até talento com Medabots! Devia ter começado antes!
+2080 É-é verdade...
+2081 Pronto, acabou! Vou anunciar os quatro melhores!|%, Samantha, Spike e Erika!
+2082 Conseguimos, %! A gente vai ao torneio!
+2083 Os quatro representantes devem ir amanhã ao Parque Andromedal, na Montanha Divertida!
+2084 Ah, %. Depois passe na sala de ciências.
+2085 Sorte sua não ter lutado comigo hoje!|Mas que pena! Quem vai ganhar o torneio sou eu!!
+2086 Vamos, vocês dois!
+2087 E-espere a gente! Chefaaa!!
+2088 %! Amanhã a gente vai com tudo!|Vá logo falar com o professor, %!
+2089 Vou ser representante da escola, custe o que custar!
+2090 Eu queria ir ao torneio de Medabots...
+2091 Vem aí o torneio de Medabots!!
+2092 Eu queria ser representante da escola...
+2093 %! Boa sorte no torneio!
+2094 O representante da escola vou ser eu!
+2095 Que dor nos ombros...
+2096 Boa sorte no torneio!
+2097 Boa sorte no torneio!
+2098 Eu estou fora. Boa sorte, %!
+2099 O mais forte desta sala é você, %! Lute por todos nós!
+2100 Você representa a nossa sala! Boa sorte!
+2101 %! Estou na torcida!
+2102 Boa sorte, %!
+2103 Boa sorte no torneio!
+2104 Para ficar forte com Medabots, só medalutando!
+2105 Trate de ganhar, viu, %?
+2106 %! Contamos com você!
+2107 Boa sorte, %!
+2108 Então este ano o representante da escola é você! Boa sorte, %!
+2109 Professor!
+2110 Olá, %! Parabéns por ir ao torneio de Medabots!
+2111 Muito obrigado!
+2112 Você ficou mesmo forte, %! Desse jeito, talvez até ganhe o torneio!|A propósito, %, preciso lhe pedir um favor.
+2113 O que é, professor?
+2114 Quero que descubra se a Gangue RubberRobo não está tentando atrapalhar o torneio.
+2115 Quê?! A Gangue RubberRobo está tramando alguma coisa de novo?
+2116 Ainda não sei.|Mas, se atacarem o torneio, vai ser um desastre!|Por isso eu queria a sua ajuda, %.
+2117 A Gangue RubberRobo no torneio... Entendi! Eu vou tentar!
+2118 Obrigado, %!|Mas não precisa exagerar, viu? Eu também vou investigar.|Então, boa sorte no torneio de amanhã!
+2119 Conto com você, %!
+2120 Opa, %! Vai ao torneio de Medabots? Boa sorte!
+2121 Eu... acabei cochilando...|Vou lavar o rosto no banheiro!
+2122 Tenho que ir falar com o professor Jick...
+2123 Vai ao torneio de Medabots? Boa sorte!
+2124 O meu filho também vai ao torneio!
+2125 Eu também queria ir ao torneio!
+2126 Será que esta loja não vende maquiagem?
+2127 Garoto! Hoje também está medalutando com tudo?
+2128 Volte sempre!
+2129 Hum... Só perco, uma atrás da outra. Já perdi a vontade...
+2130 Vou te dar uma coisa boa!
+2131 O Medal Snack estava gostoso?
+2132 Dizem que, juntando os 4 "Papéis", acontece uma coisa boa!
+2133 É um presente do Kawamura-á!|Vamos, pode pegar!
+2134 Conseguiu o "Papel 3"!
+2135 Aquele prédio é a estação do Fire Kamome, que vai para o Bikkuri Site.
+2136 Eu também vou entrar no concurso! Hã? Já acabou?
+2137 Homem do mar põe a saúde em primeiro lugar!
+2138 Será que a Expo Medabot não vai voltar?
+2139 É a primeira vez que vejo o Fire Kamome! Que lindo!
+2140 O Bikkuri Site é um centro de eventos de todo tipo!
+2141 Não está tendo Expo.
+2142 Você usou a "Chave Kanamen"!
+2143 Conseguiu a peça de cabeça:/"Elmo Alado"!
+2144 Conseguiu a peça de braço direito:/"Mão Alada"!
+2145 Conseguiu a peça de braço esquerdo:/"Braço Alado"!
+2146 Conseguiu a peça de pernas:/"Perna Alada"!
+2147 Conseguiu a medalha "Gato"!
+2148 Conseguiu as "Asas do Vento"!
+2149 Ué? É um manual de instruções!|Deixa eu ver...|"Com o Tinpet e as peças deste armário, monte um Medabot voador e use o item "Asas do Vento"..."
+2150 A porta não abre.
+2151 O Jet Bus vai partir!
+2152 Hoje eu vim pescar!
+2153 Se é a Expo Medabot, já acabou.
+2154 Eu amo o mar!
+2155 No fim, a novela foi cancelada...
+2156 Daqui para a frente é a Montanha Divertida. Estão preparando o torneio, então não dá para entrar.
+2157 Daqui para a frente é a Montanha Divertida. Hoje tem torneio de Medabots!
+2158 Eu quero ser heroína de novela! Como será que se faz?
+2159 Obrigado por esperar! O Jet Bus vai partir!
+2160 O Kanamen está na última sala, no fundo.
+2161 Ora, se não é o %! Desculpe pela novela, meu!|Já pegou as coisas do armário? Parece que amanhã vão limpar o depósito. Trate de pegar hoje!
+2162 Conseguiu a medalha "Camaleão"!
+2163 Conseguiu a medalha "Aranha"!
+2164 Tenho que achar logo o professor Jick!
+2165 Perdi a medaluta, mas vim ver as lutas.
+2166 Quem será que vai ganhar hoje?
+2167 Vêm medalutadores que venceram em todas as regiões!
+2168 O torneio de Medabots acontece todo ano.
+2169 Finalmente chegou o torneio de Medabots!
+2170 Os medalutadores que vêm aqui são fortes de verdade!
+2171 Hoje quem ganha sou eu!
+2172 Pode fazer silêncio? Estou uma pilha de nervos!
+2173 Ninguém vence o meu Medabot!
+2174 Vamos lutar de forma justa!
+2175 Olá, %!
+2176 Professor! Viu alguma coisa estranha?
+2177 Não. Olhei tudo por aqui e nem sinal da Gangue RubberRobo. Parece que não há nada estranho. Será que foi impressão minha?
+2178 Tomara que sim!
+2179 Então vou assistir do meu lugar. Estou torcendo por você, %! Força!!
+2180 Bem-vindo! Este é o posto da loja de conveniência!
+2181 Bem-vindo! Este é o posto dos Medalutadores!
+2182 Você vai competir no torneio? Os competidores entram pelo portão dos fundos.
+2183 Robô?
+2184 Robô!
+2185 %, você demorou!
+2186 Olha! O Koji e a Karin também vão competir!
+2187 É graças ao treino que o Koji me deu!
+2188 %! Trate de chegar à final!|Quem vai derrotar você sou eu!
+2189 Tá, você também!
+2190 Finalmente chegou a hora!|Vamos descobrir quem é o melhor medalutador, com o Medabot mais forte!|Os medalutadores que passaram pelas eliminatórias vão fazer medalutas emocionantes!|O torneio tem 16 competidores. Perdeu, está fora!|O vencedor leva um conjunto de peças raras e uma medalha rara!|E o juiz, é claro, é ele: Miiister... Uruuuchi!!
+2191 Então, todos prontos?|Medalutaaa! LUTEM!!
+2192 %! Boa sorte na primeira rodada!
+2193 Vai começar a primeira rodada!
+2194 Ora, ora, é aquele moleque do outro dia!|Cair contra mim logo na primeira rodada... Que azar o seu!|Doggy Segundo!! Vamos lá!!
+2195 Vou com tudo, visse?!
+2196 Vou com tudo, urso!
+2197 Vitória do %!
+2198 D-droga!! Eu, perder?!! Você não é um qualquer!!
+2199 P-presidente!
+2200 Ufa! Consegui passar da primeira rodada!
+2201 Você conseguiu, %!
+2202 Parabéns por passar da primeira rodada!
+2203 Obrigado!
+2204 Muito bem! Agora sou eu!
+2205 Boa sorte, Erika!
+2206 Tá! Deixa comigo!
+2207 Vitória da Erika!
+2208 Opa! Que surpresa! A Ruriyo, uma das favoritas, perdeu para a Erika!
+2209 Ei, o que significa isto? Eu, perder?!
+2210 Hihi! Ganheeei!
+2211 Você conseguiu, Erika!
+2212 Como você é forte, Erika!
+2213 Boa sorte para você também, Karin!
+2214 S-sim! Vou dar o meu melhor!
+2215 Vitória do Spike!
+2216 ...Eu perdi...... Snif...
+2217 Você tem que comer muito feijão para ganhar de mim!
+2218 ...Snif...
+2219 Fazer uma menina chorar...! Eu vou vingar você!
+2220 Você fez a Karin chorar!! Não vou perdoar nunca!
+2221 Está tudo bem, Karin?
+2222 Snif... Sim, está tudo bem...
+2223 O Koji passa da primeira rodada!
+2224 %! Espere por mim!
+2225 A Samantha passa da primeira rodada!
+2226 Humpf! Não deu nem para aquecer!
+2227 %, boa sorte na segunda rodada também!
+2228 Hoje eu não perco!
+2229 Hoje eu perdi!
+2230 Quem vai ganhar o torneio sou eu!
+2231 Quem será que vai ganhar?
+2232 Que Medabot será que é o prêmio?
+2233 Oh, hohoho! Então você também veio perder para mim!
+2234 Oh, hohoho! Eu perdi!
+2235 Vamos com tudo!
+2236 Boa sorte!
+2237 Eu também vou vencer você e ganhar o torneio, %!
+2238 %! Trate de ganhar!
+2239 Eu vou ganhar este torneio, custe o que custar!!
+2240 %! Boa sorte!
+2241 %! O Koji é um adversário difícil!
+2242 Hoje eu não sou a mesma de antes!|Vou acabar com você na frente de todo mundo e fazer você passar vergonha!
+2243 Q-que raiva!! Quem passou vergonha fui eu!! Grrr! Você me paga!!
+2244 Ufa! Consegui passar da segunda rodada!
+2245 %! O que você fez com a chefa...?!
+2246 Ei! Quem vai lutar com você sou eu!
+2247 Você só sabe escrever jornal! Não dá nem para o começo!
+2248 Vitória da Erika!
+2249 M-mentira! Eu, perder para uma dessas...
+2250 O mal nunca vence!
+2251 Chefaaa!
+2252 Será que a Erika tem talento de verdade...?
+2253 Agora o meu adversário é você, %!
+2254 Hã? É mesmo?|Se eu me distrair, também corro perigo...
+2255 Ganhe quem ganhar, sem ressentimentos!
+2256 %, se pegar leve só porque sou eu, você vai ver!
+2257 Tá, eu sei!|Mas você chegar até aqui nas medalutas, Erika... Para falar a verdade, eu me espantei!
+2258 Até eu me espantei!|Vamos lá, %!
+2259 P-perdi... Você é demais, %!
+2260 Mas eu também corri perigo! Quem diria que você era uma medalutadora tão incrível, Erika...
+2261 Agora é a final! Boa sorte!|Quem será o seu adversário? Não vejo a hora!
+2262 É mesmo, agora é a final! Como será que está o Koji...?
+2263 Vitória do Koji! Ele está na final!
+2264 Isso! Cheguei à final!
+2265 %! Finalmente chegou a hora de acertarmos as contas! Mas quem vai ganhar sou eu!
+2266 Ai, tanto faz quem ganhar, não é?
+2267 Isso mesmo! Vocês têm que se divertir mais!
+2268 Não! Eu vou ganhar, custe o que custar!
+2269 Ai, Koji...
+2270 %! Não pegue leve!
+2271 Eu também não vou perder!
+2272 Finalmente chegou a grande final!|% e Koji venceram todas as lutas até aqui! Os dois são medalutadores incríveis! Qualquer um pode ganhar!|Então, a final! Medalutaaa! LUTEM!
+2273 Grr! Eu perdi! O melhor medalutador é você!
+2274 Aaah! Está decidido! O vencedor é o %!
+2275 Ganhooou!! %!!
+2276 Então, eu vou trazer o prêmio!
+2277 Hehehehehehehe! Muito prazer, Mister %, yes! Não é à toa que você derrotou os nossos três chefes, yes!
+2278 Q-quem é você?!
+2279 Sou o Silver Bat, o maior chefe da Gangue RubberRobo, yes!|Este estádio está todo nas mãos da Gangue RubberRobo, yes!
+2280 A Gangue RubberRobo! O que vocês estão tramando?!
+2281 Hehehehe! Se quiserem sair daqui, deixem todas as medalhas, yes!
+2282 Vocês tomaram o torneio por causa das medalhas!
+2283 Droga! Então era mesmo uma armadilha da Gangue RubberRobo!!
+2284 Quem se distrai se dá mal, yes! Todas as saídas do estádio têm capangas meus, yes! O senhor Medal God vai ficar feliz, yes!
+2285 Medal God?!
+2286 É o comandante da Gangue RubberRobo! Ele dá muito medo, yes!
+2287 O chefão do mal!!
+2288 Bem, ainda tenho mais um serviço, yes!|Acabar com o Mister %, fazer picadinho, purê, farofa, yes!!
+2289 O quê?!
+2290 Você só atrapalha a Gangue RubberRobo, yes!|Preciso de Medabots para fazer o Mister % chorar, yes...|Hum... Então vou querer este, aquele e aquele outro, yes!|Raio de Medalha! JÁÁÁ!!
+2291 O que foi, Sumilidon? Aonde você vai?!
+2292 Brass! O que foi?!
+2293 Ei! Volte aqui, Peppercat!
+2294 Estes Medabots são bons demais para vocês, yes!|Eu vou usá-los no seu lugar, yes!|E então, Mister %? Aqui estão os Medabots que deram trabalho a você, yes! Será que vence este time supremo de Medabots, yes?
+2295 Isso é covardia! Devolva os Medabots deles!!
+2296 Se você vencer este time supremo de Medabots, eu até devolvo, yes!
+2297 É verdade, hein?! Certo! Eu vou ganhar, custe o que custar!
+2298 Ah, que desastre! Uma tal Gangue RubberRobo invadiu o torneio e tomou o estádio inteiro!|E ainda desafiou o % para uma medaluta!|Não perca, %! Força, %! Tudo depende de você! Com a esperança de todos... Medalutaaa! LUTEM!!!
+2299 E-ele ganhou!! Vitória do %!
+2300 N-não pode ser, yes... Eu tinha reforçado todos os Medabots com as minhas medalhas, yes... E você os derrotou tão fácil...
+2301 Agora devolva os Medabots deles!
+2302 Hum... Que pose de herói!|No fim, com Medabots emprestados e derrotados não dá para ganhar, yes...
+2303 Como assim?
+2304 Agora só me resta usar o meu próprio Medabot, yes!
+2305 ?!?
+2306 Venham! Meus Medabotzinhos lindos, lindos!|Acabem com este moleque metido, YEEES!!
+2307 Aaah! Os meus Medabotzinhos lindos!
+2308 Esse Silver Bat não é de nada!
+2309 Grrraaah!|...Grr! Por hoje eu admito a derrota, yes! Mas a Gangue RubberRobo ainda vai fazer você chorar, yes! Então, ciao, Mister %!
+2310 Senhor Silver Bat! Não deixe a gente aqui, robô!
+2311 E-ele é forte demais, robô!
+2312 O %! Ele derrotou a Gangue RubberRobo!|Incrível! Incrível! O % é um medalutador de verdade!
+2313 Ora! Aconteceu alguma coisa...?
+2314 Aqui está o prêmio do campeão! Receba!
+2315 Conseguiu a peça de cabeça:/"Cristal Dragão"!
+2316 Conseguiu a peça de braço direito:/"Água Curativa"!
+2317 Conseguiu a peça de braço esquerdo:/"Fonte Reparo"!
+2318 Conseguiu a peça de pernas:/"Cama Dragão"!
+2319 Conseguiu a medalha "Dragão"!
+2320 E tem mais: o campeão, %,|ganhou o direito de participar do Torneio Hiper Medabot, amanhã, na sede dos Medalutadores!|Vamos lá, pessoal! Mais uma grande salva de palmas para o %!!
+2321 Acho que o Medabot da chefa não se mexe!
+2322 Ei! A-agora que você falou... Eles estão quietos demais!
+2323 E o seu, Erika?
+2324 O meu Medabot está bem... Não, não está?!
+2325 Então aconteceu mesmo alguma coisa com os Medabots...
+2326 Deve ser por causa daquele raio!
+2327 Aquele tal de Raio de Medalha?
+2328 Que tal pedir para o professor Jick dar uma olhada?|...Ué? Cadê o professor Jick?
+2329 Não está nas arquibancadas?
+2330 Não o vejo em lugar nenhum.
+2331 Aonde será que ele foi?
+2332 Não estará em algum lugar por aqui?|%, vá procurar!!
+2333 Tá! Pode deixar!
+2334 Se não acharmos logo o professor Jick, não podemos voltar!
+2335 Ache logo o professor Jick! O meu Medabot...
+2336 O meu Medabotzinho querido... Snif...
+2337 Ei, %! Vá logo procurar!
+2338 O meu Medabot também não se mexe!
+2339 ...Medabot...... não se mexe...
+2340 Rooonc! ZZZ! Rooonc! ZZZ!
+2341 Que ronco!
+2342 Rooonc! ZZZ...!
+2343 Catequina! Acorde...
+2344 Hummm! Jick... Rooonc!
+2345 Hã? Jick?
+2346 Má...Jick... RoboRobo... Chefe... Rooonc! ZZZ!
+2347 RoboRobo?... Catequina! Acorde!
+2348 Uau! Uaaah!
+2349 %!... Q-que susto!
+2350 Desculpe! Eu não queria assustar você!
+2351 Hummm... O que você quer?
+2352 Desculpe! É que estou procurando o professor Jick...
+2353 O professor Jick?!... Q-quem é esse?
+2354 É o professor de ciências da minha escola.
+2355 Não conheço...
+2356 Mas você falou "Jick" dormindo...
+2357 Quê?! Eu não sei de nada disso!|É q-que eu estava sonhando com a Gangue RubberRobo!|Ah! Tenho que ir buscar o meu tio!|A-até mais, %!
+2358 Professor Jick...?
+2359 O professor está examinando para a gente!
+2360 Hum, hum... Hummm...
+2361 Qual é o problema?
+2362 Parece que o corpo não tem defeito.... Então deve ser a medalha.
+2363 Não tem conserto?
+2364 Acho que vai demorar...
+2365 É tão grave assim?
+2366 A energia do raio deve ter afetado a parte da medalha que comanda os movimentos.|E eu não tenho as ferramentas para consertar...
+2367 ......Ah, já sei! Há um jeito!|Vamos pedir ao Dr. Medabot! Ele é um gênio dos Medabots...|E no Centro de Pesquisas deve haver ferramentas para consertar medalhas.|Ele com certeza vai consertar!!
+2368 Vamos ao Centro de Pesquisas de Medabots!
+2369 Vou com a chefa!
+2370 ...Ah, eu também...
+2371 Eles vão chegar primeiro! Karin, vamos!
+2372 Ah, Koji!
+2373 Ah, esperem! Eu também vou!
+2374 %! Eu também vou ao Centro de Pesquisas!
+2375 E você, %, o que vai fazer?
+2376 Eu vou! Estou com pena dos Medabots deles!
+2377 Eu tenho um compromisso e não posso ir junto,|mas o Dr. Medabot vai consertar, com certeza!
+2378 O Dr. Medabot é tão incrível assim?
+2379 É, sim! Eu aprendi sobre os Medabots com os livros dele!|Ele já fez várias invenções ligadas aos Medabots!
+2380 Então ele com certeza vai consertar!
+2381 O Centro de Pesquisas fica a oeste daqui, descendo a montanha.|Bem, eu tenho um compromisso. Até mais!
+2382 Também tenho que correr para o Centro de Pesquisas!
+2383 O torneio não é por aqui!
+2384 Parece que está trancado...
+2385 Você também é insistente, robô!

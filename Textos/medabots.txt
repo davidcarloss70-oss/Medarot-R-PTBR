@@ -1,0 +1,256 @@
+00 Gofbullet
+01 Death Phoenix
+02 Lady Booster
+03 Wonder Angel
+04 Airptera
+05 Paradiver
+06 Dragon Beetle
+07 Crimson King
+08 Utopian
+09 Wind Cecil
+0a Tranquily
+0b Charlie Bear
+0c Haniwa Mirror
+0d Okedogu
+0e The Ancient
+0f Dave
+10 Cakomoyai
+11 Search Rat
+12 Sun Witch
+13 Flame Tissala
+14 Red Scarless
+15 Shoot Spider
+16 Kanehachi 2
+17 McSnake
+18 Charged Seeds
+19 Natural Color
+1a Victory Horn
+1b God Emperor
+1c Triple Gottsun
+1d Hypocrite
+1e Poison Scorpy
+1f Rokusho
+20 Metabee
+21 Wire Ninja
+22 Bloodhound
+23 Rabby Wombat
+24 Turn Monkey
+25 Zorin
+26 Bayonet
+27 Belzelga
+28 Peppercat
+29 Saint Nurse
+2a Sailor Multi
+2b Sumilidon
+2c Warbandit
+2d Attack Tyranno
+2e Bankaran
+2f Stone Mirror
+30 Circulis
+31 Pretty Prine
+32 Land Rotor
+33 Hoppin' Star
+34 Armor Paladin
+35 Sabotenna
+36 Amboina
+37 Kurumaruman
+38 Antacker
+39 Antolger
+3a Toy World
+3b Chaos Lantern
+3c Keith Turtle
+3d Gentle Hearts
+3e Land Brachio
+3f Dash Button
+40 Frappé
+41 Sonic Tank
+42 Purun Jelly
+43 Darkness Mage
+44 Earth Chrono
+45 Clear Diving
+46 Kappa Lord
+47 Maytin
+48 Pentacchin
+49 Flat Stake
+4a Frig Flag
+4b Marine Killer
+4c Abyss Greater
+4d Star Pentagon
+4e Bottom Flash
+4f Aqua Crown
+50 Claw Tengu
+51 Propolis
+52 Coffin Bat
+53 Hell Phoenix
+54 Lady Jet
+55 Heal Angel
+56 Betty Bear
+57 Misty Ghost
+58 Haniwa Golem
+59 Dondogu
+5a Volume Ten
+5b Moon Dragon
+5c Pastel Fairy
+5d Beast Master
+5e Red Matador
+5f Trap Spider
+60 Kanehachi
+61 Max Snake
+62 Ace Horn
+63 Flower Charge
+64 Seven Colors
+65 Rokusho
+66 Metabee
+67 Nin-Ninja
+68 Ah Blage
+69 Kin Taro
+6a Ah Gedama
+6b Samurai
+6c Cyandog
+6d T.P.
+6e Kilabbit
+6f Monkey Gong
+70 Cosmo Alien
+71 Black Mail
+72 Sailor Mates
+73 Magenta Cat
+74 Aurora Queen
+75 Holy Nurse
+76 Get Lady
+77 Bunny Heart
+78 Land Motor
+79 Roll Star
+7a Coma Dog
+7b Magical Pierrot
+7c Tank Soldier
+7d Knight Armor
+7e Doctor Study
+7f Escal Loader
+80 Yellow Turtle
+81 Sekizo
+82 Mad Muscle
+83 Megaphant
+84 Dig Mole
+85 King Pharaoh
+86 Blue Submarine
+87 Yuichitan
+88 Shell Cushion
+89 River Saucer
+8a Pure Mermaid
+8b Pingen
+8c Rapi
+8d Sakura-chan
+8e Taraba Crab
+8f Acest
+90 Ambiguous
+91 Great Mother
+92 Tinkle
+93 Kasotochu
+94 Unknown Egg
+95 Bi-Fish
+96 Primitive Baby
+97 Gentle Cargo
+98 Patri-Order
+99 Fancy Roll
+9a Hawk Dakar
+9b Boar Booster
+9c Fire Organ
+9d Magical Card
+9e Nenbutsu Komuso
+9f Death Ripper
+a0 Killer Ripper
+a1 Seagull
+a2 Telesco Crane
+a3 Zeni Mendaru
+a4 Medusard
+a5 Gokudo
+a6 Gun Desperado
+a7 Wild Harry
+a8 Touchdown
+a9 Ichigeki Kengo
+aa Hackerd
+ab Surgord
+ac Danger Power
+ad Killy Kinzam
+ae R. Robby
+af Mokusei Daio
+b0 Beat Running
+b1 Iron Kobushi
+b2 Tatsumaki Judo
+b3 Shinsaber
+b4 Gobenkei
+b5 Kalsheep
+b6 Batterina
+b7 Deli Mouse
+b8 Many Milk
+b9 Spritus
+ba Vorpal Rabbit
+bb Feynit
+bc Hanumanky
+bd May Puppy
+be Gorion-Go
+bf Piggyback
+c0 Low Siren
+c1 Mammoth Tusk
+c2 Bison Steak
+c3 Comic Mound
+c4 Iron Horse
+c5 Hippopojamas
+c6 Rhino Rush
+c7 Sea Seal
+c8 Nessage
+c9 Recipro Ace
+ca Bataloader
+cb Tenten Bomber
+cc Blitz Bolt
+cd Libra Bra
+ce Leo Fang
+cf Tick-Tock
+d0 Ifrit Nine
+d1 Tempest Blue
+d2 Dear Taurus
+d3 Aerie Ram
+d4 Electro Red
+d5 Empress Patra
+d6 Capri Horn
+d7 Kama-Goemon
+d8 Viking Song
+d9 Baron Castle
+da Fair Girl
+db Shaman Miko
+dc Geminus Tago
+dd Chao Shenko
+de Guyrot
+df Clavanica
+e0 Flame Cast
+e1 Daedalus 3
+e2 Vortec Arrow
+e3 Scorpeet
+e4 Aquarians
+e5 Medamaid
+e6 Inca Puppet
+e7 Robin Arch
+e8 Teke Mummyra
+e9 Tricerabots
+ea Dondraculio
+eb Nine-Ten Girl
+ec Oyakata Excel
+ed Kaizokuro
+ee Kaizokurobe
+ef Pipe Brain
+f0 Gottsan Desu
+f1 Cyclosser
+f2 Front Line
+f3 Daitenshukaku
+f4 Le Vilan
+f5 D-51 Charge
+f6 Can-Can Girl
+f7 Tank Dunk
+f8 On-Fish
+f9 Red Capello
+fa Fei-Fei
+fb Kantaroth
+fc Arc Beetle
+fd Medako
+fe Tinpet Masc.
+ff Tinpet Fem.

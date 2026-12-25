@@ -1,0 +1,7 @@
+#listas curtas: endereço, passo, letras copiadas pelo jogo e as palavras
+MAKE 8008c5e8 7 6 Bater|Fúria|Atirar|Mirar|Apoiar|Proteger|Curar|Outros
+MAKE 800979e8 5 5 Bater|Fúria|Atirar|Mirar|Apoiar|Proteger|Curar|Outros
+MAKE 80097a10 6 6 Golpe|Tiro|Óptico|Explosivo|Gravidade|Instalar|Variar|Parar|Prender|Contínuo|Liberar|Anular|Defesa|Cura|Reviver|Antiaéreo|Antiágua|Rastreio|Camuflagem|Tempo|Atrapalhar|Quebrar|Regenerar|Equipe|Contragolpe|Mudança|Capricho|?|Justiça|Mal
+FMAP 800e4474 6 5 Cabeça|Pernas|Braço direito|Braço esquerdo
+FMAP 800e448c 6 5 Bater|Fúria|Atirar|Mirar|Apoiar|Proteger|Curar|Outros
+FMAP 800e6f60 5 5 Cabeça|Braço direito|Braço esquerdo|Pernas
